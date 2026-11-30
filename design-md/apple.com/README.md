@@ -6,7 +6,7 @@ The DESIGN.md file for apple.com, in the E-commerce and brands category. [Sitepe
 
 - Theme: dark
 - Fonts: SF Pro Display, SF Pro Text
-- Colors: `#000000` `#1D1D1F` `#F5F5F7` `#CCCCCC` `#0071E3` `#0066CC`
+- Colors: `#000F3E` `#000000` `#1D1D1F` `#F5F5F7` `#CCCFD8` `#0071E3`
 - Accent: `#0071E3`
 
 [![Apple home page](https://sitepeel.dev/design-md/apple.com/screenshot.jpg)](https://sitepeel.dev/design-md/apple.com/)

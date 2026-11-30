@@ -6,8 +6,8 @@ The DESIGN.md file for reactbits.dev, in the UI and animation libraries category
 
 - Theme: dark
 - Fonts: Geist, ui-monospace
-- Colors: `#120F17` `#221E29` `#0E0B13` `#FFFFFF` `#F6F4F9` `#F4F2F7`
-- Accent: `#F4F2F7`
+- Colors: `#120F17` `#221E29` `#0E0B13` `#FFFFFF` `#F6F4F9` `#A963FE`
+- Accent: `#A963FE`
 
 [![React Bits home page](https://sitepeel.dev/design-md/reactbits.dev/screenshot.jpg)](https://sitepeel.dev/design-md/reactbits.dev/)
 

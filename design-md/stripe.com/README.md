@@ -6,7 +6,7 @@ The DESIGN.md file for stripe.com, in the Fintech and payments category. [Sitepe
 
 - Theme: light
 - Fonts: sohne-var
-- Colors: `#FFFFFF` `#F5F5FF` `#F8FAFD` `#061B31` `#50617A` `#533AFD`
+- Colors: `#FFFFFF` `#EDFBE0` `#F8FAFD` `#061B31` `#50617A` `#533AFD`
 - Accent: `#533AFD`
 
 [![Stripe home page](https://sitepeel.dev/design-md/stripe.com/screenshot.jpg)](https://sitepeel.dev/design-md/stripe.com/)

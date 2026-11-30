@@ -6,8 +6,8 @@ The DESIGN.md file for vercel.com, in the Developer tools category. [Sitepeel](h
 
 - Theme: light
 - Fonts: GeistSans, Geist Mono
-- Colors: `#FAFAFA` `#EBEBEB` `#FFFFFF` `#171717` `#4D4D4D` `#BA1638`
-- Accent: `#BA1638`
+- Colors: `#FAFAFA` `#EBEBEB` `#FFFFFF` `#171717` `#4D4D4D`
+- Accent: `#171717`
 
 [![Vercel home page](https://sitepeel.dev/design-md/vercel.com/screenshot.jpg)](https://sitepeel.dev/design-md/vercel.com/)
 

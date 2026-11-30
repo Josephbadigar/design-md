@@ -6,8 +6,8 @@ The DESIGN.md file for vite.dev, in the Developer tools category. [Sitepeel](htt
 
 - Theme: dark
 - Fonts: APK Protocol, Inter
-- Colors: `#16171D` `#14121A` `#FFFFFF` `#BABABC` `#9AC8FF` `#B39AFF`
-- Accent: `#9AC8FF`
+- Colors: `#16171D` `#14121A` `#FFFFFF` `#BABABC` `#022EB9` `#B39AFF`
+- Accent: `#022EB9`
 
 [![Vite home page](https://sitepeel.dev/design-md/vite.dev/screenshot.jpg)](https://sitepeel.dev/design-md/vite.dev/)
 

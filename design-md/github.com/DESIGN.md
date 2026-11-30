@@ -134,7 +134,7 @@ GitHub describes itself as: “Join the world's most widely adopted, AI-powered 
 
 Type is set in **Mona Sans** and **Mona Sans VF**, with **Mona Sans Mono** for code. Headlines run large; body text is 14px. The surface language is flat. Controls are pill-shaped.
 
-Measured from [github.com](https://github.com/) on November 26, 2026 at 1440×900 and 390×844 from 454 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [github.com](https://github.com/) on November 30, 2026 at 1440×900 and 390×844 from 454 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 

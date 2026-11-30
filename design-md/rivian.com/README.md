@@ -6,8 +6,8 @@ The DESIGN.md file for rivian.com, in the E-commerce and brands category. [Sitep
 
 - Theme: light
 - Fonts: Liga, Adventure
-- Colors: `#ECECEC` `#FFFFFF` `#F2F2F2` `#151515` `#FFAA00` `#A15842`
-- Accent: `#FFAA00`
+- Colors: `#ECECEC` `#FFFFFF` `#F2F2F2` `#151515` `#0D4574` `#A15842`
+- Accent: `#0D4574`
 
 [![Rivian home page](https://sitepeel.dev/design-md/rivian.com/screenshot.jpg)](https://sitepeel.dev/design-md/rivian.com/)
 

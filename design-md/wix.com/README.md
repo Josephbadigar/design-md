@@ -5,9 +5,9 @@
 The DESIGN.md file for wix.com, in the Design tools and site builders category. [Sitepeel](https://sitepeel.dev/design-md/wix.com/) measured it from the live site.
 
 - Theme: light
-- Fonts: wix-madefor-display-v2, wix-madefor-text-v2
-- Colors: `#FFFFFF` `#000000` `#514B3D` `#A8F8CF` `#FFF3C7` `#166AEA`
-- Accent: `#A8F8CF`
+- Fonts: wix-madefor-display-v2, Madefor-Text
+- Colors: `#FFFFFF` `#000000` `#514B3D` `#FFF1AC` `#FDF4C7` `#166AEA`
+- Accent: `#FFF1AC`
 
 [![wix.com home page](https://sitepeel.dev/design-md/wix.com/screenshot.jpg)](https://sitepeel.dev/design-md/wix.com/)
 

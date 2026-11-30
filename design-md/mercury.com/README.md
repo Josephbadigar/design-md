@@ -6,7 +6,7 @@ The DESIGN.md file for mercury.com, in the Fintech and payments category. [Sitep
 
 - Theme: dark
 - Fonts: arcadiaDisplay, arcadia
-- Colors: `#171721` `#1E1E2A` `#EDEDF3` `#C3C3CC` `#5266EB`
+- Colors: `#171721` `#EDEDF3` `#C3C3CC` `#5266EB`
 - Accent: `#5266EB`
 
 [![Mercury home page](https://sitepeel.dev/design-md/mercury.com/screenshot.jpg)](https://sitepeel.dev/design-md/mercury.com/)

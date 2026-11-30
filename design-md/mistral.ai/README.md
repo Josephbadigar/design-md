@@ -4,10 +4,10 @@
 
 The DESIGN.md file for mistral.ai, in the AI category. [Sitepeel](https://sitepeel.dev/design-md/mistral.ai/) measured it from the live site.
 
-- Theme: dark
+- Theme: light
 - Fonts: ALTMistral, Inter
-- Colors: `#101013` `#1A1A1E` `#FAFAF4` `#A1A1AA` `#FFAF01` `#FF8204`
-- Accent: `#FFAF01`
+- Colors: `#FBFBF8` `#F5F4EF` `#F4F4F5` `#18181B` `#27272A` `#C4001D`
+- Accent: `#C4001D`
 
 [![Mistral home page](https://sitepeel.dev/design-md/mistral.ai/screenshot.jpg)](https://sitepeel.dev/design-md/mistral.ai/)
 

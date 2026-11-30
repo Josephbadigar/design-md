@@ -5,7 +5,7 @@
 The DESIGN.md file for framer.com, in the Design tools and site builders category. [Sitepeel](https://sitepeel.dev/design-md/framer.com/) measured it from the live site.
 
 - Theme: dark
-- Fonts: GT Walsheim Medium, Inter
+- Fonts: GT Walsheim Medium, Inter Variable
 - Colors: `#000000` `#1F1F1F` `#FFFFFF` `#CCCCCC` `#0099FF`
 - Accent: `#FFFFFF`
 

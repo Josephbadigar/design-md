@@ -3,23 +3,23 @@
   "source": "https://sitepeel.dev/design-md/examples/",
   "license": "CC-BY-4.0",
   "credit": "Sitepeel (sitepeel.dev)",
-  "count": 319,
+  "count": 409,
   "categories": [
     {
       "name": "AI",
-      "count": 26
+      "count": 33
     },
     {
       "name": "Developer tools",
-      "count": 75
+      "count": 91
     },
     {
       "name": "UI and animation libraries",
-      "count": 30
+      "count": 47
     },
     {
       "name": "SaaS and productivity",
-      "count": 53
+      "count": 55
     },
     {
       "name": "Fintech and payments",
@@ -31,19 +31,19 @@
     },
     {
       "name": "Design tools and site builders",
-      "count": 36
+      "count": 62
     },
     {
       "name": "Inspiration",
-      "count": 14
+      "count": 15
     },
     {
       "name": "E-commerce and brands",
-      "count": 12
+      "count": 17
     },
     {
       "name": "Media and consumer apps",
-      "count": 14
+      "count": 23
     },
     {
       "name": "Security and privacy",
@@ -52,6 +52,14 @@
     {
       "name": "Agencies and studios",
       "count": 6
+    },
+    {
+      "name": "Hardware and devices",
+      "count": 4
+    },
+    {
+      "name": "Automotive",
+      "count": 3
     }
   ],
   "brands": [
@@ -59,23 +67,47 @@
       "name": "Anthropic",
       "host": "anthropic.com",
       "category": "AI",
-      "theme": "light",
+      "theme": "dark",
       "fonts": [
-        "anthropicSans",
-        "anthropicSerif"
+        "anthropicSerif",
+        "anthropicSans"
       ],
       "colors": [
-        "#F5F4ED",
-        "#FFFFFF",
-        "#FAF9F5",
         "#141413",
-        "#30302E"
+        "#30302E",
+        "#262624",
+        "#87867F",
+        "#B0AEA5",
+        "#E8E6DC"
       ],
-      "accent": "#141413",
+      "accent": "#E8E6DC",
       "file": "design-md/anthropic.com/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/anthropic.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/anthropic.com/",
       "screenshot": "https://sitepeel.dev/design-md/anthropic.com/screenshot.jpg"
+    },
+    {
+      "name": "Beautiful.ai",
+      "host": "beautiful.ai",
+      "category": "AI",
+      "theme": "dark",
+      "fonts": [
+        "Post Grotesk 2026",
+        "Post Grotesk"
+      ],
+      "colors": [
+        "#001A24",
+        "#00121A",
+        "#FFFFFF",
+        "#EEEEEE",
+        "#00B9FF",
+        "#52D0FF"
+      ],
+      "accent": "#00B9FF",
+      "file": "design-md/beautiful.ai/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/beautiful.ai/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/beautiful.ai/",
+      "screenshot": "https://sitepeel.dev/design-md/beautiful.ai/screenshot.jpg"
     },
     {
       "name": "bolt.new",
@@ -99,6 +131,29 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/bolt.new/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/bolt.new/",
       "screenshot": "https://sitepeel.dev/design-md/bolt.new/screenshot.jpg"
+    },
+    {
+      "name": "Claude",
+      "host": "claude.com",
+      "category": "AI",
+      "theme": "light",
+      "fonts": [
+        "anthropicSerif",
+        "anthropicSans"
+      ],
+      "colors": [
+        "#FAF9F5",
+        "#FFFFFF",
+        "#141413",
+        "#30302E",
+        "#D97757",
+        "#EBC9B7"
+      ],
+      "accent": "#D97757",
+      "file": "design-md/claude.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/claude.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/claude.com/",
+      "screenshot": "https://sitepeel.dev/design-md/claude.com/screenshot.jpg"
     },
     {
       "name": "Cohere",
@@ -126,17 +181,16 @@
       "name": "Cursor",
       "host": "cursor.com",
       "category": "AI",
-      "theme": "dark",
+      "theme": "light",
       "fonts": [
-        "CursorGothic",
-        "EB Garamond"
+        "CursorGothic"
       ],
       "colors": [
-        "#14120B",
-        "#201E18",
-        "#1B1913",
-        "#EDECEC",
-        "#969592",
+        "#F7F7F4",
+        "#EBEAE5",
+        "#F2F1ED",
+        "#26251E",
+        "#7A7974",
         "#F54E00"
       ],
       "accent": "#F54E00",
@@ -236,6 +290,27 @@
       "screenshot": "https://sitepeel.dev/design-md/granola.ai/screenshot.jpg"
     },
     {
+      "name": "Harvey",
+      "host": "harvey.ai",
+      "category": "AI",
+      "theme": "light",
+      "fonts": [
+        "HarveySerifFont",
+        "HarveySansFont"
+      ],
+      "colors": [
+        "#FAFAF9",
+        "#F2F1F0",
+        "#0F0E0D",
+        "#33312C"
+      ],
+      "accent": "#0F0E0D",
+      "file": "design-md/harvey.ai/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/harvey.ai/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/harvey.ai/",
+      "screenshot": "https://sitepeel.dev/design-md/harvey.ai/screenshot.jpg"
+    },
+    {
       "name": "HeyGen",
       "host": "heygen.com",
       "category": "AI",
@@ -257,6 +332,29 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/heygen.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/heygen.com/",
       "screenshot": "https://sitepeel.dev/design-md/heygen.com/screenshot.jpg"
+    },
+    {
+      "name": "Higgsfield",
+      "host": "higgsfield.ai",
+      "category": "AI",
+      "theme": "dark",
+      "fonts": [
+        "Space Grotesk",
+        "Inter"
+      ],
+      "colors": [
+        "#0F1113",
+        "#1C1E21",
+        "#000000",
+        "#F7F7F8",
+        "#9FA0A1",
+        "#D1FE17"
+      ],
+      "accent": "#D1FE17",
+      "file": "design-md/higgsfield.ai/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/higgsfield.ai/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/higgsfield.ai/",
+      "screenshot": "https://sitepeel.dev/design-md/higgsfield.ai/screenshot.jpg"
     },
     {
       "name": "Hugging Face",
@@ -281,6 +379,29 @@
       "screenshot": "https://sitepeel.dev/design-md/huggingface.co/screenshot.jpg"
     },
     {
+      "name": "Ideogram",
+      "host": "ideogram.ai",
+      "category": "AI",
+      "theme": "dark",
+      "fonts": [
+        "Exposure",
+        "Geist Variable"
+      ],
+      "colors": [
+        "#18426A",
+        "#15101F",
+        "#272038",
+        "#FFFFFF",
+        "#87878E",
+        "#BD9FFF"
+      ],
+      "accent": "#BD9FFF",
+      "file": "design-md/ideogram.ai/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/ideogram.ai/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/ideogram.ai/",
+      "screenshot": "https://sitepeel.dev/design-md/ideogram.ai/screenshot.jpg"
+    },
+    {
       "name": "Krea",
       "host": "krea.ai",
       "category": "AI",
@@ -301,6 +422,27 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/krea.ai/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/krea.ai/",
       "screenshot": "https://sitepeel.dev/design-md/krea.ai/screenshot.jpg"
+    },
+    {
+      "name": "Looka",
+      "host": "looka.com",
+      "category": "AI",
+      "theme": "light",
+      "fonts": [
+        "Circular"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F4F6F8",
+        "#676E8B",
+        "#5340FF",
+        "#E9C499"
+      ],
+      "accent": "#5340FF",
+      "file": "design-md/looka.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/looka.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/looka.com/",
+      "screenshot": "https://sitepeel.dev/design-md/looka.com/screenshot.jpg"
     },
     {
       "name": "Lovable",
@@ -348,20 +490,20 @@
       "name": "Mistral",
       "host": "mistral.ai",
       "category": "AI",
-      "theme": "dark",
+      "theme": "light",
       "fonts": [
         "ALTMistral",
         "Inter"
       ],
       "colors": [
-        "#101013",
-        "#1A1A1E",
-        "#FAFAF4",
-        "#A1A1AA",
-        "#FFAF01",
-        "#FF8204"
+        "#FBFBF8",
+        "#F5F4EF",
+        "#F4F4F5",
+        "#18181B",
+        "#27272A",
+        "#C4001D"
       ],
-      "accent": "#FFAF01",
+      "accent": "#C4001D",
       "file": "design-md/mistral.ai/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/mistral.ai/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/mistral.ai/",
@@ -479,6 +621,26 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/pinecone.io/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/pinecone.io/",
       "screenshot": "https://sitepeel.dev/design-md/pinecone.io/screenshot.jpg"
+    },
+    {
+      "name": "rabbit",
+      "host": "rabbit.tech",
+      "category": "AI",
+      "theme": "light",
+      "fonts": [
+        "powerGroteskFont"
+      ],
+      "colors": [
+        "#D5D8DC",
+        "#000000",
+        "#FF5705",
+        "#FF4612"
+      ],
+      "accent": "#FF5705",
+      "file": "design-md/rabbit.tech/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/rabbit.tech/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/rabbit.tech/",
+      "screenshot": "https://sitepeel.dev/design-md/rabbit.tech/screenshot.jpg"
     },
     {
       "name": "Replicate",
@@ -729,6 +891,29 @@
       "screenshot": "https://sitepeel.dev/design-md/betterstack.com/screenshot.jpg"
     },
     {
+      "name": "Bitbucket",
+      "host": "bitbucket.org",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "Charlie Display",
+        "Charlie Text"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F8F8F8",
+        "#FAFBFC",
+        "#292A2E",
+        "#091E42",
+        "#1868DB"
+      ],
+      "accent": "#1868DB",
+      "file": "design-md/bitbucket.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/bitbucket.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/bitbucket.org/",
+      "screenshot": "https://sitepeel.dev/design-md/bitbucket.org/screenshot.jpg"
+    },
+    {
       "name": "Bun",
       "host": "bun.sh",
       "category": "Developer tools",
@@ -782,16 +967,39 @@
       ],
       "colors": [
         "#FF5E1F",
-        "#1F1F1F",
-        "#FFFBF5",
+        "#262626",
+        "#FFFFFF",
         "#FF5F08",
         "#FF9910"
       ],
-      "accent": "#FF5E1F",
+      "accent": "#FF5F08",
       "file": "design-md/cloudflare.com/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/cloudflare.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/cloudflare.com/",
       "screenshot": "https://sitepeel.dev/design-md/cloudflare.com/screenshot.jpg"
+    },
+    {
+      "name": "CodeSandbox",
+      "host": "codesandbox.io",
+      "category": "Developer tools",
+      "theme": "dark",
+      "fonts": [
+        "TWK Everett",
+        "Inter"
+      ],
+      "colors": [
+        "#161616",
+        "#1D1D1D",
+        "#0E0E0E",
+        "#F0F0F0",
+        "#A3A3A3",
+        "#DCFF50"
+      ],
+      "accent": "#DCFF50",
+      "file": "design-md/codesandbox.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/codesandbox.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/codesandbox.io/",
+      "screenshot": "https://sitepeel.dev/design-md/codesandbox.io/screenshot.jpg"
     },
     {
       "name": "Convex",
@@ -815,6 +1023,28 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/convex.dev/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/convex.dev/",
       "screenshot": "https://sitepeel.dev/design-md/convex.dev/screenshot.jpg"
+    },
+    {
+      "name": "Coolify",
+      "host": "coolify.io",
+      "category": "Developer tools",
+      "theme": "dark",
+      "fonts": [
+        "Geist Sans"
+      ],
+      "colors": [
+        "#0A0A0A",
+        "#B4B4B4",
+        "#F2F2F2",
+        "#6B16ED",
+        "#FCD452",
+        "#22C55E"
+      ],
+      "accent": "#6B16ED",
+      "file": "design-md/coolify.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/coolify.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/coolify.io/",
+      "screenshot": "https://sitepeel.dev/design-md/coolify.io/screenshot.jpg"
     },
     {
       "name": "Cypress",
@@ -953,6 +1183,49 @@
       "screenshot": "https://sitepeel.dev/design-md/docker.com/screenshot.jpg"
     },
     {
+      "name": "Docusaurus",
+      "host": "docusaurus.io",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "system fonts"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#EBEDF0",
+        "#1C1E21",
+        "#606770",
+        "#25C19F",
+        "#54C7EC"
+      ],
+      "accent": "#25C19F",
+      "file": "design-md/docusaurus.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/docusaurus.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/docusaurus.io/",
+      "screenshot": "https://sitepeel.dev/design-md/docusaurus.io/screenshot.jpg"
+    },
+    {
+      "name": "egghead.io",
+      "host": "egghead.io",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "system fonts"
+      ],
+      "colors": [
+        "#F9FAFB",
+        "#FFFFFF",
+        "#000000",
+        "#111827",
+        "#2563EB"
+      ],
+      "accent": "#000000",
+      "file": "design-md/egghead.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/egghead.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/egghead.io/",
+      "screenshot": "https://sitepeel.dev/design-md/egghead.io/screenshot.jpg"
+    },
+    {
       "name": "Expo",
       "host": "expo.dev",
       "category": "Developer tools",
@@ -1039,6 +1312,29 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/fly.io/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/fly.io/",
       "screenshot": "https://sitepeel.dev/design-md/fly.io/screenshot.jpg"
+    },
+    {
+      "name": "GitBook",
+      "host": "gitbook.com",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "General Sans Variable Variable Bold",
+        "Aeonik Regular"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#EFEEED",
+        "#FAFAF9",
+        "#1C1917",
+        "#57534D",
+        "#FE551B"
+      ],
+      "accent": "#1C1917",
+      "file": "design-md/gitbook.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/gitbook.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/gitbook.com/",
+      "screenshot": "https://sitepeel.dev/design-md/gitbook.com/screenshot.jpg"
     },
     {
       "name": "GitHub",
@@ -1153,6 +1449,29 @@
       "screenshot": "https://sitepeel.dev/design-md/cloud.google.com/screenshot.jpg"
     },
     {
+      "name": "Gradio",
+      "host": "gradio.app",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "IBM Plex Sans",
+        "IBM Plex Mono"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F4F4F5",
+        "#F9FAFB",
+        "#171717",
+        "#1F2937",
+        "#FF7C00"
+      ],
+      "accent": "#FF7C00",
+      "file": "design-md/gradio.app/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/gradio.app/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/gradio.app/",
+      "screenshot": "https://sitepeel.dev/design-md/gradio.app/screenshot.jpg"
+    },
+    {
       "name": "Grafana Labs",
       "host": "grafana.com",
       "category": "Developer tools",
@@ -1174,6 +1493,29 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/grafana.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/grafana.com/",
       "screenshot": "https://sitepeel.dev/design-md/grafana.com/screenshot.jpg"
+    },
+    {
+      "name": "Haskell",
+      "host": "haskell.org",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "Source Sans 3",
+        "Raleway"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#CCCCCC",
+        "#333333",
+        "#666666",
+        "#9E358F",
+        "#8B2F7E"
+      ],
+      "accent": "#9E358F",
+      "file": "design-md/haskell.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/haskell.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/haskell.org/",
+      "screenshot": "https://sitepeel.dev/design-md/haskell.org/screenshot.jpg"
     },
     {
       "name": "Heroku",
@@ -1285,6 +1627,74 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/jetbrains.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/jetbrains.com/",
       "screenshot": "https://sitepeel.dev/design-md/jetbrains.com/screenshot.jpg"
+    },
+    {
+      "name": "jQuery",
+      "host": "jquery.com",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "Cairo",
+        "Helvetica Neue"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#ECECEC",
+        "#EFEFEF",
+        "#333333",
+        "#4D4D4D",
+        "#0769AD"
+      ],
+      "accent": "#0769AD",
+      "file": "design-md/jquery.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/jquery.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/jquery.com/",
+      "screenshot": "https://sitepeel.dev/design-md/jquery.com/screenshot.jpg"
+    },
+    {
+      "name": "Jupyter",
+      "host": "jupyter.org",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "Myriad Pro",
+        "Helvetica Neue"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F5F5F5",
+        "#333333",
+        "#616161",
+        "#E46E2E",
+        "#C5540B"
+      ],
+      "accent": "#E46E2E",
+      "file": "design-md/jupyter.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/jupyter.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/jupyter.org/",
+      "screenshot": "https://sitepeel.dev/design-md/jupyter.org/screenshot.jpg"
+    },
+    {
+      "name": "Kubernetes",
+      "host": "kubernetes.io",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "Open Sans"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F9F9F9",
+        "#212529",
+        "#495057",
+        "#326CE5",
+        "#ADC4F5"
+      ],
+      "accent": "#326CE5",
+      "file": "design-md/kubernetes.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/kubernetes.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/kubernetes.io/",
+      "screenshot": "https://sitepeel.dev/design-md/kubernetes.io/screenshot.jpg"
     },
     {
       "name": "Laravel",
@@ -1493,6 +1903,29 @@
       "screenshot": "https://sitepeel.dev/design-md/netlify.com/screenshot.jpg"
     },
     {
+      "name": "New Relic",
+      "host": "newrelic.com",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "Mona Sans",
+        "Inter"
+      ],
+      "colors": [
+        "#F1F0E4",
+        "#E5E4D8",
+        "#080F11",
+        "#898E91",
+        "#1CE783",
+        "#FF7F4D"
+      ],
+      "accent": "#1CE783",
+      "file": "design-md/newrelic.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/newrelic.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/newrelic.com/",
+      "screenshot": "https://sitepeel.dev/design-md/newrelic.com/screenshot.jpg"
+    },
+    {
       "name": "Next.js",
       "host": "nextjs.org",
       "category": "Developer tools",
@@ -1559,6 +1992,28 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/nodejs.org/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/nodejs.org/",
       "screenshot": "https://sitepeel.dev/design-md/nodejs.org/screenshot.jpg"
+    },
+    {
+      "name": "NumPy",
+      "host": "numpy.org",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "system fonts"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#EFEFEF",
+        "#222832",
+        "#75715E",
+        "#013243",
+        "#0A7D91"
+      ],
+      "accent": "#013243",
+      "file": "design-md/numpy.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/numpy.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/numpy.org/",
+      "screenshot": "https://sitepeel.dev/design-md/numpy.org/screenshot.jpg"
     },
     {
       "name": "Nuxt",
@@ -1686,6 +2141,28 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/postman.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/postman.com/",
       "screenshot": "https://sitepeel.dev/design-md/postman.com/screenshot.jpg"
+    },
+    {
+      "name": "Prettier",
+      "host": "prettier.io",
+      "category": "Developer tools",
+      "theme": "dark",
+      "fonts": [
+        "system fonts"
+      ],
+      "colors": [
+        "#1A2B34",
+        "#20232A",
+        "#FFFFFF",
+        "#EBEDF0",
+        "#F8BC45",
+        "#F6914D"
+      ],
+      "accent": "#F8BC45",
+      "file": "design-md/prettier.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/prettier.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/prettier.io/",
+      "screenshot": "https://sitepeel.dev/design-md/prettier.io/screenshot.jpg"
     },
     {
       "name": "Prisma",
@@ -2117,6 +2594,28 @@
       "screenshot": "https://sitepeel.dev/design-md/swagger.io/screenshot.jpg"
     },
     {
+      "name": "Tauri",
+      "host": "tauri.app",
+      "category": "Developer tools",
+      "theme": "light",
+      "fonts": [
+        "system fonts"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#FCE8EF",
+        "#F6F7F9",
+        "#23262F",
+        "#17181C",
+        "#0963B5"
+      ],
+      "accent": "#0963B5",
+      "file": "design-md/tauri.app/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/tauri.app/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/tauri.app/",
+      "screenshot": "https://sitepeel.dev/design-md/tauri.app/screenshot.jpg"
+    },
+    {
       "name": "Twilio",
       "host": "twilio.com",
       "category": "Developer tools",
@@ -2176,10 +2675,9 @@
         "#EBEBEB",
         "#FFFFFF",
         "#171717",
-        "#4D4D4D",
-        "#BA1638"
+        "#4D4D4D"
       ],
-      "accent": "#BA1638",
+      "accent": "#171717",
       "file": "design-md/vercel.com/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/vercel.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/vercel.com/",
@@ -2221,10 +2719,10 @@
         "#14121A",
         "#FFFFFF",
         "#BABABC",
-        "#9AC8FF",
+        "#022EB9",
         "#B39AFF"
       ],
-      "accent": "#9AC8FF",
+      "accent": "#022EB9",
       "file": "design-md/vite.dev/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/vite.dev/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/vite.dev/",
@@ -2273,6 +2771,29 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/warp.dev/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/warp.dev/",
       "screenshot": "https://sitepeel.dev/design-md/warp.dev/screenshot.jpg"
+    },
+    {
+      "name": "webpack",
+      "host": "webpack.js.org",
+      "category": "Developer tools",
+      "theme": "dark",
+      "fonts": [
+        "Source Sans Pro",
+        "Source Serif Pro"
+      ],
+      "colors": [
+        "#2B3A42",
+        "#E1E6E9",
+        "#F2F2F2",
+        "#666666",
+        "#1D78C1",
+        "#53B7E6"
+      ],
+      "accent": "#666666",
+      "file": "design-md/webpack.js.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/webpack.js.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/webpack.js.org/",
+      "screenshot": "https://sitepeel.dev/design-md/webpack.js.org/screenshot.jpg"
     },
     {
       "name": "WorkOS",
@@ -2343,6 +2864,29 @@
       "screenshot": "https://sitepeel.dev/design-md/ui.aceternity.com/screenshot.jpg"
     },
     {
+      "name": "Anime.js",
+      "host": "animejs.com",
+      "category": "UI and animation libraries",
+      "theme": "dark",
+      "fonts": [
+        "DIN",
+        "Mono"
+      ],
+      "colors": [
+        "#252423",
+        "#4B2A29",
+        "#2A2928",
+        "#F6F4F2",
+        "#D5D3D1",
+        "#FF4B4B"
+      ],
+      "accent": "#FF4B4B",
+      "file": "design-md/animejs.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/animejs.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/animejs.com/",
+      "screenshot": "https://sitepeel.dev/design-md/animejs.com/screenshot.jpg"
+    },
+    {
       "name": "Ant Design",
       "host": "ant.design",
       "category": "UI and animation libraries",
@@ -2365,6 +2909,29 @@
       "screenshot": "https://sitepeel.dev/design-md/ant.design/screenshot.jpg"
     },
     {
+      "name": "Ark UI",
+      "host": "ark-ui.com",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "Wix Madefor Text",
+        "ui-monospace"
+      ],
+      "colors": [
+        "#FDFDFC",
+        "#FFFFFF",
+        "#21201C",
+        "#63635E",
+        "#EB5E41",
+        "#FF7B72"
+      ],
+      "accent": "#EB5E41",
+      "file": "design-md/ark-ui.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/ark-ui.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/ark-ui.com/",
+      "screenshot": "https://sitepeel.dev/design-md/ark-ui.com/screenshot.jpg"
+    },
+    {
       "name": "Bootstrap",
       "host": "getbootstrap.com",
       "category": "UI and animation libraries",
@@ -2385,6 +2952,28 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/getbootstrap.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/getbootstrap.com/",
       "screenshot": "https://sitepeel.dev/design-md/getbootstrap.com/screenshot.jpg"
+    },
+    {
+      "name": "Bulma",
+      "host": "bulma.io",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "Inter"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F3F4F6",
+        "#F9FAFB",
+        "#404654",
+        "#69748C",
+        "#00D1B2"
+      ],
+      "accent": "#00D1B2",
+      "file": "design-md/bulma.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/bulma.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/bulma.io/",
+      "screenshot": "https://sitepeel.dev/design-md/bulma.io/screenshot.jpg"
     },
     {
       "name": "Chakra UI",
@@ -2432,6 +3021,28 @@
       "screenshot": "https://sitepeel.dev/design-md/codemirror.net/screenshot.jpg"
     },
     {
+      "name": "coss.com",
+      "host": "coss.com",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "fontCalSans",
+        "fontText"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F5F5F5",
+        "#181818",
+        "#626262",
+        "#2B7FFF"
+      ],
+      "accent": "#181818",
+      "file": "design-md/coss.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/coss.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/coss.com/",
+      "screenshot": "https://sitepeel.dev/design-md/coss.com/screenshot.jpg"
+    },
+    {
       "name": "daisyUI",
       "host": "daisyui.com",
       "category": "UI and animation libraries",
@@ -2452,6 +3063,28 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/daisyui.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/daisyui.com/",
       "screenshot": "https://sitepeel.dev/design-md/daisyui.com/screenshot.jpg"
+    },
+    {
+      "name": "Element Plus",
+      "host": "element-plus.org",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "Inter"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F2F2F2",
+        "#ECF5FF",
+        "#303133",
+        "#606266",
+        "#409EFF"
+      ],
+      "accent": "#409EFF",
+      "file": "design-md/element-plus.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/element-plus.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/element-plus.org/",
+      "screenshot": "https://sitepeel.dev/design-md/element-plus.org/screenshot.jpg"
     },
     {
       "name": "Flowbite",
@@ -2520,6 +3153,28 @@
       "screenshot": "https://sitepeel.dev/design-md/fontawesome.com/screenshot.jpg"
     },
     {
+      "name": "Foundation",
+      "host": "get.foundation",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "Proxima Nova",
+        "Proxima Nova Condensed"
+      ],
+      "colors": [
+        "#FEFEFE",
+        "#0A0A0A",
+        "#333333",
+        "#1583CC",
+        "#1779BA"
+      ],
+      "accent": "#1583CC",
+      "file": "design-md/get.foundation/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/get.foundation/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/get.foundation/",
+      "screenshot": "https://sitepeel.dev/design-md/get.foundation/screenshot.jpg"
+    },
+    {
       "name": "GSAP",
       "host": "gsap.com",
       "category": "UI and animation libraries",
@@ -2540,6 +3195,26 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/gsap.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/gsap.com/",
       "screenshot": "https://sitepeel.dev/design-md/gsap.com/screenshot.jpg"
+    },
+    {
+      "name": "Headless UI",
+      "host": "headlessui.com",
+      "category": "UI and animation libraries",
+      "theme": "dark",
+      "fonts": [
+        "Inter var",
+        "ui-monospace"
+      ],
+      "colors": [
+        "#000000",
+        "#FFFFFF",
+        "#74D4FF"
+      ],
+      "accent": "#74D4FF",
+      "file": "design-md/headlessui.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/headlessui.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/headlessui.com/",
+      "screenshot": "https://sitepeel.dev/design-md/headlessui.com/screenshot.jpg"
     },
     {
       "name": "Heroicons",
@@ -2607,6 +3282,72 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/highcharts.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/highcharts.com/",
       "screenshot": "https://sitepeel.dev/design-md/highcharts.com/screenshot.jpg"
+    },
+    {
+      "name": "Iconify Design",
+      "host": "iconify.design",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "Inter"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F8F8F8",
+        "#3C3C43",
+        "#67676C",
+        "#026C9C",
+        "#BA3329"
+      ],
+      "accent": "#026C9C",
+      "file": "design-md/iconify.design/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/iconify.design/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/iconify.design/",
+      "screenshot": "https://sitepeel.dev/design-md/iconify.design/screenshot.jpg"
+    },
+    {
+      "name": "Leaflet",
+      "host": "leafletjs.com",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "Lucida Console"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#757575",
+        "#178400",
+        "#0550AE",
+        "#CF222E"
+      ],
+      "accent": "#178400",
+      "file": "design-md/leafletjs.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/leafletjs.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/leafletjs.com/",
+      "screenshot": "https://sitepeel.dev/design-md/leafletjs.com/screenshot.jpg"
+    },
+    {
+      "name": "Lexical",
+      "host": "lexical.dev",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "Arial"
+      ],
+      "colors": [
+        "#FAFAFA",
+        "#FFFFFF",
+        "#FFFBEB",
+        "#1C1E21",
+        "#3F3F46",
+        "#51A2FF"
+      ],
+      "accent": "#51A2FF",
+      "file": "design-md/lexical.dev/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/lexical.dev/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/lexical.dev/",
+      "screenshot": "https://sitepeel.dev/design-md/lexical.dev/screenshot.jpg"
     },
     {
       "name": "Lucide",
@@ -2742,6 +3483,27 @@
       "screenshot": "https://sitepeel.dev/design-md/mui.com/screenshot.jpg"
     },
     {
+      "name": "p5.js",
+      "host": "p5js.org",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "National Park"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#F1678E",
+        "#1E32AA",
+        "#ED225D"
+      ],
+      "accent": "#F1678E",
+      "file": "design-md/p5js.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/p5js.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/p5js.org/",
+      "screenshot": "https://sitepeel.dev/design-md/p5js.org/screenshot.jpg"
+    },
+    {
       "name": "Phosphor Icons",
       "host": "phosphoricons.com",
       "category": "UI and animation libraries",
@@ -2763,6 +3525,28 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/phosphoricons.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/phosphoricons.com/",
       "screenshot": "https://sitepeel.dev/design-md/phosphoricons.com/screenshot.jpg"
+    },
+    {
+      "name": "PlayCanvas",
+      "host": "playcanvas.com",
+      "category": "UI and animation libraries",
+      "theme": "dark",
+      "fonts": [
+        "Proxima Nova"
+      ],
+      "colors": [
+        "#20292B",
+        "#283538",
+        "#182326",
+        "#FFFFFF",
+        "#B1B8BA",
+        "#F16726"
+      ],
+      "accent": "#F16726",
+      "file": "design-md/playcanvas.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/playcanvas.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/playcanvas.com/",
+      "screenshot": "https://sitepeel.dev/design-md/playcanvas.com/screenshot.jpg"
     },
     {
       "name": "Primer",
@@ -2823,13 +3607,34 @@
         "#0E0B13",
         "#FFFFFF",
         "#F6F4F9",
-        "#F4F2F7"
+        "#A963FE"
       ],
-      "accent": "#F4F2F7",
+      "accent": "#A963FE",
       "file": "design-md/reactbits.dev/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/reactbits.dev/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/reactbits.dev/",
       "screenshot": "https://sitepeel.dev/design-md/reactbits.dev/screenshot.jpg"
+    },
+    {
+      "name": "Remix Icon",
+      "host": "remixicon.com",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "OpenSans"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#E1E6F0",
+        "#EBEFF7",
+        "#1A2947",
+        "#5D667A"
+      ],
+      "accent": "#1A2947",
+      "file": "design-md/remixicon.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/remixicon.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/remixicon.com/",
+      "screenshot": "https://sitepeel.dev/design-md/remixicon.com/screenshot.jpg"
     },
     {
       "name": "Salesforce Lightning Design System",
@@ -2899,6 +3704,28 @@
       "screenshot": "https://sitepeel.dev/design-md/ui.shadcn.com/screenshot.jpg"
     },
     {
+      "name": "Sonner",
+      "host": "sonner.emilkowal.ski",
+      "category": "UI and animation libraries",
+      "theme": "light",
+      "fonts": [
+        "Inter",
+        "Mono"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F3F3F3",
+        "#FCFCFC",
+        "#171717",
+        "#6F6F6F"
+      ],
+      "accent": "#171717",
+      "file": "design-md/sonner.emilkowal.ski/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/sonner.emilkowal.ski/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/sonner.emilkowal.ski/",
+      "screenshot": "https://sitepeel.dev/design-md/sonner.emilkowal.ski/screenshot.jpg"
+    },
+    {
       "name": "Storybook",
       "host": "storybook.js.org",
       "category": "UI and animation libraries",
@@ -2919,6 +3746,25 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/storybook.js.org/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/storybook.js.org/",
       "screenshot": "https://sitepeel.dev/design-md/storybook.js.org/screenshot.jpg"
+    },
+    {
+      "name": "Swiper",
+      "host": "swiperjs.com",
+      "category": "UI and animation libraries",
+      "theme": "dark",
+      "fonts": [
+        "Inter"
+      ],
+      "colors": [
+        "#000000",
+        "#FFFFFF",
+        "#5CAEFF"
+      ],
+      "accent": "#5CAEFF",
+      "file": "design-md/swiperjs.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/swiperjs.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/swiperjs.com/",
+      "screenshot": "https://sitepeel.dev/design-md/swiperjs.com/screenshot.jpg"
     },
     {
       "name": "Tailwind CSS",
@@ -2944,6 +3790,26 @@
       "screenshot": "https://sitepeel.dev/design-md/tailwindcss.com/screenshot.jpg"
     },
     {
+      "name": "Theatre.js",
+      "host": "theatrejs.com",
+      "category": "UI and animation libraries",
+      "theme": "dark",
+      "fonts": [
+        "Inter"
+      ],
+      "colors": [
+        "#14181C",
+        "#B9BABB",
+        "#A1A3A4",
+        "#FFFFFF"
+      ],
+      "accent": "#FFFFFF",
+      "file": "design-md/theatrejs.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/theatrejs.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/theatrejs.com/",
+      "screenshot": "https://sitepeel.dev/design-md/theatrejs.com/screenshot.jpg"
+    },
+    {
       "name": "Tremor",
       "host": "tremor.so",
       "category": "UI and animation libraries",
@@ -2964,6 +3830,29 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/tremor.so/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/tremor.so/",
       "screenshot": "https://sitepeel.dev/design-md/tremor.so/screenshot.jpg"
+    },
+    {
+      "name": "Uiverse",
+      "host": "uiverse.io",
+      "category": "UI and animation libraries",
+      "theme": "dark",
+      "fonts": [
+        "Montserrat",
+        "Inter"
+      ],
+      "colors": [
+        "#080808",
+        "#111111",
+        "#000000",
+        "#9CA3AF",
+        "#F2F2F2",
+        "#4F46E5"
+      ],
+      "accent": "#4F46E5",
+      "file": "design-md/uiverse.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/uiverse.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/uiverse.io/",
+      "screenshot": "https://sitepeel.dev/design-md/uiverse.io/screenshot.jpg"
     },
     {
       "name": "Vuetify",
@@ -3131,10 +4020,10 @@
       ],
       "colors": [
         "#FFFFFF",
-        "#F4F5F6",
+        "#E8F0FF",
         "#FAFAFB",
-        "#1C1D1F",
-        "#232529",
+        "#242629",
+        "#2E3238",
         "#202124"
       ],
       "accent": "#202124",
@@ -3219,12 +4108,12 @@
         "Wulkan Text"
       ],
       "colors": [
-        "#F5F3EE",
-        "#FFFFFF",
         "#FCFBF8",
+        "#FFFFFF",
         "#071A31",
         "#3D464E",
-        "#C3DFFE"
+        "#C3DFFE",
+        "#467DCA"
       ],
       "accent": "#C3DFFE",
       "file": "design-md/calendly.com/DESIGN.md",
@@ -3636,6 +4525,28 @@
       "screenshot": "https://sitepeel.dev/design-md/linear.app/screenshot.jpg"
     },
     {
+      "name": "Logseq",
+      "host": "logseq.com",
+      "category": "SaaS and productivity",
+      "theme": "dark",
+      "fonts": [
+        "system fonts"
+      ],
+      "colors": [
+        "#01222A",
+        "#F3F4F6",
+        "#8EC2C2",
+        "#195D6C",
+        "#023643",
+        "#0369A1"
+      ],
+      "accent": "#195D6C",
+      "file": "design-md/logseq.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/logseq.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/logseq.com/",
+      "screenshot": "https://sitepeel.dev/design-md/logseq.com/screenshot.jpg"
+    },
+    {
       "name": "Loom",
       "host": "loom.com",
       "category": "SaaS and productivity",
@@ -3798,16 +4709,18 @@
       "category": "SaaS and productivity",
       "theme": "light",
       "fonts": [
-        "ABC Favorit Regular",
-        "ABC Favorit Medium"
+        "ABC Favorit Medium",
+        "ABC Favorit Regular"
       ],
       "colors": [
         "#FFFFFF",
-        "#000000",
-        "#0A2414",
+        "#252D2A",
+        "#1F1F28",
+        "#1B6646",
+        "#00AB5F",
         "#1AD379"
       ],
-      "accent": "#1AD379",
+      "accent": "#1B6646",
       "file": "design-md/plain.com/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/plain.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/plain.com/",
@@ -4144,6 +5057,29 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/zendesk.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/zendesk.com/",
       "screenshot": "https://sitepeel.dev/design-md/zendesk.com/screenshot.jpg"
+    },
+    {
+      "name": "Zoho",
+      "host": "zoho.com",
+      "category": "SaaS and productivity",
+      "theme": "light",
+      "fonts": [
+        "Zoho Puvi Regular",
+        "Zoho Puvi Medium"
+      ],
+      "colors": [
+        "#F8F9FB",
+        "#FFFFFF",
+        "#F3F5F9",
+        "#000000",
+        "#333333",
+        "#FED600"
+      ],
+      "accent": "#FED600",
+      "file": "design-md/zoho.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/zoho.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/zoho.com/",
+      "screenshot": "https://sitepeel.dev/design-md/zoho.com/screenshot.jpg"
     },
     {
       "name": "Zoom",
@@ -4490,7 +5426,6 @@
       ],
       "colors": [
         "#171721",
-        "#1E1E2A",
         "#EDEDF3",
         "#C3C3CC",
         "#5266EB"
@@ -4778,7 +5713,7 @@
       ],
       "colors": [
         "#FFFFFF",
-        "#F5F5FF",
+        "#EDFBE0",
         "#F8FAFD",
         "#061B31",
         "#50617A",
@@ -5304,6 +6239,49 @@
       "screenshot": "https://sitepeel.dev/design-md/fonts.adobe.com/screenshot.jpg"
     },
     {
+      "name": "Affinity",
+      "host": "affinity.studio",
+      "category": "Design tools and site builders",
+      "theme": "dark",
+      "fonts": [
+        "Affinity Serif Variable",
+        "Canva Sans"
+      ],
+      "colors": [
+        "#000000",
+        "#2C2828",
+        "#1D1F26",
+        "#FFFFFF",
+        "#C4C4C4",
+        "#A7F175"
+      ],
+      "accent": "#A7F175",
+      "file": "design-md/affinity.studio/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/affinity.studio/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/affinity.studio/",
+      "screenshot": "https://sitepeel.dev/design-md/affinity.studio/screenshot.jpg"
+    },
+    {
+      "name": "Axure",
+      "host": "axure.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Inter"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#101828",
+        "#314158",
+        "#155DFC"
+      ],
+      "accent": "#155DFC",
+      "file": "design-md/axure.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/axure.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/axure.com/",
+      "screenshot": "https://sitepeel.dev/design-md/axure.com/screenshot.jpg"
+    },
+    {
       "name": "Balsamiq",
       "host": "balsamiq.com",
       "category": "Design tools and site builders",
@@ -5367,6 +6345,29 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/bubble.io/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/bubble.io/",
       "screenshot": "https://sitepeel.dev/design-md/bubble.io/screenshot.jpg"
+    },
+    {
+      "name": "Builder.io",
+      "host": "builder.io",
+      "category": "Design tools and site builders",
+      "theme": "dark",
+      "fonts": [
+        "Geist",
+        "Geist Mono"
+      ],
+      "colors": [
+        "#0A0A0A",
+        "#0F0F0F",
+        "#AEADAC",
+        "#9C9C9C",
+        "#01C8F1",
+        "#0FDFBA"
+      ],
+      "accent": "#01C8F1",
+      "file": "design-md/builder.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/builder.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/builder.io/",
+      "screenshot": "https://sitepeel.dev/design-md/builder.io/screenshot.jpg"
     },
     {
       "name": "CleanShot X",
@@ -5501,6 +6502,28 @@
       "screenshot": "https://sitepeel.dev/design-md/drawio.com/screenshot.jpg"
     },
     {
+      "name": "Eraser",
+      "host": "eraser.io",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Inter var"
+      ],
+      "colors": [
+        "#FCFBF9",
+        "#F2FAFB",
+        "#FDFDFD",
+        "#242424",
+        "#3A3A3A",
+        "#2866DF"
+      ],
+      "accent": "#2866DF",
+      "file": "design-md/eraser.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/eraser.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/eraser.io/",
+      "screenshot": "https://sitepeel.dev/design-md/eraser.io/screenshot.jpg"
+    },
+    {
       "name": "Excalidraw",
       "host": "excalidraw.com",
       "category": "Design tools and site builders",
@@ -5572,7 +6595,7 @@
       "theme": "dark",
       "fonts": [
         "GT Walsheim Medium",
-        "Inter"
+        "Inter Variable"
       ],
       "colors": [
         "#000000",
@@ -5610,6 +6633,28 @@
       "screenshot": "https://sitepeel.dev/design-md/gimp.org/screenshot.jpg"
     },
     {
+      "name": "Glide",
+      "host": "glideapps.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "bootonFont",
+        "affairsFont"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#EBEBEB",
+        "#000000",
+        "#2E2E2B",
+        "#1D6F42"
+      ],
+      "accent": "#000000",
+      "file": "design-md/glideapps.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/glideapps.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/glideapps.com/",
+      "screenshot": "https://sitepeel.dev/design-md/glideapps.com/screenshot.jpg"
+    },
+    {
       "name": "Google Fonts",
       "host": "fonts.google.com",
       "category": "Design tools and site builders",
@@ -5633,6 +6678,28 @@
       "screenshot": "https://sitepeel.dev/design-md/fonts.google.com/screenshot.jpg"
     },
     {
+      "name": "Haikei",
+      "host": "haikei.app",
+      "category": "Design tools and site builders",
+      "theme": "dark",
+      "fonts": [
+        "system fonts"
+      ],
+      "colors": [
+        "#0C0D0F",
+        "#191B1F",
+        "#FFFFFF",
+        "#BCC0C4",
+        "#8B7AF4",
+        "#A092F6"
+      ],
+      "accent": "#8B7AF4",
+      "file": "design-md/haikei.app/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/haikei.app/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/haikei.app/",
+      "screenshot": "https://sitepeel.dev/design-md/haikei.app/screenshot.jpg"
+    },
+    {
       "name": "Icons8",
       "host": "icons8.com",
       "category": "Design tools and site builders",
@@ -5653,6 +6720,51 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/icons8.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/icons8.com/",
       "screenshot": "https://sitepeel.dev/design-md/icons8.com/screenshot.jpg"
+    },
+    {
+      "name": "IconScout",
+      "host": "iconscout.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Averta"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#E7F7FE",
+        "#F5F7FD",
+        "#000000",
+        "#1B2026",
+        "#2479FF"
+      ],
+      "accent": "#2479FF",
+      "file": "design-md/iconscout.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/iconscout.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/iconscout.com/",
+      "screenshot": "https://sitepeel.dev/design-md/iconscout.com/screenshot.jpg"
+    },
+    {
+      "name": "Inkscape",
+      "host": "inkscape.org",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "LinuxLibertineDisplayORegular",
+        "EuphoriaScript"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#CCCCCC",
+        "#333333",
+        "#666666",
+        "#D55500",
+        "#F7D6B5"
+      ],
+      "accent": "#D55500",
+      "file": "design-md/inkscape.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/inkscape.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/inkscape.org/",
+      "screenshot": "https://sitepeel.dev/design-md/inkscape.org/screenshot.jpg"
     },
     {
       "name": "Jitter",
@@ -5678,6 +6790,29 @@
       "screenshot": "https://sitepeel.dev/design-md/jitter.video/screenshot.jpg"
     },
     {
+      "name": "Krita",
+      "host": "krita.org",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Quicksand",
+        "Inter"
+      ],
+      "colors": [
+        "#FCFCFC",
+        "#FFFFFF",
+        "#403F58",
+        "#347296",
+        "#369DC5",
+        "#54A3D8"
+      ],
+      "accent": "#347296",
+      "file": "design-md/krita.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/krita.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/krita.org/",
+      "screenshot": "https://sitepeel.dev/design-md/krita.org/screenshot.jpg"
+    },
+    {
       "name": "LottieFiles",
       "host": "lottiefiles.com",
       "category": "Design tools and site builders",
@@ -5701,6 +6836,28 @@
       "screenshot": "https://sitepeel.dev/design-md/lottiefiles.com/screenshot.jpg"
     },
     {
+      "name": "Lottielab",
+      "host": "lottielab.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Plus Jakarta Sans"
+      ],
+      "colors": [
+        "#F3F4F6",
+        "#FFF6EF",
+        "#F6F6F6",
+        "#111827",
+        "#2F2B4A",
+        "#7270FF"
+      ],
+      "accent": "#7270FF",
+      "file": "design-md/lottielab.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/lottielab.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/lottielab.com/",
+      "screenshot": "https://sitepeel.dev/design-md/lottielab.com/screenshot.jpg"
+    },
+    {
       "name": "Maxon",
       "host": "maxon.net",
       "category": "Design tools and site builders",
@@ -5719,6 +6876,52 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/maxon.net/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/maxon.net/",
       "screenshot": "https://sitepeel.dev/design-md/maxon.net/screenshot.jpg"
+    },
+    {
+      "name": "Mural",
+      "host": "mural.co",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "STK Bureau",
+        "ABC Social"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F3F3F3",
+        "#FBFBFB",
+        "#000000",
+        "#808080",
+        "#00C27A"
+      ],
+      "accent": "#00C27A",
+      "file": "design-md/mural.co/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/mural.co/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/mural.co/",
+      "screenshot": "https://sitepeel.dev/design-md/mural.co/screenshot.jpg"
+    },
+    {
+      "name": "MyFonts",
+      "host": "myfonts.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "HelveticaNowMTText",
+        "HelveticaNowMTDisplayMedium"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#E7EAEE",
+        "#F4F4F4",
+        "#313945",
+        "#4A4A4A",
+        "#1B73E8"
+      ],
+      "accent": "#1B73E8",
+      "file": "design-md/myfonts.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/myfonts.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/myfonts.com/",
+      "screenshot": "https://sitepeel.dev/design-md/myfonts.com/screenshot.jpg"
     },
     {
       "name": "Namecheap",
@@ -5741,6 +6944,28 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/namecheap.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/namecheap.com/",
       "screenshot": "https://sitepeel.dev/design-md/namecheap.com/screenshot.jpg"
+    },
+    {
+      "name": "Origami Studio",
+      "host": "origami.design",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Sf ui display"
+      ],
+      "colors": [
+        "#ECECEC",
+        "#FFFFFF",
+        "#232323",
+        "#5E5E5E",
+        "#008EF4",
+        "#0070C4"
+      ],
+      "accent": "#008EF4",
+      "file": "design-md/origami.design/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/origami.design/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/origami.design/",
+      "screenshot": "https://sitepeel.dev/design-md/origami.design/screenshot.jpg"
     },
     {
       "name": "Pangram Pangram",
@@ -5831,6 +7056,47 @@
       "screenshot": "https://sitepeel.dev/design-md/pitch.com/screenshot.jpg"
     },
     {
+      "name": "Pixlr",
+      "host": "pixlr.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "DM Sans"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#333333",
+        "#0099CC",
+        "#7E3299"
+      ],
+      "accent": "#0099CC",
+      "file": "design-md/pixlr.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/pixlr.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/pixlr.com/",
+      "screenshot": "https://sitepeel.dev/design-md/pixlr.com/screenshot.jpg"
+    },
+    {
+      "name": "Plasmic",
+      "host": "plasmic.app",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Inter"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#ECEFF3",
+        "#0D0D12",
+        "#666C7F",
+        "#7F4AFD"
+      ],
+      "accent": "#0D0D12",
+      "file": "design-md/plasmic.app/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/plasmic.app/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/plasmic.app/",
+      "screenshot": "https://sitepeel.dev/design-md/plasmic.app/screenshot.jpg"
+    },
+    {
       "name": "Procreate",
       "host": "procreate.com",
       "category": "Design tools and site builders",
@@ -5853,6 +7119,28 @@
       "screenshot": "https://sitepeel.dev/design-md/procreate.com/screenshot.jpg"
     },
     {
+      "name": "ProtoPie",
+      "host": "protopie.io",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Figtree",
+        "Palmer Lake Print Regular"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#181818",
+        "#8169FF",
+        "#F36C9D"
+      ],
+      "accent": "#8169FF",
+      "file": "design-md/protopie.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/protopie.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/protopie.io/",
+      "screenshot": "https://sitepeel.dev/design-md/protopie.io/screenshot.jpg"
+    },
+    {
       "name": "Readymag",
       "host": "readymag.com",
       "category": "Design tools and site builders",
@@ -5873,6 +7161,27 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/readymag.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/readymag.com/",
       "screenshot": "https://sitepeel.dev/design-md/readymag.com/screenshot.jpg"
+    },
+    {
+      "name": "Realtime Colors",
+      "host": "realtimecolors.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Inter"
+      ],
+      "colors": [
+        "#FBFBFE",
+        "#DEDCFF",
+        "#050315",
+        "#2F27CE",
+        "#433BFF"
+      ],
+      "accent": "#2F27CE",
+      "file": "design-md/realtimecolors.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/realtimecolors.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/realtimecolors.com/",
+      "screenshot": "https://sitepeel.dev/design-md/realtimecolors.com/screenshot.jpg"
     },
     {
       "name": "Rive",
@@ -5918,6 +7227,29 @@
       "screenshot": "https://sitepeel.dev/design-md/screen.studio/screenshot.jpg"
     },
     {
+      "name": "Semplice",
+      "host": "semplice.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "AvenirNextLTW01-Regular",
+        "Maison Neue Book"
+      ],
+      "colors": [
+        "#FFD300",
+        "#FFFFFF",
+        "#000000",
+        "#8A8A8A",
+        "#E54927",
+        "#1573DD"
+      ],
+      "accent": "#E54927",
+      "file": "design-md/semplice.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/semplice.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/semplice.com/",
+      "screenshot": "https://sitepeel.dev/design-md/semplice.com/screenshot.jpg"
+    },
+    {
       "name": "Shapr3D",
       "host": "shapr3d.com",
       "category": "Design tools and site builders",
@@ -5939,6 +7271,29 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/shapr3d.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/shapr3d.com/",
       "screenshot": "https://sitepeel.dev/design-md/shapr3d.com/screenshot.jpg"
+    },
+    {
+      "name": "Shots",
+      "host": "shots.so",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Times New Roman",
+        "Inter"
+      ],
+      "colors": [
+        "#C8C8C8",
+        "#E6E6E6",
+        "#E1E1E1",
+        "#000000",
+        "#505050",
+        "#005AFF"
+      ],
+      "accent": "#005AFF",
+      "file": "design-md/shots.so/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/shots.so/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/shots.so/",
+      "screenshot": "https://sitepeel.dev/design-md/shots.so/screenshot.jpg"
     },
     {
       "name": "Sketch",
@@ -5964,6 +7319,29 @@
       "screenshot": "https://sitepeel.dev/design-md/sketch.com/screenshot.jpg"
     },
     {
+      "name": "Softr",
+      "host": "softr.io",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Satoshi Variable",
+        "Inter"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#FFF8F9",
+        "#FFFFF4",
+        "#030712",
+        "#374151",
+        "#F53878"
+      ],
+      "accent": "#F53878",
+      "file": "design-md/softr.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/softr.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/softr.io/",
+      "screenshot": "https://sitepeel.dev/design-md/softr.io/screenshot.jpg"
+    },
+    {
       "name": "Spline",
       "host": "spline.design",
       "category": "Design tools and site builders",
@@ -5977,10 +7355,10 @@
         "#181818",
         "#101010",
         "#8A8A8A",
-        "#BDBDBD",
-        "#EEEEEE"
+        "#E6E6E6",
+        "#083629"
       ],
-      "accent": "#EEEEEE",
+      "accent": "#083629",
       "file": "design-md/spline.design/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/spline.design/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/spline.design/",
@@ -6008,6 +7386,73 @@
       "screenshot": "https://sitepeel.dev/design-md/squarespace.com/screenshot.jpg"
     },
     {
+      "name": "UI8",
+      "host": "ui8.net",
+      "category": "Design tools and site builders",
+      "theme": "dark",
+      "fonts": [
+        "CircularXX"
+      ],
+      "colors": [
+        "#121212",
+        "#2A2A2D",
+        "#FFFFFF",
+        "#ECECEC",
+        "#2D68FF",
+        "#2997FF"
+      ],
+      "accent": "#2D68FF",
+      "file": "design-md/ui8.net/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/ui8.net/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/ui8.net/",
+      "screenshot": "https://sitepeel.dev/design-md/ui8.net/screenshot.jpg"
+    },
+    {
+      "name": "unDraw",
+      "host": "undraw.co",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Mulish"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#111827",
+        "#374151",
+        "#665DF5",
+        "#FAAFB2",
+        "#EC9C9F"
+      ],
+      "accent": "#665DF5",
+      "file": "design-md/undraw.co/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/undraw.co/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/undraw.co/",
+      "screenshot": "https://sitepeel.dev/design-md/undraw.co/screenshot.jpg"
+    },
+    {
+      "name": "Vectary",
+      "host": "vectary.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Fira Sans",
+        "Inter"
+      ],
+      "colors": [
+        "#F0F0F0",
+        "#FFFFFF",
+        "#252525",
+        "#313131",
+        "#FBD302",
+        "#18A0FB"
+      ],
+      "accent": "#FBD302",
+      "file": "design-md/vectary.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/vectary.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/vectary.com/",
+      "screenshot": "https://sitepeel.dev/design-md/vectary.com/screenshot.jpg"
+    },
+    {
       "name": "Webflow",
       "host": "webflow.com",
       "category": "Design tools and site builders",
@@ -6030,27 +7475,95 @@
       "screenshot": "https://sitepeel.dev/design-md/webflow.com/screenshot.jpg"
     },
     {
+      "name": "Whimsical",
+      "host": "whimsical.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Dinsical"
+      ],
+      "colors": [
+        "#E9BDED",
+        "#F5F4F5",
+        "#EFE3ED",
+        "#250835",
+        "#473054",
+        "#AB2FED"
+      ],
+      "accent": "#250835",
+      "file": "design-md/whimsical.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/whimsical.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/whimsical.com/",
+      "screenshot": "https://sitepeel.dev/design-md/whimsical.com/screenshot.jpg"
+    },
+    {
       "name": "wix.com",
       "host": "wix.com",
       "category": "Design tools and site builders",
       "theme": "light",
       "fonts": [
         "wix-madefor-display-v2",
-        "wix-madefor-text-v2"
+        "Madefor-Text"
       ],
       "colors": [
         "#FFFFFF",
         "#000000",
         "#514B3D",
-        "#A8F8CF",
-        "#FFF3C7",
+        "#FFF1AC",
+        "#FDF4C7",
         "#166AEA"
       ],
-      "accent": "#A8F8CF",
+      "accent": "#FFF1AC",
       "file": "design-md/wix.com/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/wix.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/wix.com/",
       "screenshot": "https://sitepeel.dev/design-md/wix.com/screenshot.jpg"
+    },
+    {
+      "name": "WordPress.com",
+      "host": "wordpress.com",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "Recoleta",
+        "recoleta-web"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#E4E2D1",
+        "#EBEEFD",
+        "#101517",
+        "#646970",
+        "#3858E9"
+      ],
+      "accent": "#3858E9",
+      "file": "design-md/wordpress.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/wordpress.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/wordpress.com/",
+      "screenshot": "https://sitepeel.dev/design-md/wordpress.com/screenshot.jpg"
+    },
+    {
+      "name": "Zeplin",
+      "host": "zeplin.io",
+      "category": "Design tools and site builders",
+      "theme": "light",
+      "fonts": [
+        "SF Pro Display",
+        "Biro Script Plus"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F7F7F7",
+        "#FBFBFB",
+        "#71717A",
+        "#3F3F46",
+        "#3989F9"
+      ],
+      "accent": "#3989F9",
+      "file": "design-md/zeplin.io/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/zeplin.io/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/zeplin.io/",
+      "screenshot": "https://sitepeel.dev/design-md/zeplin.io/screenshot.jpg"
     },
     {
       "name": "Are.na",
@@ -6138,6 +7651,29 @@
       "screenshot": "https://sitepeel.dev/design-md/cosmos.so/screenshot.jpg"
     },
     {
+      "name": "CSS-Tricks",
+      "host": "css-tricks.com",
+      "category": "Inspiration",
+      "theme": "light",
+      "fonts": [
+        "NewTitle",
+        "Iowan Old Style"
+      ],
+      "colors": [
+        "#FFF2DF",
+        "#FFFFFF",
+        "#111111",
+        "#434343",
+        "#FF7A18",
+        "#B822FF"
+      ],
+      "accent": "#FF7A18",
+      "file": "design-md/css-tricks.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/css-tricks.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/css-tricks.com/",
+      "screenshot": "https://sitepeel.dev/design-md/css-tricks.com/screenshot.jpg"
+    },
+    {
       "name": "Dribbble",
       "host": "dribbble.com",
       "category": "Inspiration",
@@ -6214,7 +7750,7 @@
       "colors": [
         "#FFFFFF",
         "#141414",
-        "#222222"
+        "#707070"
       ],
       "accent": "#141414",
       "file": "design-md/mobbin.com/DESIGN.md",
@@ -6386,12 +7922,12 @@
         "SF Pro Text"
       ],
       "colors": [
+        "#000F3E",
         "#000000",
         "#1D1D1F",
         "#F5F5F7",
-        "#CCCCCC",
-        "#0071E3",
-        "#0066CC"
+        "#CCCFD8",
+        "#0071E3"
       ],
       "accent": "#0071E3",
       "file": "design-md/apple.com/DESIGN.md",
@@ -6465,6 +8001,28 @@
       "screenshot": "https://sitepeel.dev/design-md/ikea.com/screenshot.jpg"
     },
     {
+      "name": "Liquid Death",
+      "host": "liquiddeath.com",
+      "category": "E-commerce and brands",
+      "theme": "dark",
+      "fonts": [
+        "Acumin Pro",
+        "acumin-pro-condensed"
+      ],
+      "colors": [
+        "#000000",
+        "#040404",
+        "#FFFFFF",
+        "#E6E6E6",
+        "#8A6D35"
+      ],
+      "accent": "#FFFFFF",
+      "file": "design-md/liquiddeath.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/liquiddeath.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/liquiddeath.com/",
+      "screenshot": "https://sitepeel.dev/design-md/liquiddeath.com/screenshot.jpg"
+    },
+    {
       "name": "Nike.com",
       "host": "nike.com",
       "category": "E-commerce and brands",
@@ -6507,6 +8065,28 @@
       "screenshot": "https://sitepeel.dev/design-md/nothing.tech/screenshot.jpg"
     },
     {
+      "name": "Oatly",
+      "host": "oatly.com",
+      "category": "E-commerce and brands",
+      "theme": "light",
+      "fonts": [
+        "Margo Pro Regular"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#C6C6C6",
+        "#FFFEF6",
+        "#000000",
+        "#FDCF85",
+        "#A0632D"
+      ],
+      "accent": "#FDCF85",
+      "file": "design-md/oatly.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/oatly.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/oatly.com/",
+      "screenshot": "https://sitepeel.dev/design-md/oatly.com/screenshot.jpg"
+    },
+    {
       "name": "Oura Ring",
       "host": "ouraring.com",
       "category": "E-commerce and brands",
@@ -6530,6 +8110,27 @@
       "screenshot": "https://sitepeel.dev/design-md/ouraring.com/screenshot.jpg"
     },
     {
+      "name": "Rapha",
+      "host": "rapha.cc",
+      "category": "E-commerce and brands",
+      "theme": "light",
+      "fonts": [
+        "tradeGothic20",
+        "trade-gothic-next"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F2F2F2",
+        "#000000",
+        "#595959"
+      ],
+      "accent": "#000000",
+      "file": "design-md/rapha.cc/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/rapha.cc/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/rapha.cc/",
+      "screenshot": "https://sitepeel.dev/design-md/rapha.cc/screenshot.jpg"
+    },
+    {
       "name": "Rivian",
       "host": "rivian.com",
       "category": "E-commerce and brands",
@@ -6543,10 +8144,10 @@
         "#FFFFFF",
         "#F2F2F2",
         "#151515",
-        "#FFAA00",
+        "#0D4574",
         "#A15842"
       ],
-      "accent": "#FFAA00",
+      "accent": "#0D4574",
       "file": "design-md/rivian.com/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/rivian.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/rivian.com/",
@@ -6596,6 +8197,26 @@
       "screenshot": "https://sitepeel.dev/design-md/sonos.com/screenshot.jpg"
     },
     {
+      "name": "SSENSE",
+      "host": "ssense.com",
+      "category": "E-commerce and brands",
+      "theme": "light",
+      "fonts": [
+        "Favorit SSENSE Inter1",
+        "JHA Times Now"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#333333"
+      ],
+      "accent": "#000000",
+      "file": "design-md/ssense.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/ssense.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/ssense.com/",
+      "screenshot": "https://sitepeel.dev/design-md/ssense.com/screenshot.jpg"
+    },
+    {
       "name": "teenage engineering",
       "host": "teenage.engineering",
       "category": "E-commerce and brands",
@@ -6607,13 +8228,57 @@
         "#000000",
         "#F1F2F2",
         "#E5E5E5",
-        "#006837"
+        "#FB3A32"
       ],
       "accent": "#F1F2F2",
       "file": "design-md/teenage.engineering/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/teenage.engineering/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/teenage.engineering/",
       "screenshot": "https://sitepeel.dev/design-md/teenage.engineering/screenshot.jpg"
+    },
+    {
+      "name": "Vitra",
+      "host": "vitra.com",
+      "category": "E-commerce and brands",
+      "theme": "dark",
+      "fonts": [
+        "vitraFuturaV2",
+        "vitraFutura"
+      ],
+      "colors": [
+        "#101010",
+        "#333333",
+        "#FFFFFF",
+        "#767676",
+        "#D80027"
+      ],
+      "accent": "#333333",
+      "file": "design-md/vitra.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/vitra.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/vitra.com/",
+      "screenshot": "https://sitepeel.dev/design-md/vitra.com/screenshot.jpg"
+    },
+    {
+      "name": "A24",
+      "host": "a24films.com",
+      "category": "Media and consumer apps",
+      "theme": "light",
+      "fonts": [
+        "neueMontreal",
+        "neueMontrealMono"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F1F1F1",
+        "#FCFBFA",
+        "#0E0E0D",
+        "#9C9791"
+      ],
+      "accent": "#0E0E0D",
+      "file": "design-md/a24films.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/a24films.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/a24films.com/",
+      "screenshot": "https://sitepeel.dev/design-md/a24films.com/screenshot.jpg"
     },
     {
       "name": "Airbnb",
@@ -6683,6 +8348,51 @@
       "screenshot": "https://sitepeel.dev/design-md/booking.com/screenshot.jpg"
     },
     {
+      "name": "charity: water",
+      "host": "charitywater.org",
+      "category": "Media and consumer apps",
+      "theme": "light",
+      "fonts": [
+        "Kazimir Text",
+        "Proxima Nova"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#E9EAE4",
+        "#71716C",
+        "#333232",
+        "#FFCA0A",
+        "#0194A6"
+      ],
+      "accent": "#FFCA0A",
+      "file": "design-md/charitywater.org/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/charitywater.org/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/charitywater.org/",
+      "screenshot": "https://sitepeel.dev/design-md/charitywater.org/screenshot.jpg"
+    },
+    {
+      "name": "Contra",
+      "host": "contra.com",
+      "category": "Media and consumer apps",
+      "theme": "light",
+      "fonts": [
+        "GT Standard M"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F5F6F9",
+        "#14171F",
+        "#373F51",
+        "#222834",
+        "#F04438"
+      ],
+      "accent": "#222834",
+      "file": "design-md/contra.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/contra.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/contra.com/",
+      "screenshot": "https://sitepeel.dev/design-md/contra.com/screenshot.jpg"
+    },
+    {
       "name": "Discord",
       "host": "discord.com",
       "category": "Media and consumer apps",
@@ -6728,6 +8438,26 @@
       "screenshot": "https://sitepeel.dev/design-md/duolingo.com/screenshot.jpg"
     },
     {
+      "name": "Flighty",
+      "host": "flighty.com",
+      "category": "Media and consumer apps",
+      "theme": "light",
+      "fonts": [
+        "system fonts"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#0D0021",
+        "#08A85B"
+      ],
+      "accent": "#000000",
+      "file": "design-md/flighty.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/flighty.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/flighty.com/",
+      "screenshot": "https://sitepeel.dev/design-md/flighty.com/screenshot.jpg"
+    },
+    {
       "name": "Headspace",
       "host": "headspace.com",
       "category": "Media and consumer apps",
@@ -6748,6 +8478,92 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/headspace.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/headspace.com/",
       "screenshot": "https://sitepeel.dev/design-md/headspace.com/screenshot.jpg"
+    },
+    {
+      "name": "Kagi",
+      "host": "kagi.com",
+      "category": "Media and consumer apps",
+      "theme": "light",
+      "fonts": [
+        "Lufga"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F5F5F5",
+        "#FAFAFB",
+        "#18181A",
+        "#454549",
+        "#6C5EDC"
+      ],
+      "accent": "#6C5EDC",
+      "file": "design-md/kagi.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/kagi.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/kagi.com/",
+      "screenshot": "https://sitepeel.dev/design-md/kagi.com/screenshot.jpg"
+    },
+    {
+      "name": "Letterboxd",
+      "host": "letterboxd.com",
+      "category": "Media and consumer apps",
+      "theme": "dark",
+      "fonts": [
+        "GraphikWeb",
+        "TiemposTextWeb"
+      ],
+      "colors": [
+        "#14181C",
+        "#2C3440",
+        "#99AABB",
+        "#DDEEFF",
+        "#00AC1C",
+        "#FF8000"
+      ],
+      "accent": "#00AC1C",
+      "file": "design-md/letterboxd.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/letterboxd.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/letterboxd.com/",
+      "screenshot": "https://sitepeel.dev/design-md/letterboxd.com/screenshot.jpg"
+    },
+    {
+      "name": "Lux",
+      "host": "lux.camera",
+      "category": "Media and consumer apps",
+      "theme": "dark",
+      "fonts": [
+        "system fonts"
+      ],
+      "colors": [
+        "#121212",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "accent": "#FFFFFF",
+      "file": "design-md/lux.camera/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/lux.camera/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/lux.camera/",
+      "screenshot": "https://sitepeel.dev/design-md/lux.camera/screenshot.jpg"
+    },
+    {
+      "name": "MUBI",
+      "host": "mubi.com",
+      "category": "Media and consumer apps",
+      "theme": "light",
+      "fonts": [
+        "Riforma"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#EAEAEA",
+        "#000000",
+        "#666666",
+        "#FEE300",
+        "#001489"
+      ],
+      "accent": "#FEE300",
+      "file": "design-md/mubi.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/mubi.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/mubi.com/",
+      "screenshot": "https://sitepeel.dev/design-md/mubi.com/screenshot.jpg"
     },
     {
       "name": "Netflix",
@@ -6772,6 +8588,29 @@
       "screenshot": "https://sitepeel.dev/design-md/netflix.com/screenshot.jpg"
     },
     {
+      "name": "Partiful",
+      "host": "partiful.com",
+      "category": "Media and consumer apps",
+      "theme": "dark",
+      "fonts": [
+        "Partiful Janky Inter Display Regular",
+        "TWK Lausanne Pan 400"
+      ],
+      "colors": [
+        "#000000",
+        "#1C1C1A",
+        "#111111",
+        "#FFFFFF",
+        "#ECECEC",
+        "#FDFDFB"
+      ],
+      "accent": "#FDFDFB",
+      "file": "design-md/partiful.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/partiful.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/partiful.com/",
+      "screenshot": "https://sitepeel.dev/design-md/partiful.com/screenshot.jpg"
+    },
+    {
       "name": "Pinterest",
       "host": "pinterest.com",
       "category": "Media and consumer apps",
@@ -6785,7 +8624,7 @@
         "#000000",
         "#62625B",
         "#E60023",
-        "#4285F4"
+        "#DD0E0E"
       ],
       "accent": "#E60023",
       "file": "design-md/pinterest.com/DESIGN.md",
@@ -7090,9 +8929,10 @@
         "#E3E4E5",
         "#FFFFFF",
         "#1A1A1A",
-        "#767676"
+        "#767676",
+        "#6993BB"
       ],
-      "accent": "#1A1A1A",
+      "accent": "#6993BB",
       "file": "design-md/pentagram.com/DESIGN.md",
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/pentagram.com/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/pentagram.com/",
@@ -7138,6 +8978,153 @@
       "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/work.co/DESIGN.md",
       "sitepeel": "https://sitepeel.dev/design-md/work.co/",
       "screenshot": "https://sitepeel.dev/design-md/work.co/screenshot.jpg"
+    },
+    {
+      "name": "Analogue",
+      "host": "analogue.co",
+      "category": "Hardware and devices",
+      "theme": "light",
+      "fonts": [
+        "circularXx"
+      ],
+      "colors": [
+        "#EAEAEA",
+        "#FFFFFF",
+        "#000000",
+        "#E00000"
+      ],
+      "accent": "#000000",
+      "file": "design-md/analogue.co/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/analogue.co/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/analogue.co/",
+      "screenshot": "https://sitepeel.dev/design-md/analogue.co/screenshot.jpg"
+    },
+    {
+      "name": "Bang & Olufsen",
+      "host": "bang-olufsen.com",
+      "category": "Hardware and devices",
+      "theme": "light",
+      "fonts": [
+        "BeoSupreme",
+        "BeoLogue"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#FCFAEE",
+        "#191817",
+        "#555555",
+        "#060DAA"
+      ],
+      "accent": "#191817",
+      "file": "design-md/bang-olufsen.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/bang-olufsen.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/bang-olufsen.com/",
+      "screenshot": "https://sitepeel.dev/design-md/bang-olufsen.com/screenshot.jpg"
+    },
+    {
+      "name": "Daylight",
+      "host": "daylightcomputer.com",
+      "category": "Hardware and devices",
+      "theme": "light",
+      "fonts": [
+        "abcArizonaFlareFont",
+        "abcRoomFont"
+      ],
+      "colors": [
+        "#FAF5F2",
+        "#FFFFFF",
+        "#17190F",
+        "#FF9D00"
+      ],
+      "accent": "#FF9D00",
+      "file": "design-md/daylightcomputer.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/daylightcomputer.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/daylightcomputer.com/",
+      "screenshot": "https://sitepeel.dev/design-md/daylightcomputer.com/screenshot.jpg"
+    },
+    {
+      "name": "The Light Phone",
+      "host": "thelightphone.com",
+      "category": "Hardware and devices",
+      "theme": "light",
+      "fonts": [
+        "futura-pt",
+        "AkkuratLL"
+      ],
+      "colors": [
+        "#EDEDED",
+        "#FFFFFF",
+        "#555555"
+      ],
+      "accent": "#555555",
+      "file": "design-md/thelightphone.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/thelightphone.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/thelightphone.com/",
+      "screenshot": "https://sitepeel.dev/design-md/thelightphone.com/screenshot.jpg"
+    },
+    {
+      "name": "Polestar",
+      "host": "polestar.com",
+      "category": "Automotive",
+      "theme": "light",
+      "fonts": [
+        "Polestar Unica"
+      ],
+      "colors": [
+        "#FFFFFF",
+        "#F0F0F0",
+        "#000000",
+        "#666666"
+      ],
+      "accent": "#000000",
+      "file": "design-md/polestar.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/polestar.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/polestar.com/",
+      "screenshot": "https://sitepeel.dev/design-md/polestar.com/screenshot.jpg"
+    },
+    {
+      "name": "Scout Motors",
+      "host": "scoutmotors.com",
+      "category": "Automotive",
+      "theme": "dark",
+      "fonts": [
+        "scout-sans-wide-medium",
+        "scout-sans-medium"
+      ],
+      "colors": [
+        "#000000",
+        "#11232F",
+        "#FFFFFF",
+        "#EAEAEA",
+        "#FF5432"
+      ],
+      "accent": "#FF5432",
+      "file": "design-md/scoutmotors.com/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/scoutmotors.com/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/scoutmotors.com/",
+      "screenshot": "https://sitepeel.dev/design-md/scoutmotors.com/screenshot.jpg"
+    },
+    {
+      "name": "Slate Auto",
+      "host": "slate.auto",
+      "category": "Automotive",
+      "theme": "dark",
+      "fonts": [
+        "slateGeneralFont"
+      ],
+      "colors": [
+        "#050505",
+        "#262626",
+        "#000000",
+        "#FFFFFF",
+        "#F9F9F9",
+        "#FF4F00"
+      ],
+      "accent": "#FF4F00",
+      "file": "design-md/slate.auto/DESIGN.md",
+      "raw": "https://raw.githubusercontent.com/Josephbadigar/design-md/main/design-md/slate.auto/DESIGN.md",
+      "sitepeel": "https://sitepeel.dev/design-md/slate.auto/",
+      "screenshot": "https://sitepeel.dev/design-md/slate.auto/screenshot.jpg"
     }
   ]
 }

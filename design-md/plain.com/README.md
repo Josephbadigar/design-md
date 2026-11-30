@@ -5,9 +5,9 @@
 The DESIGN.md file for plain.com, in the SaaS and productivity category. [Sitepeel](https://sitepeel.dev/design-md/plain.com/) measured it from the live site.
 
 - Theme: light
-- Fonts: ABC Favorit Regular, ABC Favorit Medium
-- Colors: `#FFFFFF` `#000000` `#0A2414` `#1AD379`
-- Accent: `#1AD379`
+- Fonts: ABC Favorit Medium, ABC Favorit Regular
+- Colors: `#FFFFFF` `#252D2A` `#1F1F28` `#1B6646` `#00AB5F` `#1AD379`
+- Accent: `#1B6646`
 
 [![Plain home page](https://sitepeel.dev/design-md/plain.com/screenshot.jpg)](https://sitepeel.dev/design-md/plain.com/)
 

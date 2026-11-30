@@ -6,7 +6,7 @@ The DESIGN.md file for pinterest.com, in the Media and consumer apps category. [
 
 - Theme: light
 - Fonts: Pin Sans
-- Colors: `#FFFFFF` `#E5E5E0` `#000000` `#62625B` `#E60023` `#4285F4`
+- Colors: `#FFFFFF` `#E5E5E0` `#000000` `#62625B` `#E60023` `#DD0E0E`
 - Accent: `#E60023`
 
 [![Pinterest home page](https://sitepeel.dev/design-md/pinterest.com/screenshot.jpg)](https://sitepeel.dev/design-md/pinterest.com/)

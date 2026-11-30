@@ -4,9 +4,9 @@
 
 The DESIGN.md file for cursor.com, in the AI category. [Sitepeel](https://sitepeel.dev/design-md/cursor.com/) measured it from the live site.
 
-- Theme: dark
-- Fonts: CursorGothic, EB Garamond
-- Colors: `#14120B` `#201E18` `#1B1913` `#EDECEC` `#969592` `#F54E00`
+- Theme: light
+- Fonts: CursorGothic
+- Colors: `#F7F7F4` `#EBEAE5` `#F2F1ED` `#26251E` `#7A7974` `#F54E00`
 - Accent: `#F54E00`
 
 [![Cursor home page](https://sitepeel.dev/design-md/cursor.com/screenshot.jpg)](https://sitepeel.dev/design-md/cursor.com/)

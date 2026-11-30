@@ -6,7 +6,7 @@ The DESIGN.md file for calendly.com, in the SaaS and productivity category. [Sit
 
 - Theme: light
 - Fonts: Calendly Sans, Wulkan Text
-- Colors: `#F5F3EE` `#FFFFFF` `#FCFBF8` `#071A31` `#3D464E` `#C3DFFE`
+- Colors: `#FCFBF8` `#FFFFFF` `#071A31` `#3D464E` `#C3DFFE` `#467DCA`
 - Accent: `#C3DFFE`
 
 [![Calendly.com home page](https://sitepeel.dev/design-md/calendly.com/screenshot.jpg)](https://sitepeel.dev/design-md/calendly.com/)

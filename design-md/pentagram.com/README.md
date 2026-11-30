@@ -6,8 +6,8 @@ The DESIGN.md file for pentagram.com, in the Agencies and studios category. [Sit
 
 - Theme: light
 - Fonts: Plain
-- Colors: `#E3E4E5` `#FFFFFF` `#1A1A1A` `#767676`
-- Accent: `#1A1A1A`
+- Colors: `#E3E4E5` `#FFFFFF` `#1A1A1A` `#767676` `#6993BB`
+- Accent: `#6993BB`
 
 [![Pentagram home page](https://sitepeel.dev/design-md/pentagram.com/screenshot.jpg)](https://sitepeel.dev/design-md/pentagram.com/)
 

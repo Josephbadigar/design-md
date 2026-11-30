@@ -6,8 +6,8 @@ The DESIGN.md file for spline.design, in the Design tools and site builders cate
 
 - Theme: dark
 - Fonts: Geist, Spline Sans
-- Colors: `#000000` `#181818` `#101010` `#8A8A8A` `#BDBDBD` `#EEEEEE`
-- Accent: `#EEEEEE`
+- Colors: `#000000` `#181818` `#101010` `#8A8A8A` `#E6E6E6` `#083629`
+- Accent: `#083629`
 
 [![Spline home page](https://sitepeel.dev/design-md/spline.design/screenshot.jpg)](https://sitepeel.dev/design-md/spline.design/)
 

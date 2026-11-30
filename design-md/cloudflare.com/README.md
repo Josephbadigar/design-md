@@ -6,8 +6,8 @@ The DESIGN.md file for cloudflare.com, in the Developer tools category. [Sitepee
 
 - Theme: light
 - Fonts: STK Bureau Sans
-- Colors: `#FF5E1F` `#1F1F1F` `#FFFBF5` `#FF5F08` `#FF9910`
-- Accent: `#FF5E1F`
+- Colors: `#FF5E1F` `#262626` `#FFFFFF` `#FF5F08` `#FF9910`
+- Accent: `#FF5F08`
 
 [![Cloudflare home page](https://sitepeel.dev/design-md/cloudflare.com/screenshot.jpg)](https://sitepeel.dev/design-md/cloudflare.com/)
 
