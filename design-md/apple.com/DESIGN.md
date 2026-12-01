@@ -3,20 +3,19 @@ version: alpha
 name: Apple
 description: "Dark interface measured from apple.com: SF Pro Display type with SF Pro Text, vivid blue accents, tonal surfaces and pill-shaped controls."
 colors:
-  background: "#000F3E"
-  surface: "#000F3E"
+  background: "#00224D"
+  surface: "#00224D"
   on-surface: "#F5F5F7"
   on-background: "#F5F5F7"
   on-surface-strong: "#FFFFFF"
-  on-surface-variant: "#CCCFD8"
-  surface-container-low: "#1D1D1F"
-  surface-container: "#000000"
+  surface-container-low: "#000000"
   overlay: "#0000007A"
   overlay-strong: "#D2D2D7A3"
   outline: "#00000029"
   primary: "#0071E3"
   on-primary: "#FFFFFF"
-  secondary: "#0066CC"
+  secondary: "#7A68BA"
+  tertiary: "#0066CC"
 typography:
   headline-display:
     fontFamily: SF Pro Display
@@ -93,7 +92,7 @@ components:
   button-primary-hover:
     backgroundColor: "#0076DF"
   button-outline:
-    textColor: "{colors.secondary}"
+    textColor: "{colors.tertiary}"
     typography: "{typography.label-md}"
     rounded: "{rounded.full}"
     padding: 11px 21px
@@ -102,7 +101,7 @@ components:
     backgroundColor: "#0076DF"
     textColor: "{colors.on-surface-strong}"
   button-ghost:
-    textColor: "{colors.on-surface-variant}"
+    textColor: "#000000CC"
     typography: "{typography.body-sm}"
     rounded: 0px
     padding: 0px 8px
@@ -114,32 +113,31 @@ components:
 
 ## Overview
 
-The interface is dark, built on **Deep Blue (#000F3E)** with **Snow (#F5F5F7)** text, and **Vivid Blue (#0071E3)** as the main accent.
+The interface is dark, built on **Deep Blue (#00224D)** with **Snow (#F5F5F7)** text, and **Vivid Blue (#0071E3)** as the main accent.
 
 Type is set in **SF Pro Display** and **SF Pro Text**. Headlines run large with tight negative tracking; body text is 21px. The surface language is flat. Controls are pill-shaped.
 
-Measured from [apple.com](https://www.apple.com/) on November 30, 2026 at 1440×900 and 390×844 from 381 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [apple.com](https://www.apple.com/) on December 1, 2026 at 1440×900 and 390×844 from 382 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 12 roles.
+The palette has 11 roles.
 
-- **Deep Blue (#000F3E):** Page background. Token `background`.
-- **Snow (#F5F5F7):** Primary text and headings, seen 39 times. Token `on-surface`, CSS `--sk-fill-tertiary`.
+- **Deep Blue (#00224D):** Page background. Token `background`.
+- **Snow (#F5F5F7):** Primary text and headings, seen 36 times. Token `on-surface`, CSS `--sk-fill-tertiary`.
 - **White (#FFFFFF):** Headings and emphasis, seen 9 times. Token `on-surface-strong`, CSS `--sk-fill`.
-- **Cool Silver (#CCCFD8):** Secondary text, seen 12 times. Token `on-surface-variant`.
-- **Charcoal (#1D1D1F):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`, CSS `--sk-body-text-color`.
-- **Near Black (#000000):** Cards and panels, seen 19 times. Token `surface-container`, CSS `--sk-focus-color-alt`.
+- **Near Black (#000000):** Raised areas one step from the page, seen 19 times. Token `surface-container-low`, CSS `--sk-focus-color-alt`.
 - **Near Black 48% (#0000007A):** Translucent fill for cards and controls, seen 7 times. Token `overlay`.
 - **Silver 64% (#D2D2D7A3):** Stronger translucent fill, seen 1 time. Token `overlay-strong`.
 - **Near Black 16% (#00000029):** Borders and dividers, seen 1 time. Token `outline`, CSS `--sk-fill-gray-tertiary-alpha`.
 - **Vivid Blue (#0071E3):** Primary buttons and calls to action, seen 9 times. Token `primary`, CSS `--sk-focus-color`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
-- **Blue (#0066CC):** Accent in text, fills and borders, seen 19 times. Token `secondary`, CSS `--sk-body-link-color`.
+- **Violet (#7A68BA):** Accent in logos and imagery. Token `secondary`.
+- **Blue (#0066CC):** Accent in text, fills and borders, seen 23 times. Token `tertiary`, CSS `--sk-body-link-color`.
 
 ## Typography
 
-**SF Pro Display** and **SF Pro Text** share the interface. Fallback stack: `SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica`.
+**SF Pro Display** and **SF Pro Text** share the interface. Fallback stack: `SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica`. Other loaded fonts: SF Pro Icons.
 
 - **headline-display:** SF Pro Display 56px at weight 600, line height 1.07, tracking -0.005em (32px on mobile). Page title (h1).
 - **headline-lg:** SF Pro Display 40px at weight 600, line height 1.1. Section headings (h2).
@@ -152,7 +150,7 @@ The palette has 12 roles.
 
 ## Layout
 
-Spacing does not follow a strict grid: 56% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
+Spacing does not follow a strict grid: 55% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
 
 - **Scale:** xs 4px, sm 8px, md 9.6px, lg 20px, xl 37px.
 - **Gaps:** 12px is the most common gap in flex and grid layouts.
@@ -162,29 +160,29 @@ Spacing does not follow a strict grid: 56% of measured values are multiples of 4
 
 ## Elevation & Depth
 
-The design is flat: no shadows were measured. Hierarchy comes from tonal surface steps (#1D1D1F → #000000) and #00000029 borders.
+The design is flat: no shadows were measured. Hierarchy comes from tonal surface steps (#000000) and #00000029 borders.
 
 ## Shapes
 
 Interactive controls are pill-shaped. Measured radii, most used first:
 
-- **full (9999px):** 64 elements.
+- **full (9999px):** 68 elements.
 
 ## Components
 
 Measured from the rendered page. Token values reference the tokens above.
 
-- **button-primary (“Shop”):** #0071E3 fill, #FFFFFF text, 17px/400, 980px radius, padding 11px 21px.
+- **button-primary (“Shop gifts”):** #0071E3 fill, #FFFFFF text, 17px/400, 980px radius, padding 11px 21px.
 - **button-primary-hover:** background #0076DF, text #FFFFFF on hover.
-- **button-outline (“Shop iPhone”):** transparent fill, #0066CC text, 17px/400, 980px radius, padding 11px 21px, border 1px solid #0066CC.
+- **button-outline (“Shop”):** transparent fill, #0066CC text, 17px/400, 980px radius, padding 11px 21px, border 1px solid #0066CC.
 - **button-outline-hover:** background #0076DF, text #FFFFFF on hover.
-- **button-ghost (“0 +”):** transparent fill, #FFFFFFCC text, 12px/400, padding 0px 8px.
+- **button-ghost (“0 +”):** transparent fill, #000000CC text, 12px/400, padding 0px 8px.
 - **link:** transparent fill, #000000B8 text, padding 0px.
 
 ## Do's and Don'ts
 
-- Do use #000F3E for the page and lift surfaces in small steps: #1D1D1F, #000000.
-- Do keep text in 3 levels: #F5F5F7, #FFFFFF, #CCCFD8.
+- Do use #00224D for the page and lift surfaces in small steps: #000000.
+- Do keep text in 2 levels: #F5F5F7, #FFFFFF.
 - Do reserve #0071E3 for primary actions and key highlights.
 - Do set headlines in SF Pro Display with tight tracking (-0.005em).
 - Do reuse the measured spacing steps (8px, 9.6px, 20px).
@@ -196,7 +194,7 @@ Measured from the rendered page. Token values reference the tokens above.
 
 ## Motion
 
-Interface transitions are quick: 0.32s, 0.25s, 0.1s. Longer ambient animations run 1s.
+Interface transitions are quick: 0.32s, 0.25s, 0.1s. Longer ambient animations run 1s, 0.8s.
 
 - **Easing:** `cubic-bezier(0.4, 0, 0.6, 1)`, `ease-in-out`, `linear`.
 

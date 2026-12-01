@@ -151,7 +151,7 @@ Measured from [stripe.com](https://stripe.com/) on November 30, 2026 at 1440×90
 
 ## Colors
 
-The palette has 16 roles, plus gradient stops #DA4BFECC, #FF8C6CCC, #0810BF, #715CFFCC.
+The palette has 16 roles, plus gradient stops #DA4BFECC, #FF8C6CCC, #2874AD, #715CFFCC.
 
 - **White (#FFFFFF):** Page background, seen 10 times. Token `background`, CSS `--hds-color-util-bg-min`.
 - **Deep Blue (#061B31):** Primary text and headings, seen 82 times. Token `on-surface`, CSS `--hds-color-heading-solid`.
