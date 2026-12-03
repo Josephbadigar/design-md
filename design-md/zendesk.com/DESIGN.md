@@ -15,7 +15,7 @@ colors:
   outline-variant: "#FFFFFF1A"
   primary: "#D1F470"
   on-primary: "#11110D"
-  secondary: "#775427"
+  secondary: "#775426"
   tertiary: "#70A32A"
 typography:
   headline-display:
@@ -35,19 +35,14 @@ typography:
     lineHeight: 1.25
   body-md:
     fontFamily: Vanilla Sans
-    fontSize: 16px
-    fontWeight: 400
-    lineHeight: 1.45
-  body-lg:
-    fontFamily: Vanilla Sans
-    fontSize: 18px
-    fontWeight: 600
-    lineHeight: 1.56
-  body-sm:
-    fontFamily: Vanilla Sans
     fontSize: 14px
     fontWeight: 400
     lineHeight: 1.5
+  body-lg:
+    fontFamily: Vanilla Sans
+    fontSize: 16px
+    fontWeight: 400
+    lineHeight: 1.45
   label-md:
     fontFamily: Vanilla Sans
     fontSize: 16px
@@ -71,8 +66,7 @@ typography:
     lineHeight: 1.25
 rounded:
   sm: 4px
-  md: 8px
-  lg: 16px
+  md: 16px
 spacing:
   xs: 2.4px
   sm: 8px
@@ -86,7 +80,7 @@ components:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
     typography: "{typography.label-md}"
-    rounded: "{rounded.lg}"
+    rounded: "{rounded.md}"
     padding: 10px 16px
     height: 43px
   button-outline:
@@ -120,26 +114,26 @@ components:
 
 Zendesk describes itself as: “Move beyond deflection with AI agents that resolve issues end-to-end. Improve service quality, speed, and scale. Start your free trial.” The interface is dark, built on **Charcoal (#11110D)** with **Mist (#F5F5F2)** text, and **Lime (#D1F470)** as the main accent.
 
-Type is set in **Vanilla Sans**. Headlines run large; body text is 16px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 4px.
+Type is set in **Vanilla Sans**. Headlines run large; body text is 14px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 4px.
 
-Measured from [zendesk.com](https://www.zendesk.com/) on November 4, 2026 at 1440×900 and 390×844 from 412 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [zendesk.com](https://www.zendesk.com/) on December 2, 2026 at 1440×900 and 390×844 from 414 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 12 roles, plus gradient stops #2D4C33, #355E34.
+The palette has 12 roles, plus gradient stops #355E34.
 
 - **Charcoal (#11110D):** Page background, seen 1 time. Token `background`.
-- **Mist (#F5F5F2):** Primary text and headings, seen 23 times. Token `on-surface`.
-- **White (#FFFFFF):** Headings and emphasis, seen 7 times. Token `on-surface-strong`.
+- **Mist (#F5F5F2):** Primary text and headings, seen 24 times. Token `on-surface`.
+- **White (#FFFFFF):** Headings and emphasis, seen 11 times. Token `on-surface-strong`.
 - **Deep Green (#203524):** Raised areas one step from the page, seen 3 times. Token `surface-container-low`.
 - **Charcoal 11% (#11110D1C):** Translucent fill for cards and controls, seen 4 times. Token `overlay`.
 - **Charcoal 5% (#11110D0D):** Stronger translucent fill, seen 2 times. Token `overlay-strong`.
 - **Charcoal 32% (#11110D52):** Borders and dividers, seen 5 times. Token `outline`.
 - **White 10% (#FFFFFF1A):** Secondary dividers, seen 4 times. Token `outline-variant`.
-- **Lime (#D1F470):** Primary buttons and calls to action, seen 15 times. Token `primary`.
+- **Lime (#D1F470):** Primary buttons and calls to action, seen 14 times. Token `primary`.
 - **Charcoal (#11110D):** Text and icons on primary. Token `on-primary`.
-- **Dark Orange (#775427):** Accent in logos and imagery. Token `secondary`.
-- **Lime (#70A32A):** Accent in text, fills and borders, seen 55 times. Token `tertiary`.
+- **Dark Orange (#775426):** Accent in logos and imagery. Token `secondary`.
+- **Lime (#70A32A):** Accent in text, fills and borders, seen 44 times. Token `tertiary`.
 
 ## Typography
 
@@ -148,9 +142,8 @@ The palette has 12 roles, plus gradient stops #2D4C33, #355E34.
 - **headline-display:** Vanilla Sans 42px at weight 500, line height 1.15 (30px on mobile). Page title (h1).
 - **headline-lg:** Vanilla Sans 40px at weight 500, line height 1. Section headings (h2).
 - **headline-md:** Vanilla Sans 26px at weight 500, line height 1.25 (22px on mobile). Sub-section headings.
-- **body-md:** Vanilla Sans 16px at weight 400, line height 1.45. Body text.
-- **body-lg:** Vanilla Sans 18px at weight 600, line height 1.56. Lead paragraphs.
-- **body-sm:** Vanilla Sans 14px at weight 400, line height 1.5. Secondary and small text.
+- **body-md:** Vanilla Sans 14px at weight 400, line height 1.5. Body text.
+- **body-lg:** Vanilla Sans 16px at weight 400, line height 1.45. Lead paragraphs.
 - **label-md:** Vanilla Sans 16px at weight 600, line height 1.45. Buttons, navigation and labels.
 - **label-sm:** Vanilla Sans 14px at weight 700, line height 1.3, tracking 0.054em, uppercase. Small labels and badges.
 
@@ -161,7 +154,7 @@ Spacing is mostly on a 4px grid (83% of measured values), with some off-grid ste
 - **Scale:** xs 2.4px, sm 8px, md 16px, lg 20px, xl 48px.
 - **Sections:** 88px vertical padding between major sections.
 - **Gaps:** 8px is the most common gap in flex and grid layouts.
-- **Breakpoints:** 0px, 480px, 480.98px, 481px, 767.98px, 768px, 969px, 970px, 1149px, 1149.98px, 1150px, 1165px, 1599.98px, 1600px.
+- **Breakpoints:** 0px, 480px, 480.98px, 481px, 767.98px, 768px, 969px, 970px, 1149px, 1149.98px, 1150px, 1599.98px, 1600px.
 
 ## Elevation & Depth
 
@@ -173,9 +166,8 @@ The design avoids drop shadows. Layers are separated by tonal surface steps (#20
 
 Most elements use 4px corners. Measured radii, most used first:
 
-- **sm (4px):** 240 elements.
-- **lg (16px):** 124 elements.
-- **md (8px):** 12 elements.
+- **sm (4px):** 228 elements.
+- **md (16px):** 136 elements.
 
 ## Components
 
@@ -194,7 +186,7 @@ Measured from the rendered page. Token values reference the tokens above.
 - Do keep text in 2 levels: #F5F5F2, #FFFFFF.
 - Do reserve #D1F470 for primary actions and key highlights.
 - Do reuse the measured spacing steps (8px, 16px, 20px).
-- Do use 4px corners on most elements; larger surfaces also use 16px and 8px.
+- Do use 4px corners on most elements; larger surfaces also use 16px.
 - Don't add drop shadows for depth; use hairline rings and tonal surfaces.
 - Don't introduce new font families beyond Vanilla Sans.
 - Don't use #D1F470 for large backgrounds or body text.
@@ -206,4 +198,4 @@ Interface transitions are quick: 0.1s, 0.6s, 0.3s, 0.25s.
 
 - **Easing:** `linear`, `cubic-bezier(0.7, 0, 0.3, 1)`, `ease`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/zendesk.com/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/zendesk.com/), the free DESIGN.md generator (engine 2026.10.29+f0c146f7cdfd).
