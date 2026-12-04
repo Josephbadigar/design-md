@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: Awwwards
-description: "Light monochrome interface measured from awwwards.com: Inter Tight type, tonal surfaces and 8px corners."
+description: "Light interface measured from awwwards.com: Inter Tight type, vivid red accents, tonal surfaces and 8px corners."
 colors:
   background: "#E9E9E9"
   surface: "#E9E9E9"
@@ -10,10 +10,9 @@ colors:
   surface-container-low: "#F8F8F8"
   surface-container: "#FFFFFFE6"
   surface-container-high: "#FFFFFF"
-  overlay: "#FFFFFF33"
   outline: "#F8F8F8"
   outline-variant: "#FFFFFF"
-  primary: "#222222"
+  primary: "#E90101"
   on-primary: "#FFFFFF"
 typography:
   headline-display:
@@ -84,15 +83,6 @@ spacing:
   xl: 33.51px
   gutter: 8px
 components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.body-md}"
-    rounded: "{rounded.md}"
-    padding: 0px 20px
-    height: 42px
-  button-primary-hover:
-    backgroundColor: "#383838"
   button-outline:
     backgroundColor: "{colors.background}"
     textColor: "{colors.on-surface}"
@@ -100,6 +90,15 @@ components:
     rounded: "{rounded.md}"
     padding: 0px 15.6px
     height: 60px
+  button-secondary:
+    backgroundColor: "{colors.on-surface}"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.body-md}"
+    rounded: "{rounded.md}"
+    padding: 0px 20px
+    height: 42px
+  button-secondary-hover:
+    backgroundColor: "#383838"
   button-ghost:
     textColor: "#DEDEDE"
     typography: "{typography.body-sm}"
@@ -112,32 +111,31 @@ components:
     rounded: 0px
     padding: 0px 0px 0px 38px
   link:
-    textColor: "{colors.primary}"
+    textColor: "{colors.on-surface}"
 ---
 
 # Awwwards Design System
 
 ## Overview
 
-Awwwards describes itself as: “Awwwards are the Website Awards that recognize and promote the talent and effort of the best developers, designers and web agencies in the world.” The interface is light, built on **Mist (#E9E9E9)** with **Charcoal (#222222)** text and almost no color: actions are carried by contrast, not hue.
+Awwwards describes itself as: “Awwwards are the Website Awards that recognize and promote the talent and effort of the best developers, designers and web agencies in the world.” The interface is light, built on **Mist (#E9E9E9)** with **Charcoal (#222222)** text, and **Vivid Red (#E90101)** as the main accent.
 
 Type is set in **Inter Tight**. Headlines run large; body text is 14px. The surface language is flat. Corners are mostly 8px.
 
-Measured from [awwwards.com](https://www.awwwards.com/) on October 29, 2026 at 1440×900 and 390×844 from 293 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [awwwards.com](https://www.awwwards.com/) on December 3, 2026 at 1440×900 and 390×844 from 292 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 10 roles.
+The palette has 9 roles.
 
 - **Mist (#E9E9E9):** Page background, seen 1 time. Token `background`, CSS `--ch-bg`.
-- **Charcoal (#222222):** Primary text and headings, seen 70 times. Token `on-surface`, CSS `--border-table`.
+- **Charcoal (#222222):** Primary text and headings, seen 72 times. Token `on-surface`, CSS `--border-table`.
 - **Snow (#F8F8F8):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`, CSS `--bg-primary`.
 - **White 90% (#FFFFFFE6):** Cards and panels, seen 3 times. Token `surface-container`.
 - **White (#FFFFFF):** Hover and pressed fills, seen 4 times. Token `surface-container-high`, CSS `--check-toggle-color-ball`.
-- **White 20% (#FFFFFF33):** Translucent fill for cards and controls, seen 1 time. Token `overlay`.
 - **Snow (#F8F8F8):** Borders and dividers, seen 3 times. Token `outline`, CSS `--bg-primary`.
 - **White (#FFFFFF):** Secondary dividers, seen 2 times. Token `outline-variant`, CSS `--check-toggle-color-ball`.
-- **Charcoal (#222222):** Primary buttons and calls to action, seen 79 times. Token `primary`, CSS `--border-table`.
+- **Vivid Red (#E90101):** Brand color in logos and imagery. Token `primary`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
 
 ## Typography
@@ -172,16 +170,16 @@ Most elements use 8px corners. Measured radii, most used first:
 
 - **md (8px):** 60 elements.
 - **lg (14px):** 12 elements.
-- **full (9999px):** 12 elements.
+- **full (9999px):** 8 elements.
 - **sm (4px):** 4 elements.
 
 ## Components
 
 Measured from the rendered page. Token values reference the tokens above.
 
-- **button-primary (“Be Pro”):** #222222 fill, #FFFFFF text, 14px/500, 8px radius, padding 0px 20px.
-- **button-primary-hover:** background #383838, text #FFFFFF on hover.
 - **button-outline (“Visit Sotd.”):** #E9E9E9 fill, #222222 text, 13px/600, 8px radius, padding 0px 15.6px.
+- **button-secondary (“Be Pro”):** #222222 fill, #FFFFFF text, 14px/500, 8px radius, padding 0px 20px.
+- **button-secondary-hover:** background #383838, text #FFFFFF on hover.
 - **button-ghost (“Nominees”):** transparent fill, #DEDEDE text, 13px/400, 8px radius, padding 0px 12px, border 1px solid #4E4E4E.
 - **input-field (“Search by Inspiration”):** transparent fill, #222222 text, 13.3px/400, padding 0px 0px 0px 38px.
 - **link:** transparent fill, #222222 text, padding 0px.
@@ -189,12 +187,12 @@ Measured from the rendered page. Token values reference the tokens above.
 ## Do's and Don'ts
 
 - Do use #E9E9E9 for the page and lift surfaces in small steps: #F8F8F8, #FFFFFFE6, #FFFFFF.
-- Do let contrast carry emphasis; primary actions use #222222 on #E9E9E9.
+- Do use #E90101 as the brand accent: header, logo and key highlights.
 - Do reuse the measured spacing steps (8px, 12px, 20px).
 - Do use 8px corners on most elements; larger surfaces also use 14px and 4px.
 - Don't add drop shadows for depth; use tonal surfaces.
 - Don't introduce new font families beyond Inter Tight.
-- Don't add saturated accent colors; the measured palette is almost entirely neutral.
+- Don't use #E90101 for large backgrounds or body text.
 - Don't make interface transitions slower than 0.3s.
 
 ## Motion
@@ -203,4 +201,4 @@ Interface transitions are quick: 0.3s.
 
 - **Easing:** `ease`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/awwwards.com/), the free DESIGN.md tool (engine 2026.10.29+bf9d681d83cf).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/awwwards.com/), the free DESIGN.md generator (engine 2026.10.29+f0c146f7cdfd).
