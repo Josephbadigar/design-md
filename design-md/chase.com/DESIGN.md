@@ -1,26 +1,18 @@
 ---
 version: alpha
-name: Chase
-description: "Light interface measured from chase.com: Open Sans type, dark blue accents, flat surfaces and 4px corners."
+name: Chase.com
+description: "Light interface measured from chase.com: Open Sans type, dark blue accents, tonal surfaces and 4px corners."
 colors:
-  background: "#FFFFFF"
-  surface: "#FFFFFF"
+  background: "#F5F7F8"
+  surface: "#F5F7F8"
   on-surface: "#101820"
   on-background: "#101820"
-  on-surface-variant: "#414042"
-  on-surface-muted: "#717171"
+  surface-container-low: "#FFFFFF"
   outline: "#C6C4C4"
   primary: "#005EB8"
   on-primary: "#FFFFFF"
-  secondary: "#0060F0"
-  tertiary: "#002F6C"
-  success: "#128842"
+  secondary: "#002F6C"
 typography:
-  display-hero:
-    fontFamily: Open Sans
-    fontSize: 36px
-    fontWeight: 600
-    lineHeight: 1.33
   headline-display:
     fontFamily: Open Sans
     fontSize: 32px
@@ -33,9 +25,9 @@ typography:
     lineHeight: 1
   body-md:
     fontFamily: Open Sans
-    fontSize: 14px
-    fontWeight: 400
-    lineHeight: 1.71
+    fontSize: 19px
+    fontWeight: 700
+    lineHeight: 1.28
   body-sm:
     fontFamily: Open Sans
     fontSize: 12px
@@ -51,137 +43,98 @@ typography:
     fontSize: 12px
     fontWeight: 600
     lineHeight: 1.33
-  display-hero-mobile:
-    fontFamily: Open Sans
-    fontSize: 28px
-    fontWeight: 600
-    lineHeight: 1.29
 rounded:
   md: 4px
-  full: 9999px
 spacing:
   xs: 4px
-  sm: 6px
-  md: 10px
+  sm: 8px
+  md: 12px
   lg: 24px
 components:
   button-primary:
-    backgroundColor: "{colors.secondary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.label-md}"
-    rounded: 5px
-    padding: 1px 6px
-    height: 36px
-  button-primary-hover:
-    backgroundColor: "#0A4386"
-  button-secondary:
-    backgroundColor: "{colors.success}"
+    backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
     typography: "{typography.label-md}"
     rounded: "{rounded.md}"
     padding: 6px 16px
-    height: 36px
-  button-secondary-hover:
-    backgroundColor: "#0E6D35"
-  button-outline:
-    backgroundColor: "{colors.background}"
-    textColor: "{colors.primary}"
-    typography: "{typography.label-md}"
-    rounded: "{rounded.md}"
-    padding: 1px 6px
-    height: 36px
+    height: 32px
+  button-primary-hover:
+    backgroundColor: "#004692"
   button-ghost:
     textColor: "{colors.on-surface}"
     typography: "{typography.label-md}"
     rounded: 0px
     padding: 0px
-  input-field:
-    textColor: "{colors.on-surface-variant}"
-    typography: "{typography.body-md}"
-    rounded: 0px
-    padding: 14px 0px 4.2px 0px
   link:
-    textColor: "{colors.secondary}"
+    textColor: "{colors.primary}"
 ---
 
-# Chase Design System
+# Chase.com Design System
 
 ## Overview
 
-Chase describes itself as: “Chase online; credit cards, mortgages, commercial banking, auto loans, investing & retirement planning, checking and business banking.” The interface is light, built on **White (#FFFFFF)** with **Cool Charcoal (#101820)** text, and **Dark Blue (#005EB8)** as the main accent.
+Chase.com describes itself as: “To enjoy the best experience on chase.com, be sure your Web browser and operating system meet the recommendations.” The interface is light, built on **Snow (#F5F7F8)** with **Cool Charcoal (#101820)** text, and **Dark Blue (#005EB8)** as the main accent.
 
-Type is set in **Open Sans**. Headlines run large; body text is 14px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 4px.
+Type is set in **Open Sans**. Headlines run large; body text is 19px. The surface language is flat. Corners are mostly 4px.
 
-Measured from [chase.com](https://www.chase.com/) on November 4, 2026 at 1440×900 and 390×844 from 319 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [chase.com](https://www.chase.com/digital/resources/privacy-security/security/system-requirements) on December 7, 2026 at 1440×900 and 390×844 from 308 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 10 roles.
+The palette has 7 roles.
 
-- **White (#FFFFFF):** Page background, seen 4 times. Token `background`, CSS `--light-background-text-color`.
-- **Cool Charcoal (#101820):** Primary text and headings, seen 28 times. Token `on-surface`, CSS `--dropdown-item-color`.
-- **Graphite (#414042):** Secondary text, seen 3 times. Token `on-surface-variant`.
-- **Slate (#717171):** Muted text and metadata, seen 2 times. Token `on-surface-muted`.
+- **Snow (#F5F7F8):** Page background. Token `background`.
+- **Cool Charcoal (#101820):** Primary text and headings, seen 60 times. Token `on-surface`, CSS `--dropdown-item-color`.
+- **White (#FFFFFF):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`, CSS `--light-background-text-color`.
 - **Silver (#C6C4C4):** Borders and dividers, seen 1 time. Token `outline`.
-- **Dark Blue (#005EB8):** Brand color on large areas, seen 11 times. Token `primary`, CSS `--flip-card-link-color`.
+- **Dark Blue (#005EB8):** Brand color on large areas, seen 17 times. Token `primary`, CSS `--flip-card-link-color`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
-- **Vivid Blue (#0060F0):** Secondary buttons, seen 12 times. Token `secondary`, CSS `--mds-cta-tertiary-color`.
-- **Deep Blue (#002F6C):** Accent (CSS variable). Token `tertiary`.
-- **Dark Green (#128842):** Success and positive states, seen 4 times. Token `success`, CSS `--green-cta-secondary-color`.
+- **Deep Blue (#002F6C):** Accent (CSS variable). Token `secondary`.
 
 ## Typography
 
 **Open Sans** carries the whole interface. Fallback stack: `Open Sans, Helvetica Neue, helvetica, arial`.
 
-- **display-hero:** Open Sans 36px at weight 600, line height 1.33 (28px on mobile). Oversized hero statements.
 - **headline-display:** Open Sans 32px at weight 700, line height 0.75. Page title (h1).
 - **headline-lg:** Open Sans 24px at weight 700, line height 1. Section headings (h2).
-- **body-md:** Open Sans 14px at weight 400, line height 1.71. Body text.
+- **body-md:** Open Sans 19px at weight 700, line height 1.28. Body text.
 - **body-sm:** Open Sans 12px at weight 400, line height 1.33. Secondary and small text.
 - **label-md:** Open Sans 16px at weight 400, line height 1.5. Buttons, navigation and labels.
 - **label-sm:** Open Sans 12px at weight 600, line height 1.33. Small labels and badges.
 
 ## Layout
 
-Spacing does not follow a strict grid: 52% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
+Spacing is mostly on a 4px grid (84% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
 
-- **Scale:** xs 4px, sm 6px, md 10px, lg 24px.
-- **Breakpoints:** 0px, 575px, 576px, 767px, 768px, 992px, 1200px, 1440px.
+- **Scale:** xs 4px, sm 8px, md 12px, lg 24px.
+- **Breakpoints:** 0px, 320px, 321px, 576px, 768px, 992px, 1200px, 1400px.
 
 ## Elevation & Depth
 
-The design avoids drop shadows. Layers are separated by tonal surface steps and hairline rings:
-
-- `rgb(140, 142, 144) 0px -1px 0px 0px inset`
+The design is flat: no shadows were measured. Hierarchy comes from tonal surface steps (#FFFFFF) and #C6C4C4 borders.
 
 ## Shapes
 
 Most elements use 4px corners. Measured radii, most used first:
 
-- **md (4px):** 36 elements.
-- **full (9999px):** 8 elements.
+- **md (4px):** 20 elements.
 
 ## Components
 
 Measured from the rendered page. Token values reference the tokens above.
 
-- **button-primary (“Sign in”):** #0060F0 fill, #FFFFFF text, 16px/600, 5px radius, padding 1px 6px.
-- **button-primary-hover:** background #0A4386, text #FFFFFF on hover.
-- **button-secondary (“Learn more”):** #128842 fill, #FFFFFF text, 16px/400, 4px radius, padding 6px 16px.
-- **button-secondary-hover:** background #0E6D35, text #FFFFFF on hover.
-- **button-outline (“Passwordless sign in”):** #FFFFFF fill, #005EB8 text, 16px/600, 4px radius, padding 1px 6px, border 1px solid #005EB8.
+- **button-primary (“Sign in”):** #005EB8 fill, #FFFFFF text, 16px/400, 4px radius, padding 6px 16px.
+- **button-primary-hover:** background #004692, text #FFFFFF on hover.
 - **button-ghost (“Customer service”):** transparent fill, #101820 text, 16px/400, padding 0px.
-- **input-field:** transparent fill, #414042 text, 14px/400, padding 14px 0px 4.2px 0px, shadow `rgb(140, 142, 144) 0px -1px 0px 0px inset`.
-- **link:** transparent fill, #0060F0 text, padding 0px.
+- **link:** transparent fill, #005EB8 text, padding 0px.
 
 ## Do's and Don'ts
 
-- Do use #FFFFFF for the page.
-- Do keep text in 3 levels: #101820, #414042, #717171.
+- Do use #F5F7F8 for the page and lift surfaces in small steps: #FFFFFF.
 - Do use #005EB8 as the brand accent: header, logo and key highlights.
-- Do reuse the measured spacing steps (6px, 10px, 24px).
+- Do reuse the measured spacing steps (8px, 12px, 24px).
 - Do use 4px corners on most elements.
-- Don't add drop shadows for depth; use hairline rings and borders and contrast.
+- Don't add drop shadows for depth; use tonal surfaces.
 - Don't introduce new font families beyond Open Sans.
 - Don't use #005EB8 for large backgrounds or body text.
 - Don't make interface transitions slower than 0.2s.
@@ -190,7 +143,7 @@ Measured from the rendered page. Token values reference the tokens above.
 
 Interface transitions are quick: 0.2s.
 
-- **Easing:** `cubic-bezier(0, 0.4, 0.2, 1)`, `ease`.
+- **Easing:** `cubic-bezier(0, 0.4, 0.2, 1)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/chase.com/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/chase.com/), the free DESIGN.md generator (engine 2026.10.29+f0c146f7cdfd).

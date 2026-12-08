@@ -12,19 +12,19 @@ colors:
   on-surface-subtle: "#434345"
   surface-container-low: "#130D0E"
   surface-container: "#111214"
-  overlay: "#FFFFFF1A"
-  overlay-strong: "#FFFFFF05"
+  overlay: "#FFFFFF05"
+  overlay-strong: "#FFFFFF1A"
   outline: "#FFFFFF0F"
   outline-variant: "#FFFFFF1A"
   primary: "#FF6363"
   on-primary: "#000000"
-  secondary: "#FEBC2E"
 typography:
   headline-display:
     fontFamily: Inter
     fontSize: 64px
     fontWeight: 600
-    lineHeight: 1.1
+    lineHeight: 1
+    letterSpacing: -0.02em
   headline-lg:
     fontFamily: Inter
     fontSize: 24px
@@ -48,31 +48,24 @@ typography:
     lineHeight: 1.78
   body-sm:
     fontFamily: Inter
+    fontSize: 14px
+    fontWeight: 400
+    lineHeight: 1.45
+  caption:
+    fontFamily: Inter
     fontSize: 13px
     fontWeight: 400
     lineHeight: 1.23
-  caption:
-    fontFamily: Inter
-    fontSize: 12px
-    fontWeight: 400
-    lineHeight: 1.15
-    letterSpacing: 0.008em
-  label-lg:
+  label-md:
     fontFamily: Inter
     fontSize: 16px
     fontWeight: 500
     lineHeight: 1.6
-  label-md:
+  label-sm:
     fontFamily: Inter
     fontSize: 14px
     fontWeight: 500
     letterSpacing: 0.014em
-  label-sm:
-    fontFamily: Inter
-    fontSize: 12px
-    fontWeight: 600
-    lineHeight: 1.15
-    letterSpacing: 0.008em
   code:
     fontFamily: GeistMono
     fontSize: 12px
@@ -83,7 +76,8 @@ typography:
     fontFamily: Inter
     fontSize: 36px
     fontWeight: 600
-    lineHeight: 1.1
+    lineHeight: 1
+    letterSpacing: -0.02em
   headline-md-mobile:
     fontFamily: Inter
     fontSize: 18px
@@ -92,7 +86,7 @@ typography:
     letterSpacing: 0.011em
 rounded:
   xs: 6px
-  sm: 8px
+  sm: 10px
   md: 12px
   lg: 16px
   xl: 20px
@@ -109,8 +103,8 @@ components:
   button-primary:
     backgroundColor: "#E6E6E6"
     textColor: "#2F3031"
-    typography: "{typography.label-md}"
-    rounded: "{rounded.sm}"
+    typography: "{typography.label-sm}"
+    rounded: 8px
     padding: 8px 12px
     height: 36px
   button-primary-hover:
@@ -118,18 +112,18 @@ components:
   button-outline:
     backgroundColor: "{colors.surface-container-low}"
     textColor: "{colors.on-surface}"
-    typography: "{typography.label-md}"
+    typography: "{typography.label-sm}"
     rounded: "{rounded.full}"
     padding: 4px 12px
     height: 30px
   button-ghost:
     textColor: "{colors.on-surface-variant}"
-    typography: "{typography.caption}"
+    typography: "{typography.code}"
     rounded: 4px
     padding: 0px
   input-field:
     textColor: "{colors.on-surface}"
-    typography: "{typography.label-md}"
+    typography: "{typography.body-sm}"
     rounded: 0px
     padding: 0px 4px
   card:
@@ -145,64 +139,62 @@ components:
 
 ## Overview
 
-Raycast describes itself as: “A collection of powerful productivity tools all within an extendable launcher.” The interface is dark, built on **Near Black (#07080A)** with **White (#FFFFFF)** text, and **Red (#FF6363)** as the main accent.
+Raycast describes itself as: “Raycast is your shortcut to everything on Mac. Launch apps, ask AI and run thousands of free extensions. Also on Windows, plus an AI keyboard for iPhone.” The interface is dark, built on **Near Black (#07080A)** with **White (#FFFFFF)** text, and **Red (#FF6363)** as the main accent.
 
-Type is set in **Inter**, with **GeistMono** for code. Headlines run large; body text is 16px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 20px.
+Type is set in **Inter**, with **GeistMono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from soft drop shadows. Corners are mostly 20px.
 
-Measured from [raycast.com](https://www.raycast.com/) on October 29, 2026 at 1440×900 and 390×844 from 390 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [raycast.com](https://www.raycast.com/) on December 8, 2026 at 1440×900 and 390×844 from 399 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 14 roles, plus gradient stops #043F96B3, #523091B3, #20235BB3.
+The palette has 13 roles, plus gradient stops #043F96B3, #523091B3, #20235BB3, #070921B3.
 
 - **Near Black (#07080A):** Page background, seen 1 time. Token `background`, CSS `--grey-900`.
-- **White (#FFFFFF):** Primary text and headings, seen 61 times. Token `on-surface`, CSS `--reverse-background`.
-- **Gray (#9C9C9D):** Secondary text, seen 31 times. Token `on-surface-variant`, CSS `--grey-200`.
-- **Slate (#6A6B6C):** Muted text and metadata, seen 6 times. Token `on-surface-muted`, CSS `--grey-300`.
-- **Graphite (#434345):** Subtle text and placeholders, seen 12 times. Token `on-surface-subtle`, CSS `--grey-400`.
+- **White (#FFFFFF):** Primary text and headings, seen 100 times. Token `on-surface`, CSS `--reverse-background`.
+- **Gray (#9C9C9D):** Secondary text, seen 29 times. Token `on-surface-variant`, CSS `--grey-200`.
+- **Slate (#6A6B6C):** Muted text and metadata, seen 4 times. Token `on-surface-muted`, CSS `--grey-300`.
+- **Graphite (#434345):** Subtle text and placeholders, seen 11 times. Token `on-surface-subtle`, CSS `--grey-400`.
 - **Warm Charcoal (#130D0E):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`.
 - **Charcoal (#111214):** Cards and panels, seen 1 time. Token `surface-container`.
-- **White 10% (#FFFFFF1A):** Translucent fill for cards and controls, seen 5 times. Token `overlay`.
-- **White 2% (#FFFFFF05):** Stronger translucent fill, seen 3 times. Token `overlay-strong`.
+- **White 2% (#FFFFFF05):** Translucent fill for cards and controls, seen 3 times. Token `overlay`.
+- **White 10% (#FFFFFF1A):** Stronger translucent fill, seen 1 time. Token `overlay-strong`.
 - **White 6% (#FFFFFF0F):** Borders and dividers, seen 9 times. Token `outline`.
 - **White 10% (#FFFFFF1A):** Secondary dividers, seen 1 time. Token `outline-variant`.
 - **Red (#FF6363):** Brand color in the logo, seen 3 times. Token `primary`, CSS `--red-dark`.
 - **Near Black (#000000):** Text and icons on primary. Token `on-primary`.
-- **Vivid Amber (#FEBC2E):** Accent, seen 1 time. Token `secondary`.
 
 ## Typography
 
 **Inter** and **GeistMono** (monospace) share the interface. Fallback stack: `Inter, Inter Fallback, sans-serif`. Other loaded fonts: jetBrainsMono.
 
-- **headline-display:** Inter 64px at weight 600, line height 1.1 (36px on mobile). Page title (h1).
+- **headline-display:** Inter 64px at weight 600, line height 1, tracking -0.02em (36px on mobile). Page title (h1).
 - **headline-lg:** Inter 24px at weight 500, line height 1.6, tracking 0.008em. Section headings (h2).
 - **headline-md:** Inter 20px at weight 500, tracking 0.01em (18px on mobile). Sub-section headings.
 - **body-md:** Inter 16px at weight 400, line height 1.15. Body text.
 - **body-lg:** Inter 18px at weight 400, line height 1.78. Lead paragraphs.
-- **body-sm:** Inter 13px at weight 400, line height 1.23. Secondary and small text.
-- **caption:** Inter 12px at weight 400, line height 1.15, tracking 0.008em. Captions and fine print.
-- **label-lg:** Inter 16px at weight 500, line height 1.6. Large buttons and tabs.
-- **label-md:** Inter 14px at weight 500, tracking 0.014em. Buttons, navigation and labels.
-- **label-sm:** Inter 12px at weight 600, line height 1.15, tracking 0.008em. Small labels and badges.
+- **body-sm:** Inter 14px at weight 400, line height 1.45. Secondary and small text.
+- **caption:** Inter 13px at weight 400, line height 1.23. Captions and fine print.
+- **label-md:** Inter 16px at weight 500, line height 1.6. Buttons, navigation and labels.
+- **label-sm:** Inter 14px at weight 500, tracking 0.014em. Small labels and badges.
 - **code:** GeistMono 12px at weight 400, line height 1.6, tracking 0.017em. Code and technical values.
 
 ## Layout
 
-Spacing follows a 4px grid: 96% of measured gaps and paddings are multiples of 4px.
+Spacing follows a 4px grid: 95% of measured gaps and paddings are multiples of 4px.
 
 - **Scale:** xs 4px, sm 8px, md 16px, lg 24px, xl 40px.
 - **Gaps:** 8px is the most common gap in flex and grid layouts.
-- **Breakpoints:** 480px, 548px, 640px, 720px, 767px, 768px, 840px, 880px, 1000px, 1024px, 1064px.
+- **Breakpoints:** 480px, 640px, 720px, 767px, 768px, 840px, 880px, 960px, 1000px, 1024px, 1064px.
 
 ## Elevation & Depth
 
-Depth comes mostly from hairline rings and inset highlights on tonal surfaces (#130D0E → #111214):
+Raised elements use soft drop shadows. The most used recipes:
 
-- `rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.25) 0px 0px 0px 1px, rgba(0, 0, 0, 0.2) 0px -1px 0px 0px inset`
-- `rgb(27, 28, 30) 0px 0px 0px 1px, rgb(7, 8, 10) 0px 0px 0px 1px inset`
-- `rgba(255, 255, 255, 0.1) 0px 1px 0px 0px inset`
+- `rgba(215, 201, 175, 0.05) 0px 0px 20px 5px, rgba(215, 201, 175, 0.05) 0px 0px 16px -7px`
+- `rgba(0, 0, 0, 0.5) 0px 0px 0px 2px, rgba(255, 255, 255, 0.19) 0px 0px 14px 0px, rgba(0, 0, 0, 0.2) 0px -1px 0.4px 0px inset, rgb(255, 255, 255) 0px 1px 0.4px 0px inset`
+- `rgba(255, 255, 255, 0.1) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.4) 0px 30px 50px 0px, rgba(3, 15, 129, 0.09) 0px 4px 24px 0px, rgba(255, 255, 255, 0.06) 0px 0px 0px 1px inset`
 
-A few raised panels add a soft drop shadow: `rgba(215, 201, 175, 0.05) 0px 0px 20px 5px, rgba(215, 201, 175, 0.05) 0px 0px 16px -7px`.
+Hairline rings and inset highlights also appear: `rgb(27, 28, 30) 0px 0px 0px 1px, rgb(7, 8, 10) 0px 0px 0px 1px inset`.
 
 ## Shapes
 
@@ -210,10 +202,10 @@ Most elements use 20px corners. Measured radii, most used first:
 
 - **xl (20px):** 136 elements.
 - **lg (16px):** 96 elements.
-- **sm (8px):** 92 elements.
 - **md (12px):** 92 elements.
 - **xs (6px):** 44 elements.
-- **full (9999px):** 16 elements.
+- **sm (10px):** 32 elements.
+- **full (9999px):** 4 elements.
 
 ## Components
 
@@ -221,7 +213,7 @@ Measured from the rendered page. Token values reference the tokens above.
 
 - **button-primary (“Download”):** #E6E6E6 fill, #2F3031 text, 14px/500, 8px radius, padding 8px 12px, shadow `rgba(0, 0, 0, 0.5) 0px 0px 0px 2px, rgba(255, 255, 255, 0.19) 0px 0px 14px 0px, rgba(0, 0, 0, 0.2) 0px -1px 0.4px 0px inset, rgb(255, 255, 255) 0px 1px 0.4px 0px inset`.
 - **button-primary-hover:** background #FFFFFF, text #2F3031 on hover.
-- **button-outline (“The Raycast Keyboard”):** #130D0E fill, #FFFFFF text, 14px/500, 1000px radius, padding 4px 12px.
+- **button-outline (“Introducing Raycast MCP”):** #130D0E fill, #FFFFFF text, 14px/500, 1000px radius, padding 4px 12px.
 - **button-ghost (“Install via Homebrew”):** transparent fill, #9C9C9D text, 12px/400, 4px radius, padding 0px.
 - **input-field (“Ask anything, @ tools, or / for ”):** transparent fill, #FFFFFF text, 14px/400, padding 0px 4px.
 - **card:** transparent fill, #FFFFFF text, 16px/400, 20px radius, padding 0px, shadow `rgba(255, 255, 255, 0.1) 0px 1px 0px 0px inset, rgba(7, 13, 79, 0.05) 0px 0px 20px 3px, rgba(7, 13, 79, 0.05) 0px 0px 40px 20px, rgba(255, 255, 255, 0.06) 0px 0px 0px 1px inset`.
@@ -232,19 +224,19 @@ Measured from the rendered page. Token values reference the tokens above.
 - Do use #07080A for the page and lift surfaces in small steps: #130D0E, #111214.
 - Do keep text in 4 levels: #FFFFFF, #9C9C9D, #6A6B6C, #434345.
 - Do use #FF6363 as the brand accent: header, logo and key highlights.
+- Do set headlines in Inter with tight tracking (-0.02em).
 - Do keep spacing on the 4px grid.
-- Do use 20px corners on most elements; larger surfaces also use 16px, 8px and 12px.
+- Do use 20px corners on most elements; larger surfaces also use 16px, 12px and 6px.
 - Don't use #6A6B6C for body text; it reaches 3.75:1 on #07080A. Keep it for large text or metadata.
 - Don't use #434345 for body text; it reaches 2.03:1 on #07080A. Keep it for large text or metadata.
-- Don't use heavy drop shadows; keep depth to hairline rings and tonal surfaces.
 - Don't introduce new font families beyond Inter and GeistMono.
 - Don't use #FF6363 for large backgrounds or body text.
 - Don't make interface transitions slower than 0.3s.
 
 ## Motion
 
-Interface transitions are quick: 0.3s, 0.2s, 0.1s, 0.15s. Longer ambient animations run 1.1s, 1s.
+Interface transitions are quick: 0.3s, 0.2s, 0.1s, 0.15s. Longer ambient animations run 1s.
 
-- **Easing:** `ease`, `ease-in-out`.
+- **Easing:** `ease`, `ease-in-out`, `ease-out`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/raycast.com/), the free DESIGN.md tool (engine 2026.10.29+bf9d681d83cf).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/raycast.com/), the free DESIGN.md generator (engine 2026.10.29+f0c146f7cdfd).
