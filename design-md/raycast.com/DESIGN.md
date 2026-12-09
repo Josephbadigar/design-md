@@ -139,7 +139,7 @@ components:
 
 ## Overview
 
-Raycast describes itself as: “Raycast is your shortcut to everything on Mac. Launch apps, ask AI and run thousands of free extensions. Also on Windows, plus an AI keyboard for iPhone.” The interface is dark, built on **Near Black (#07080A)** with **White (#FFFFFF)** text, and **Red (#FF6363)** as the main accent.
+Raycast describes itself as: “Replace Spotlight with Raycast: one shortcut for apps, files, windows, clipboard history, AI and thousands of free extensions. Free for Mac and Windows.” The interface is dark, built on **Near Black (#07080A)** with **White (#FFFFFF)** text, and **Red (#FF6363)** as the main accent.
 
 Type is set in **Inter**, with **GeistMono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from soft drop shadows. Corners are mostly 20px.
 

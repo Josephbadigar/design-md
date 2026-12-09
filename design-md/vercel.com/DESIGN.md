@@ -106,7 +106,7 @@ Vercel describes itself as: “The autonomous stack for every app and agent.” 
 
 Type is set in **GeistSans**, with **Geist Mono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from soft drop shadows. Corners are mostly 6px.
 
-Measured from [vercel.com](https://vercel.com/) on December 6, 2026 at 1440×900 and 390×844 from 357 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [vercel.com](https://vercel.com/) on December 9, 2026 at 1440×900 and 390×844 from 356 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
@@ -140,7 +140,7 @@ Spacing does not follow a strict grid: 16% of measured values are multiples of 4
 
 - **Scale:** xs 2px, sm 6px, md 12px, lg 20px, xl 40px.
 - **Gaps:** 20px is the most common gap in flex and grid layouts.
-- **Breakpoints:** 401px, 600px, 601px, 880px, 960px, 961px, 992px, 1024px, 1200px, 1400px, 1600px.
+- **Breakpoints:** 401px, 601px, 880px, 960px, 961px, 992px, 1024px, 1200px, 1400px, 1600px.
 
 ## Elevation & Depth
 

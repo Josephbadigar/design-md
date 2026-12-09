@@ -1,38 +1,34 @@
 ---
 version: alpha
 name: Anime.js
-description: "Dark interface measured from animejs.com: DIN type, lime accents, tonal surfaces and pill-shaped controls."
+description: "Dark interface measured from animejs.com: DIN type, vivid amber accents, tonal surfaces and 4px corners."
 colors:
-  background: "#252423"
-  surface: "#252423"
-  on-surface: "#F6F4F2"
-  on-background: "#F6F4F2"
-  on-surface-variant: "#D5D3D1"
-  on-surface-muted: "#B4B1AF"
-  on-surface-subtle: "#615E5B"
-  surface-container-low: "#2A2928"
-  surface-container: "#4B2A29"
-  surface-container-high: "#353432"
-  outline: "#615E5B"
-  primary: "#B7FF54"
+  background: "#151514"
+  surface: "#151514"
+  on-surface: "#9C9A99"
+  on-background: "#9C9A99"
+  on-surface-strong: "#D3D1CF"
+  on-surface-variant: "#908E8D"
+  on-surface-muted: "#615F5E"
+  surface-container-low: "#1D1C1B"
+  surface-container: "#222120"
+  surface-container-high: "#2D2C2B"
+  outline: "#4B4948"
+  primary: "#EDD22E"
   on-primary: "#000000"
-  secondary: "#FFA828"
-  tertiary: "#4D9CFF"
-  error: "#FF4B4B"
-  success: "#00FFAA"
-  warning: "#FFCC2A"
+  secondary: "#EE4948"
+  tertiary: "#ED9D2B"
 typography:
   headline-display:
     fontFamily: DIN
-    fontSize: 52px
+    fontSize: 64px
     fontWeight: 700
     lineHeight: 0.86
   headline-lg:
     fontFamily: DIN
-    fontSize: 40px
-    fontWeight: 800
-    lineHeight: 0.95
-    letterSpacing: -0.013em
+    fontSize: 56px
+    fontWeight: 700
+    lineHeight: 0.86
   body-md:
     fontFamily: DIN
     fontSize: 16px
@@ -50,7 +46,7 @@ typography:
   label-md:
     fontFamily: DIN
     fontSize: 16px
-    fontWeight: 600
+    fontWeight: 500
   label-sm:
     fontFamily: DIN
     fontSize: 12px
@@ -60,7 +56,7 @@ typography:
     fontFamily: Mono
     fontSize: 12px
     fontWeight: 600
-    lineHeight: 2
+    lineHeight: 1.5
     letterSpacing: 0.01em
   headline-display-mobile:
     fontFamily: DIN
@@ -70,136 +66,132 @@ typography:
 rounded:
   sm: 4px
   md: 12px
-  full: 9999px
 spacing:
   base: 4px
   xs: 4px
-  sm: 8px
   md: 12px
-  lg: 28px
+  lg: 32px
   xl: 64px
-  margin: 64px
+  gutter: 16px
+  margin: 24px
   container: 1500px
 components:
   button-outline:
-    backgroundColor: "{colors.surface-container}"
-    textColor: "{colors.error}"
+    textColor: "{colors.on-surface-strong}"
     typography: "{typography.label-sm}"
     rounded: "{rounded.sm}"
     padding: 0px 12px
-    height: 71px
+    height: 32px
   button-outline-hover:
-    backgroundColor: "#5C2D2C"
+    textColor: "#F6F4F2"
   button-ghost:
-    textColor: "#93908D"
-    typography: "{typography.label-sm}"
-    rounded: "{rounded.sm}"
-    padding: 0px 16px
-    height: 48px
-  button-ghost-hover:
-    textColor: "{colors.on-surface-muted}"
-  input-field:
-    backgroundColor: "{colors.surface-container-high}"
     textColor: "{colors.on-surface}"
     typography: "{typography.label-sm}"
     rounded: "{rounded.sm}"
-    padding: 12px
+    padding: 0px 12px
+    height: 32px
+  button-ghost-hover:
+    textColor: "{colors.on-surface-strong}"
+  card:
+    typography: "{typography.body-md}"
+    rounded: "{rounded.md}"
+    padding: 32px
   link:
-    textColor: "{colors.on-surface-muted}"
+    textColor: "{colors.on-surface}"
 ---
 
 # Anime.js Design System
 
 ## Overview
 
-Anime.js describes itself as: “A fast, multipurpose and lightweight JavaScript animation library” The interface is dark, built on **Graphite (#252423)** with **Snow (#F6F4F2)** text, and **Lime (#B7FF54)** as the main accent.
+Anime.js describes itself as: “A fast, multipurpose and lightweight JavaScript animation library” The interface is dark, built on **Charcoal (#151514)** with **Gray (#9C9A99)** text, and **Vivid Amber (#EDD22E)** as the main accent.
 
-Type is set in **DIN**, with **Mono** for code. Headlines run large; body text is 16px. The surface language is flat. Controls are pill-shaped.
+Type is set in **DIN**, with **Mono** for code. Headlines run large; body text is 16px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 4px.
 
-Measured from [animejs.com](https://animejs.com/) on November 30, 2026 at 1440×900 and 390×844 from 357 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [animejs.com](https://animejs.com/) on December 9, 2026 at 1440×900 and 390×844 from 207 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 16 roles.
+The palette has 13 roles, plus gradient stops #FF4B4B, #FF7D36, #FFA828, #FFE22A.
 
-- **Graphite (#252423):** Page background, seen 4 times. Token `background`, CSS `--backgroundColor`.
-- **Snow (#F6F4F2):** Primary text and headings, seen 29 times. Token `on-surface`, CSS `--hex-white-1`.
-- **Silver (#D5D3D1):** Secondary text, seen 29 times. Token `on-surface-variant`, CSS `--hex-fg-2`.
-- **Gray (#B4B1AF):** Muted text and metadata, seen 54 times. Token `on-surface-muted`.
-- **Warm Slate (#615E5B):** Subtle text and placeholders, seen 4 times. Token `on-surface-subtle`.
-- **Graphite (#2A2928):** Raised areas one step from the page, seen 14 times. Token `surface-container-low`.
-- **Dark Red (#4B2A29):** Cards and panels, seen 1 time. Token `surface-container`.
-- **Graphite (#353432):** Hover and pressed fills, seen 1 time. Token `surface-container-high`, CSS `--hex-bg-4`.
-- **Warm Slate (#615E5B):** Borders and dividers, seen 1 time. Token `outline`.
-- **Lime (#B7FF54):** Brand color on large areas, seen 2 times. Token `primary`, CSS `--hex-lime-1`.
+- **Charcoal (#151514):** Page background, seen 1 time. Token `background`.
+- **Gray (#9C9A99):** Primary text and headings, seen 23 times. Token `on-surface`.
+- **Silver (#D3D1CF):** Headings and emphasis, seen 7 times. Token `on-surface-strong`, CSS `--hex-fg-2`.
+- **Gray (#908E8D):** Secondary text, seen 9 times. Token `on-surface-variant`.
+- **Slate (#615F5E):** Muted text and metadata, seen 7 times. Token `on-surface-muted`.
+- **Charcoal (#1D1C1B):** Raised areas one step from the page, seen 4 times. Token `surface-container-low`.
+- **Charcoal (#222120):** Cards and panels, seen 2 times. Token `surface-container`, CSS `--hex-bg-7`.
+- **Graphite (#2D2C2B):** Hover and pressed fills, seen 1 time. Token `surface-container-high`, CSS `--hex-bg-5`.
+- **Graphite (#4B4948):** Borders and dividers, seen 2 times. Token `outline`.
+- **Vivid Amber (#EDD22E):** Primary buttons and calls to action. Token `primary`.
 - **Near Black (#000000):** Text and icons on primary. Token `on-primary`.
-- **Vivid Orange (#FFA828):** Accent, seen 3 times. Token `secondary`, CSS `--hex-orange-1`.
-- **Blue (#4D9CFF):** Accent, seen 3 times. Token `tertiary`, CSS `--hex-king-1`.
-- **Red (#FF4B4B):** Errors and destructive states, seen 3 times. Token `error`.
-- **Vivid Teal (#00FFAA):** Success and positive states, seen 2 times. Token `success`.
-- **Vivid Amber (#FFCC2A):** Warnings and highlights, seen 2 times. Token `warning`.
+- **Vivid Red (#EE4948):** Secondary buttons. Token `secondary`.
+- **Vivid Orange (#ED9D2B):** Secondary buttons. Token `tertiary`.
 
 ## Typography
 
 **DIN** and **Mono** (monospace) share the interface. Fallback stack: `DIN, Helvetica Neue, Helvetica, Arial`.
 
-- **headline-display:** DIN 52px at weight 700, line height 0.86 (40px on mobile). Page title (h1).
-- **headline-lg:** DIN 40px at weight 800, line height 0.95, tracking -0.013em. Section headings (h2).
+- **headline-display:** DIN 64px at weight 700, line height 0.86 (40px on mobile). Page title (h1).
+- **headline-lg:** DIN 56px at weight 700, line height 0.86. Section headings (h2).
 - **body-md:** DIN 16px at weight 400. Body text.
 - **body-lg:** DIN 20px at weight 600, line height 1.25. Lead paragraphs.
 - **body-sm:** DIN 12px at weight 400, line height 1.25. Secondary and small text.
-- **label-md:** DIN 16px at weight 600. Buttons, navigation and labels.
+- **label-md:** DIN 16px at weight 500. Buttons, navigation and labels.
 - **label-sm:** DIN 12px at weight 600, tracking 0.01em, uppercase. Small labels and badges.
-- **code:** Mono 12px at weight 600, line height 2, tracking 0.01em, uppercase. Code and technical values.
+- **code:** Mono 12px at weight 600, line height 1.5, tracking 0.01em, uppercase. Code and technical values.
 
 ## Layout
 
 Spacing follows a 4px grid: 92% of measured gaps and paddings are multiples of 4px.
 
-- **Scale:** xs 4px, sm 8px, md 12px, lg 28px, xl 64px.
+- **Scale:** xs 4px, md 12px, lg 32px, xl 64px.
+- **Gaps:** 16px is the most common gap in flex and grid layouts.
 - **Container:** content is capped at 1500px.
-- **Page margin:** 64px on each side of full-width sections.
-- **Breakpoints:** 899px, 900px, 1199px, 1200px, 1500px.
+- **Page margin:** 24px on each side of full-width sections.
+- **Breakpoints:** 699px, 899px, 900px, 1199px, 1200px, 1500px.
 
 ## Elevation & Depth
 
-The design is flat: no shadows were measured. Hierarchy comes from tonal surface steps (#2A2928 → #4B2A29 → #353432) and #615E5B borders.
+The design avoids drop shadows. Layers are separated by tonal surface steps (#1D1C1B → #222120 → #2D2C2B) and hairline rings:
+
+- `oklab(0.271622 0.000967598 0.00233544) 0px 0px 0px 1px`
+- `rgb(29, 28, 27) 0px 0px 0px 1440px`
 
 ## Shapes
 
-Interactive controls are pill-shaped. Measured radii, most used first:
+Most elements use 4px corners. Measured radii, most used first:
 
-- **full (9999px):** 48 elements.
-- **sm (4px):** 13 elements.
-- **md (12px):** 8 elements.
+- **sm (4px):** 42 elements.
+- **md (12px):** 10 elements.
 
 ## Components
 
 Measured from the rendered page. Token values reference the tokens above.
 
-- **button-outline (“SPONSOR”):** #4B2A29 fill, #FF4B4B text, 12px/600, 4px radius, padding 0px 12px.
-- **button-outline-hover:** background #5C2D2C, text #FF4B4B on hover.
-- **button-ghost (“LEARN MORE”):** transparent fill, #93908D text, 12px/600, 4px radius, padding 0px 16px, border 1px solid #615E5B.
-- **button-ghost-hover:** background #00000000, text #B4B1AF on hover.
-- **input-field (“Enter your email”):** #353432 fill, #F6F4F2 text, 12px/600, 4px 0px 0px 4px radius, padding 12px.
-- **link:** transparent fill, #B4B1AF text, padding 0px.
+- **button-outline (“YOUR LOGO HERE”):** transparent fill, #D3D1CF text, 12px/600, 4px radius, padding 0px 12px, border 1px dashed #615F5E.
+- **button-outline-hover:** background #00000000, text #F6F4F2 on hover.
+- **button-ghost (“LEARN MORE”):** transparent fill, #9C9A99 text, 12px/600, 4px radius, padding 0px 12px, border 1px solid #4B4948.
+- **button-ghost-hover:** background #00000000, text #D3D1CF on hover.
+- **card:** transparent fill, 16px/400, 12px radius, padding 32px, shadow `oklab(0.271622 0.000967598 0.00233544) 0px 0px 0px 1px`.
+- **link:** transparent fill, #9C9A99 text, padding 0px.
 
 ## Do's and Don'ts
 
-- Do use #252423 for the page and lift surfaces in small steps: #2A2928, #4B2A29, #353432.
-- Do keep text in 4 levels: #F6F4F2, #D5D3D1, #B4B1AF, #615E5B.
-- Do use #B7FF54 as the brand accent: header, logo and key highlights.
+- Do use #151514 for the page and lift surfaces in small steps: #1D1C1B, #222120, #2D2C2B.
+- Do keep text in 4 levels: #9C9A99, #D3D1CF, #908E8D, #615F5E.
+- Do reserve #EDD22E for primary actions and key highlights.
 - Do keep spacing on the 4px grid.
-- Do make buttons and chips fully rounded (9999px); most other elements use 4px corners.
-- Don't use #615E5B for body text; it reaches 2.41:1 on #252423. Keep it for large text or metadata.
-- Don't add drop shadows for depth; use tonal surfaces.
+- Do use 4px corners on most elements; larger surfaces also use 12px.
+- Don't use #615F5E for body text; it reaches 2.88:1 on #151514. Keep it for large text or metadata.
+- Don't add drop shadows for depth; use hairline rings and tonal surfaces.
 - Don't introduce new font families beyond DIN and Mono.
-- Don't use #B7FF54 for large backgrounds or body text.
-- Don't make interface transitions slower than 0.125s.
+- Don't use #EDD22E for large backgrounds or body text.
+- Don't make interface transitions slower than 0.3s.
 
 ## Motion
 
-Interface transitions are quick: 0.125s, 0.1s.
+Interface transitions are quick: 0.125s, 0.3s.
 
 - **Easing:** `ease-out`, `ease`.
 
