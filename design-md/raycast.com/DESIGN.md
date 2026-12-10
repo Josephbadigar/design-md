@@ -143,7 +143,7 @@ Raycast describes itself as: “Replace Spotlight with Raycast: one shortcut for
 
 Type is set in **Inter**, with **GeistMono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from soft drop shadows. Corners are mostly 20px.
 
-Measured from [raycast.com](https://www.raycast.com/) on December 8, 2026 at 1440×900 and 390×844 from 399 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [raycast.com](https://www.raycast.com/) on December 10, 2026 at 1440×900 and 390×844 from 399 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 

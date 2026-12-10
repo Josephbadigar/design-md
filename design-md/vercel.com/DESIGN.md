@@ -14,6 +14,7 @@ colors:
   outline: "#00000014"
   primary: "#171717"
   on-primary: "#FFFFFF"
+  secondary: "#0068D6"
 typography:
   headline-display:
     fontFamily: GeistSans
@@ -106,21 +107,22 @@ Vercel describes itself as: “The autonomous stack for every app and agent.” 
 
 Type is set in **GeistSans**, with **Geist Mono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from soft drop shadows. Corners are mostly 6px.
 
-Measured from [vercel.com](https://vercel.com/) on December 9, 2026 at 1440×900 and 390×844 from 356 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [vercel.com](https://vercel.com/) on December 9, 2026 at 1440×900 and 390×844 from 364 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 9 roles.
+The palette has 10 roles.
 
 - **Snow (#FAFAFA):** Page background, seen 5 times. Token `background`, CSS `--ds-background-200`.
-- **Charcoal (#171717):** Primary text and headings, seen 52 times. Token `on-surface`.
+- **Charcoal (#171717):** Primary text and headings, seen 54 times. Token `on-surface`.
 - **Slate (#4D4D4D):** Secondary text, seen 93 times. Token `on-surface-variant`.
 - **Gray (#8F8F8F):** Muted text and metadata, seen 3 times. Token `on-surface-muted`.
-- **White (#FFFFFF):** Raised areas one step from the page, seen 11 times. Token `surface-container-low`.
+- **White (#FFFFFF):** Raised areas one step from the page, seen 12 times. Token `surface-container-low`.
 - **Mist (#EBEBEB):** Cards and panels, seen 5 times. Token `surface-container`.
 - **Near Black 8% (#00000014):** Borders and dividers, seen 3 times. Token `outline`.
-- **Charcoal (#171717):** Primary buttons and calls to action, seen 65 times. Token `primary`.
+- **Charcoal (#171717):** Primary buttons and calls to action, seen 68 times. Token `primary`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
+- **Blue (#0068D6):** Accent, seen 1 time. Token `secondary`.
 
 ## Typography
 
