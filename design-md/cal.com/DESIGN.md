@@ -141,26 +141,26 @@ Cal.com describes itself as: “The highest-rated scheduling system that helps y
 
 Type is set in **calSans** and **system-ui**. Headlines run large with tight negative tracking; body text is 14px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 8px.
 
-Measured from [cal.com](https://cal.com/) on December 9, 2026 at 1440×900 and 390×844 from 454 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [cal.com](https://cal.com/) on December 11, 2026 at 1440×900 and 390×844 from 454 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 16 roles.
 
 - **White (#FFFFFF):** Page background, seen 29 times. Token `background`, CSS `--card`.
-- **Graphite (#242424):** Primary text and headings, seen 68 times. Token `on-surface`, CSS `--color-hp-ink`.
+- **Graphite (#242424):** Primary text and headings, seen 67 times. Token `on-surface`, CSS `--color-hp-ink`.
 - **Charcoal (#111111):** Headings and emphasis, seen 7 times. Token `on-surface-strong`.
-- **Cool Slate (#5F6570):** Secondary text, seen 31 times. Token `on-surface-variant`, CSS `--color-hp-subtle`.
+- **Cool Slate (#5F6570):** Secondary text, seen 32 times. Token `on-surface-variant`, CSS `--color-hp-subtle`.
 - **Cool Slate (#676B75):** Muted text and metadata, seen 14 times. Token `on-surface-muted`.
 - **Snow (#FBFAF7):** Raised areas one step from the page, seen 3 times. Token `surface-container-low`.
 - **Snow (#F3F4F6):** Cards and panels, seen 11 times. Token `surface-container`, CSS `--muted`.
 - **Cool Mist (#E5E7EB):** Hover and pressed fills, seen 1 time. Token `surface-container-high`, CSS `--border`.
-- **Cool Mist (#DEE1E6):** Highest raised elements, seen 15 times. Token `surface-container-highest`.
+- **Cool Mist (#DEE1E6):** Highest raised elements, seen 14 times. Token `surface-container-highest`.
 - **White 6% (#FFFFFF0F):** Translucent fill for cards and controls, seen 8 times. Token `overlay`.
 - **Deep Blue 6% (#0F234B0F):** Stronger translucent fill, seen 1 time. Token `overlay-strong`.
 - **Cool Mist (#E5E7EB):** Borders and dividers, seen 13 times. Token `outline`, CSS `--border`.
 - **Cool Mist (#DEE1E6):** Secondary dividers, seen 1 time. Token `outline-variant`.
-- **Graphite (#242424):** Primary buttons and calls to action, seen 166 times. Token `primary`, CSS `--color-hp-ink`.
+- **Graphite (#242424):** Primary buttons and calls to action, seen 165 times. Token `primary`, CSS `--color-hp-ink`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
 - **Vivid Orange (#CC4510):** Accent, seen 3 times. Token `secondary`.
 
@@ -215,7 +215,7 @@ Measured from the rendered page. Token values reference the tokens above.
 
 - **button-primary (“Get started”):** #242424 fill, #FFFFFF text, 14px/500, 12px radius, padding 1px 14px 0px 14px, border 1px solid #242424, shadow `oklab(0.999994 0.0000455678 0.0000200868 / 0.16) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px`.
 - **button-secondary (“Case study”):** #242424 fill, #242424 text, 16px/400, 3.35544e+07px radius, padding 0px.
-- **button-outline (“NEW Cal.com launches v7”):** #FFFFFF fill, #242424 text, 14px/500, 8px radius, padding 0px 12px 0px 3px, border 1px solid #E5E7EB.
+- **button-outline (“NEW #1 Agentic scheduling platfo”):** #FFFFFF fill, #242424 text, 14px/500, 8px radius, padding 0px 12px 0px 3px, border 1px solid #E5E7EB.
 - **button-ghost (“Products”):** transparent fill, #242424 text, 14px/500, 10px radius, padding 0px 14px.
 - **card:** #FFFFFF fill, #242424 text, 14px/400, 18px radius, padding 0px, border 1px solid #E5E7EB, shadow `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px`.
 - **link:** transparent fill, #FFFFFF99 text, padding 0px.
