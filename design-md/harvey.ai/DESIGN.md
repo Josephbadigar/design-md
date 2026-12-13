@@ -107,7 +107,7 @@ Harvey describes itself as: “Legal AI tailored for leading law firms and corpo
 
 Type is set in **HarveySerifFont** and **HarveySansFont**. Headlines run large with tight negative tracking; body text is 14px. The surface language is flat. Corners are mostly 4px.
 
-Measured from [harvey.ai](https://www.harvey.ai/) on November 29, 2026 at 1440×900 and 390×844 from 349 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [harvey.ai](https://www.harvey.ai/) on December 13, 2026 at 1440×900 and 390×844 from 354 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
