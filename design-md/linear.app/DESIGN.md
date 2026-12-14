@@ -122,7 +122,7 @@ Linear describes itself as: “Linear is the product development system for team
 
 Type is set in **Inter Variable**, with **Berkeley Mono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from soft drop shadows. Controls are pill-shaped.
 
-Measured from [linear.app](https://linear.app/) on December 13, 2026 at 1440×900 and 390×844 from 392 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [linear.app](https://linear.app/) on December 14, 2026 at 1440×900 and 390×844 from 392 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 

@@ -102,7 +102,7 @@ Discord describes itself as: “Discord is great for playing games and chilling 
 
 Type is set in **Abcgintodiscordnord** and **Abcgintodiscord**. Headlines run large with tight negative tracking; body text is 16px. The surface language is flat. Corners are mostly 12px.
 
-Measured from [discord.com](https://discord.com/) on December 9, 2026 at 1440×900 and 390×844 from 120 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [discord.com](https://discord.com/) on December 14, 2026 at 1440×900 and 390×844 from 120 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
