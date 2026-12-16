@@ -14,8 +14,8 @@ colors:
   surface-container: "#FFFFFFE6"
   surface-container-high: "#FAFAFA"
   surface-container-highest: "#DFF8FF"
-  overlay: "#FFFFFFB3"
-  overlay-strong: "#00000073"
+  overlay: "#00000073"
+  overlay-strong: "#00000080"
   outline: "#0000001A"
   outline-variant: "#3333330D"
   primary: "#00C3FF"
@@ -36,20 +36,19 @@ typography:
     letterSpacing: -0.025em
   headline-md:
     fontFamily: ABC Solar Display
-    fontSize: 44px
-    fontWeight: 700
-    lineHeight: 1.05
-    letterSpacing: -0.025em
-  headline-sm:
-    fontFamily: ABC Solar Display
     fontSize: 30px
     fontWeight: 700
     lineHeight: 1
-  title-lg:
+  headline-sm:
     fontFamily: ABC Solar Display
     fontSize: 24px
     fontWeight: 700
     lineHeight: 1.1
+  title-lg:
+    fontFamily: ABC Solar Display
+    fontSize: 20px
+    fontWeight: 700
+    lineHeight: 1.2
   body-md:
     fontFamily: TT Norms Pro
     fontSize: 14px
@@ -94,6 +93,7 @@ rounded:
   md: 20px
   lg: 27px
   xl: 30px
+  full: 9999px
 spacing:
   xs: 4px
   sm: 8px
@@ -147,24 +147,24 @@ HeyGen describes itself as: “Be your best self, every time. Create clear, conf
 
 Type is set in **ABC Solar Display** and **TT Norms Pro**. Headlines run large; body text is 14px. Depth comes from soft drop shadows. Corners are mostly 12px.
 
-Measured from [heygen.com](https://www.heygen.com/) on November 4, 2026 at 1440×900 and 390×844 from 435 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [heygen.com](https://www.heygen.com/) on December 16, 2026 at 1440×900 and 390×844 from 440 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 17 roles, plus gradient stops #BCEFFF, #DDD5FF, #FFD8E9, #F3A6FF.
 
-- **White (#FFFFFF):** Page background, seen 18 times. Token `background`, CSS `--color-fillUpper`.
-- **Near Black (#000000):** Primary text and headings, seen 77 times. Token `on-surface`.
-- **Charcoal (#171717):** Secondary text, seen 18 times. Token `on-surface-variant`.
-- **Graphite (#333333):** Muted text and metadata, seen 11 times. Token `on-surface-muted`, CSS `--color-heygen-gray-carbon`.
+- **White (#FFFFFF):** Page background, seen 17 times. Token `background`, CSS `--color-fillUpper`.
+- **Near Black (#000000):** Primary text and headings, seen 79 times. Token `on-surface`.
+- **Charcoal (#171717):** Secondary text, seen 17 times. Token `on-surface-variant`.
+- **Graphite (#333333):** Muted text and metadata, seen 10 times. Token `on-surface-muted`, CSS `--color-heygen-gray-carbon`.
 - **Graphite (#4C4C4C):** Subtle text and placeholders, seen 8 times. Token `on-surface-subtle`.
 - **White 95% (#FFFFFFF2):** Raised areas one step from the page, seen 5 times. Token `surface-container-low`.
 - **White 90% (#FFFFFFE6):** Cards and panels, seen 2 times. Token `surface-container`.
 - **Snow (#FAFAFA):** Hover and pressed fills, seen 4 times. Token `surface-container-high`.
 - **Pale Cyan (#DFF8FF):** Highest raised elements, seen 6 times. Token `surface-container-highest`, CSS `--color-heygen-blue-light`.
-- **White 70% (#FFFFFFB3):** Translucent fill for cards and controls, seen 7 times. Token `overlay`.
-- **Near Black 45% (#00000073):** Stronger translucent fill, seen 4 times. Token `overlay-strong`.
-- **Near Black 10% (#0000001A):** Borders and dividers, seen 15 times. Token `outline`.
+- **Near Black 45% (#00000073):** Translucent fill for cards and controls, seen 4 times. Token `overlay`.
+- **Near Black 50% (#00000080):** Stronger translucent fill, seen 4 times. Token `overlay-strong`.
+- **Near Black 10% (#0000001A):** Borders and dividers, seen 9 times. Token `outline`.
 - **Graphite 5% (#3333330D):** Secondary dividers, seen 5 times. Token `outline-variant`.
 - **Vivid Cyan (#00C3FF):** Primary buttons and calls to action, seen 16 times. Token `primary`.
 - **Deep Cyan (#033337):** Text and icons on primary. Token `on-primary`.
@@ -177,9 +177,9 @@ The palette has 17 roles, plus gradient stops #BCEFFF, #DDD5FF, #FFD8E9, #F3A6FF
 
 - **headline-display:** ABC Solar Display 60px at weight 400, line height 1 (31px on mobile). Page title (h1).
 - **headline-lg:** ABC Solar Display 56px at weight 700, line height 1.05, tracking -0.025em (32px on mobile). Section headings (h2).
-- **headline-md:** ABC Solar Display 44px at weight 700, line height 1.05, tracking -0.025em. Sub-section headings.
-- **headline-sm:** ABC Solar Display 30px at weight 700, line height 1. Card and feature titles.
-- **title-lg:** ABC Solar Display 24px at weight 700, line height 1.1. Small titles.
+- **headline-md:** ABC Solar Display 30px at weight 700, line height 1. Sub-section headings.
+- **headline-sm:** ABC Solar Display 24px at weight 700, line height 1.1. Card and feature titles.
+- **title-lg:** ABC Solar Display 20px at weight 700, line height 1.2. Small titles.
 - **body-md:** TT Norms Pro 14px at weight 400, line height 1.43. Body text.
 - **body-lg:** TT Norms Pro 18px at weight 500, line height 1.4, tracking -0.008em. Lead paragraphs.
 - **label-lg:** TT Norms Pro 16px at weight 400, line height 1.5. Large buttons and tabs.
@@ -194,7 +194,7 @@ Spacing is mostly on a 4px grid (73% of measured values), with some off-grid ste
 - **Sections:** 120px vertical padding between major sections.
 - **Gaps:** 8px is the most common gap in flex and grid layouts.
 - **Container:** content is capped at 1408px.
-- **Breakpoints:** 520px, 640px, 767px, 768px, 996px, 1160px, 1200px.
+- **Breakpoints:** 520px, 640px, 700px, 701px, 767px, 768px, 996px, 1160px.
 
 ## Elevation & Depth
 
@@ -207,7 +207,8 @@ Raised elements use soft drop shadows. The most used recipes:
 
 Most elements use 12px corners. Measured radii, most used first:
 
-- **sm (12px):** 120 elements.
+- **sm (12px):** 124 elements.
+- **full (9999px):** 24 elements.
 - **md (20px):** 20 elements.
 - **lg (27px):** 20 elements.
 - **xl (30px):** 20 elements.
@@ -242,4 +243,4 @@ Interface transitions are quick: 0.15s, 0.2s, 0.3s.
 - **Easing:** `cubic-bezier(0.4, 0, 0.2, 1)`, `cubic-bezier(0, 0, 0.2, 1)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/heygen.com/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/heygen.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).
