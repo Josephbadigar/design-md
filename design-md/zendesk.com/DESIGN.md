@@ -116,7 +116,7 @@ Zendesk describes itself as: “Move beyond deflection with AI agents that resol
 
 Type is set in **Vanilla Sans**. Headlines run large; body text is 14px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 4px.
 
-Measured from [zendesk.com](https://www.zendesk.com/) on December 2, 2026 at 1440×900 and 390×844 from 414 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [zendesk.com](https://www.zendesk.com/) on December 15, 2026 at 1440×900 and 390×844 from 408 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
@@ -133,7 +133,7 @@ The palette has 12 roles, plus gradient stops #355E34.
 - **Lime (#D1F470):** Primary buttons and calls to action, seen 14 times. Token `primary`.
 - **Charcoal (#11110D):** Text and icons on primary. Token `on-primary`.
 - **Dark Orange (#775426):** Accent in logos and imagery. Token `secondary`.
-- **Lime (#70A32A):** Accent in text, fills and borders, seen 44 times. Token `tertiary`.
+- **Lime (#70A32A):** Accent in text, fills and borders, seen 43 times. Token `tertiary`.
 
 ## Typography
 
@@ -154,7 +154,7 @@ Spacing is mostly on a 4px grid (83% of measured values), with some off-grid ste
 - **Scale:** xs 2.4px, sm 8px, md 16px, lg 20px, xl 48px.
 - **Sections:** 88px vertical padding between major sections.
 - **Gaps:** 8px is the most common gap in flex and grid layouts.
-- **Breakpoints:** 0px, 480px, 480.98px, 481px, 767.98px, 768px, 969px, 970px, 1149px, 1149.98px, 1150px, 1599.98px, 1600px.
+- **Breakpoints:** 0px, 480px, 480.98px, 481px, 767.98px, 768px, 969px, 970px, 1149px, 1149.98px, 1150px, 1165px, 1599.98px, 1600px.
 
 ## Elevation & Depth
 
@@ -177,7 +177,7 @@ Measured from the rendered page. Token values reference the tokens above.
 - **button-outline (“Open chat”):** #11110D fill, #FFFFFF text, 13.3333px/400, 50% radius, padding 0px, shadow `rgba(23, 73, 77, 0.15) 0px 20px 30px 0px`.
 - **button-secondary (“Pause animation”):** #FFFFFF fill, #11110D text, 16px/600, 100% radius, padding 9px.
 - **button-ghost (“What is Zendesk?”):** transparent fill, #11110D text, 16px/600, padding 20px 0px.
-- **input-field (“Enter work email”):** #FFFFFF fill, #11110D text, 15px/400, 12px radius, padding 12px, shadow `rgb(213, 213, 210) 0px 0px 0px 1px inset`.
+- **input-field (“name@company.com”):** #FFFFFF fill, #11110D text, 15px/400, 12px radius, padding 12px, shadow `rgb(213, 213, 210) 0px 0px 0px 1px inset`.
 - **link:** transparent fill, #FFFFFF text, padding 0px.
 
 ## Do's and Don'ts
