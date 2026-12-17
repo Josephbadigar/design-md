@@ -1,17 +1,17 @@
 ---
 version: alpha
 name: Mercury
-description: "Dark interface measured from mercury.com: arcadiaDisplay type with arcadia, indigo accents, flat surfaces and 4px corners."
+description: "Dark interface measured from mercury.com: arcadiaDisplay type with arcadia, indigo accents, tonal surfaces and 4px corners."
 colors:
   background: "#171721"
   surface: "#171721"
   on-surface: "#EDEDF3"
   on-background: "#EDEDF3"
   on-surface-variant: "#C3C3CC"
-  overlay: "#9CB4E833"
-  overlay-strong: "#7073931A"
-  outline: "#70739338"
-  outline-variant: "#AFB2CE5C"
+  surface-container-low: "#1E1E2A"
+  overlay: "#AFB2CE33"
+  overlay-strong: "#9CB4E833"
+  outline: "#AFB2CE5C"
   primary: "#5266EB"
   on-primary: "#FFFFFF"
 typography:
@@ -69,24 +69,23 @@ typography:
     fontSize: 28px
     fontWeight: 480
     lineHeight: 1.1
-  headline-sm-mobile:
+  headline-lg-mobile:
     fontFamily: arcadiaDisplay
-    fontSize: 21px
+    fontSize: 28px
     fontWeight: 480
     lineHeight: 1.2
-    letterSpacing: 0.02em
+    letterSpacing: 0.015em
 rounded:
   sm: 4px
   md: 32px
   lg: 40px
 spacing:
-  base: 4px
-  xs: 4px
+  xs: 2px
   sm: 8px
   md: 16px
   lg: 32px
   xl: 40px
-  gutter: 32px
+  gutter: 8px
 components:
   button-primary:
     backgroundColor: "{colors.primary}"
@@ -95,7 +94,7 @@ components:
     padding: 0px 16px
     height: 32px
   button-outline:
-    backgroundColor: "#AFB2CE33"
+    backgroundColor: "{colors.overlay}"
     textColor: "{colors.on-surface}"
     typography: "{typography.body-md}"
     rounded: "{rounded.lg}"
@@ -122,20 +121,20 @@ Mercury describes itself as: “Everything you do with money. All in one place. 
 
 Type is set in **arcadiaDisplay** and **arcadia**. Headlines run large; body text is 16px. The surface language is flat. Corners are mostly 4px.
 
-Measured from [mercury.com](https://mercury.com/) on November 20, 2026 at 1440×900 and 390×844 from 364 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [mercury.com](https://mercury.com/) on December 17, 2026 at 1440×900 and 390×844 from 392 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 9 roles.
 
-- **Cool Charcoal (#171721):** Page background, seen 1 time. Token `background`.
-- **Cool Mist (#EDEDF3):** Primary text and headings, seen 45 times. Token `on-surface`, CSS `--text-default-inverted`.
-- **Cool Silver (#C3C3CC):** Secondary text, seen 35 times. Token `on-surface-variant`, CSS `--color-neutral-base-300`.
-- **Light Blue 20% (#9CB4E833):** Translucent fill for cards and controls, seen 6 times. Token `overlay`.
-- **Indigo 10% (#7073931A):** Stronger translucent fill, seen 3 times. Token `overlay-strong`, CSS `--surface-frosted`.
-- **Indigo 22% (#70739338):** Borders and dividers, seen 3 times. Token `outline`.
-- **Light Indigo 36% (#AFB2CE5C):** Secondary dividers, seen 2 times. Token `outline-variant`, CSS `--color-neutral-magic-400-alpha-5`.
-- **Indigo (#5266EB):** Primary buttons and calls to action, seen 3 times. Token `primary`, CSS `--surface-primary`.
+- **Cool Charcoal (#171721):** Page background, seen 2 times. Token `background`.
+- **Cool Mist (#EDEDF3):** Primary text and headings, seen 63 times. Token `on-surface`, CSS `--text-default-inverted`.
+- **Cool Silver (#C3C3CC):** Secondary text, seen 14 times. Token `on-surface-variant`, CSS `--color-neutral-base-300`.
+- **Cool Graphite (#1E1E2A):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`, CSS `--text-emphasized`.
+- **Light Indigo 20% (#AFB2CE33):** Translucent fill for cards and controls, seen 5 times. Token `overlay`.
+- **Light Blue 20% (#9CB4E833):** Stronger translucent fill, seen 1 time. Token `overlay-strong`.
+- **Light Indigo 36% (#AFB2CE5C):** Borders and dividers, seen 2 times. Token `outline`, CSS `--color-neutral-magic-400-alpha-5`.
+- **Indigo (#5266EB):** Primary buttons and calls to action, seen 2 times. Token `primary`, CSS `--surface-primary`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
 
 ## Typography
@@ -144,9 +143,9 @@ The palette has 9 roles.
 
 - **display-hero:** arcadiaDisplay 65.5px at weight 480, line height 1.1. Oversized hero statements.
 - **headline-display:** arcadiaDisplay 49.5px at weight 480, line height 1.1 (28px on mobile). Page title (h1).
-- **headline-lg:** arcadiaDisplay 42px at weight 480, line height 1.15, tracking 0.01em. Section headings (h2).
+- **headline-lg:** arcadiaDisplay 42px at weight 480, line height 1.15, tracking 0.01em (28px on mobile). Section headings (h2).
 - **headline-md:** arcadiaDisplay 32px at weight 480, line height 1.15, tracking 0.015em. Sub-section headings.
-- **headline-sm:** arcadiaDisplay 28px at weight 480, line height 1.2, tracking 0.015em (21px on mobile). Card and feature titles.
+- **headline-sm:** arcadiaDisplay 28px at weight 480, line height 1.2, tracking 0.015em. Card and feature titles.
 - **body-md:** arcadia 16px at weight 420, line height 1.25. Body text.
 - **body-lg:** arcadia 18px at weight 480, line height 1.35. Lead paragraphs.
 - **body-sm:** arcadia 12px at weight 400, line height 1.4, tracking 0.02em. Secondary and small text.
@@ -154,22 +153,22 @@ The palette has 9 roles.
 
 ## Layout
 
-Spacing follows a 4px grid: 99% of measured gaps and paddings are multiples of 4px.
+Spacing is mostly on a 4px grid (86% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
 
-- **Scale:** xs 4px, sm 8px, md 16px, lg 32px, xl 40px.
-- **Gaps:** 32px is the most common gap in flex and grid layouts.
+- **Scale:** xs 2px, sm 8px, md 16px, lg 32px, xl 40px.
+- **Gaps:** 8px is the most common gap in flex and grid layouts.
 
 ## Elevation & Depth
 
-The design is flat: no shadows were measured. Hierarchy comes from color contrast and #70739338 borders.
+The design is flat: no shadows were measured. Hierarchy comes from tonal surface steps (#1E1E2A) and #AFB2CE5C borders.
 
 ## Shapes
 
 Most elements use 4px corners. Measured radii, most used first:
 
-- **sm (4px):** 268 elements.
-- **lg (40px):** 44 elements.
-- **md (32px):** 18 elements.
+- **sm (4px):** 372 elements.
+- **lg (40px):** 32 elements.
+- **md (32px):** 14 elements.
 
 ## Components
 
@@ -183,21 +182,21 @@ Measured from the rendered page. Token values reference the tokens above.
 
 ## Do's and Don'ts
 
-- Do use #171721 for the page.
+- Do use #171721 for the page and lift surfaces in small steps: #1E1E2A.
 - Do keep text in 2 levels: #EDEDF3, #C3C3CC.
 - Do reserve #5266EB for primary actions and key highlights.
-- Do keep spacing on the 4px grid.
+- Do reuse the measured spacing steps (8px, 16px, 32px).
 - Do use 4px corners on most elements; larger surfaces also use 40px and 32px.
-- Don't add drop shadows for depth; use borders and contrast.
+- Don't add drop shadows for depth; use tonal surfaces.
 - Don't introduce new font families beyond arcadiaDisplay and arcadia.
 - Don't use #5266EB for large backgrounds or body text.
 - Don't make interface transitions slower than 0.5s.
 
 ## Motion
 
-Interface transitions are quick: 0.3s, 0.15s, 0.5s. Longer ambient animations run 0.67s.
+Interface transitions are quick: 0.3s, 0.15s, 0.5s.
 
 - **Easing:** `cubic-bezier(0, 0, 0.2, 1)`, `cubic-bezier(0.4, 0, 0.2, 1)`, `cubic-bezier(0, 0, 0.6, 1)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/mercury.com/), the free DESIGN.md generator (engine 2026.10.29+f0c146f7cdfd).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/mercury.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).

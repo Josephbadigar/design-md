@@ -1,22 +1,20 @@
 ---
 version: alpha
 name: Monzo
-description: "Light interface measured from monzo.com: MonzoSansDisplay type with MonzoSansText, red accents, tonal surfaces and 4px corners."
+description: "Light interface measured from monzo.com: MonzoSansDisplay type with MonzoSansText, red accents, tonal surfaces and 128px corners."
 colors:
   background: "#FFFFFF"
   surface: "#FFFFFF"
-  on-surface: "#6B747B"
-  on-background: "#6B747B"
+  on-surface: "#091723"
+  on-background: "#091723"
   on-surface-strong: "#000000"
-  on-surface-variant: "#091723"
+  on-surface-variant: "#6B747B"
   surface-container-low: "#F2F8F3"
   outline: "#0917231A"
   primary: "#FF4F40"
   on-primary: "#000000"
-  secondary: "#EAA240"
+  secondary: "#F73935"
   tertiary: "#EA560D"
-  error: "#E30613"
-  warning: "#F59E00"
 typography:
   headline-display:
     fontFamily: MonzoSansDisplay
@@ -76,7 +74,7 @@ rounded:
   xl: 128px
   full: 9999px
 spacing:
-  base: 8px
+  base: 4px
   xs: 4px
   sm: 8px
   md: 16px
@@ -88,27 +86,26 @@ spacing:
   container: 1568px
 components:
   button-primary:
-    backgroundColor: "{colors.on-surface-variant}"
+    backgroundColor: "{colors.on-surface}"
     textColor: "{colors.background}"
     typography: "{typography.label-md}"
     rounded: "{rounded.full}"
     padding: 12px 24px
     height: 51px
   button-outline:
-    textColor: "{colors.on-surface-variant}"
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.on-surface}"
     typography: "{typography.label-md}"
-    rounded: "{rounded.xl}"
+    rounded: 12px
     padding: 0px
     height: 48px
-  button-outline-hover:
-    backgroundColor: "{colors.outline}"
   button-ghost:
     backgroundColor: "{colors.background}"
     textColor: "{colors.on-surface-variant}"
     typography: "{typography.label-md}"
-    rounded: "{rounded.full}"
-    padding: 12px 24px
-    height: 48px
+    rounded: 100px
+    padding: 0px
+    height: 40px
   link:
     textColor: "{colors.background}"
 ---
@@ -117,28 +114,26 @@ components:
 
 ## Overview
 
-Monzo describes itself as: “Your salary sorted into Pots. Your spare change turned into savings. Your money, doing what it should with Monzo.” The interface is light, built on **White (#FFFFFF)** with **Cool Slate (#6B747B)** text, and **Red (#FF4F40)** as the main accent.
+Monzo describes itself as: “Your salary sorted into Pots. Your spare change turned into savings. Your money, doing what it should with Monzo.” The interface is light, built on **White (#FFFFFF)** with **Deep Blue (#091723)** text, and **Red (#FF4F40)** as the main accent.
 
-Type is set in **MonzoSansDisplay** and **MonzoSansText**. Headlines run large; body text is 13px. The surface language is flat. Corners are mostly 4px.
+Type is set in **MonzoSansDisplay** and **MonzoSansText**. Headlines run large; body text is 13px. The surface language is flat. Corners are mostly 128px.
 
-Measured from [monzo.com](https://monzo.com/) on October 21, 2026 at 1440×900 and 390×844 from 484 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [monzo.com](https://monzo.com/) on December 17, 2026 at 1440×900 and 390×844 from 481 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 12 roles.
+The palette has 10 roles.
 
-- **White (#FFFFFF):** Page background, seen 10 times. Token `background`.
-- **Cool Slate (#6B747B):** Primary text and headings. Token `on-surface`.
+- **White (#FFFFFF):** Page background, seen 12 times. Token `background`.
+- **Deep Blue (#091723):** Primary text and headings, seen 55 times. Token `on-surface`.
 - **Near Black (#000000):** Headings and emphasis, seen 2 times. Token `on-surface-strong`.
-- **Deep Blue (#091723):** Secondary text, seen 51 times. Token `on-surface-variant`.
+- **Cool Slate (#6B747B):** Secondary text, seen 54 times. Token `on-surface-variant`.
 - **Snow (#F2F8F3):** Raised areas one step from the page, seen 15 times. Token `surface-container-low`.
-- **Deep Blue 10% (#0917231A):** Borders and dividers, seen 2 times. Token `outline`.
-- **Red (#FF4F40):** Brand color in the logo, seen 14 times. Token `primary`.
+- **Deep Blue 10% (#0917231A):** Borders and dividers, seen 3 times. Token `outline`.
+- **Red (#FF4F40):** Brand color in the logo, seen 10 times. Token `primary`.
 - **Near Black (#000000):** Text and icons on primary. Token `on-primary`.
-- **Vivid Orange (#EAA240):** Accent, seen 4 times. Token `secondary`.
+- **Vivid Red (#F73935):** Accent, seen 6 times. Token `secondary`.
 - **Vivid Orange (#EA560D):** Accent, seen 4 times. Token `tertiary`.
-- **Vivid Red (#E30613):** Errors and destructive states, seen 4 times. Token `error`.
-- **Vivid Orange (#F59E00):** Warnings and highlights, seen 4 times. Token `warning`.
 
 ## Typography
 
@@ -154,14 +149,14 @@ The palette has 12 roles.
 
 ## Layout
 
-Spacing follows a 8px grid: 90% of measured gaps and paddings are multiples of 8px.
+Spacing follows a 4px grid: 99% of measured gaps and paddings are multiples of 4px.
 
 - **Scale:** xs 4px, sm 8px, md 16px, lg 24px, xl 64px.
 - **Sections:** 64px vertical padding between major sections.
 - **Gaps:** 24px is the most common gap in flex and grid layouts.
 - **Container:** content is capped at 1568px.
 - **Page margin:** 24px on each side of full-width sections.
-- **Breakpoints:** 600px, 1440px, 1567px, 1568px.
+- **Breakpoints:** 1440px, 1567px, 1568px.
 
 ## Elevation & Depth
 
@@ -169,10 +164,10 @@ The design is flat: no shadows were measured. Hierarchy comes from tonal surface
 
 ## Shapes
 
-Most elements use 4px corners. Measured radii, most used first:
+Most elements use 128px corners. Measured radii, most used first:
 
-- **xs (4px):** 156 elements.
-- **xl (128px):** 136 elements.
+- **xl (128px):** 148 elements.
+- **xs (4px):** 120 elements.
 - **md (32px):** 52 elements.
 - **sm (16px):** 40 elements.
 - **lg (64px):** 30 elements.
@@ -183,28 +178,27 @@ Most elements use 4px corners. Measured radii, most used first:
 Measured from the rendered page. Token values reference the tokens above.
 
 - **button-primary (“Sign up”):** #091723 fill, #FFFFFF text, 16px/600, 500px radius, padding 12px 24px, border 1px solid #091723.
-- **button-outline (“Customise”):** transparent fill, #091723 text, 16px/400, 128px radius, padding 0px, border 2px solid #091723.
-- **button-outline-hover:** background #0917231A, text #091723 on hover.
-- **button-ghost (“Open a free Monzo account”):** #FFFFFF fill, #091723 text, 16px/600, 500px radius, padding 12px 24px, border 1px solid #FFFFFF.
+- **button-outline (“Switch to Belgium”):** #FFFFFF fill, #091723 text, 16px/400, 12px radius, padding 0px, border 2px solid #0917231A.
+- **button-ghost (“Personal”):** #FFFFFF fill, #09172399 text, 16px/400, 100px radius, padding 0px.
 - **link:** transparent fill, #FFFFFF text, padding 0px.
 
 ## Do's and Don'ts
 
 - Do use #FFFFFF for the page and lift surfaces in small steps: #F2F8F3.
-- Do keep text in 3 levels: #6B747B, #000000, #091723.
+- Do keep text in 3 levels: #091723, #000000, #6B747B.
 - Do use #FF4F40 as the brand accent: header, logo and key highlights.
-- Do keep spacing on the 8px grid.
-- Do use 4px corners on most elements; larger surfaces also use 128px, 32px and 16px.
+- Do keep spacing on the 4px grid.
+- Do use 128px corners on most elements; larger surfaces also use 4px, 32px and 16px.
 - Don't add drop shadows for depth; use tonal surfaces.
 - Don't introduce new font families beyond MonzoSansDisplay and MonzoSansText.
 - Don't use #FF4F40 for large backgrounds or body text.
-- Don't make interface transitions slower than 0.3s.
+- Don't make interface transitions slower than 0.6s.
 
 ## Motion
 
-Interface transitions are quick: 0.3s, 0.2s, 0.1s.
+Interface transitions are quick: 0.3s, 0.2s, 0.6s, 0.1s.
 
-- **Easing:** `cubic-bezier(0, 0, 1, 1)`, `ease`, `cubic-bezier(0.22, 0, 0.12, 1)`.
+- **Easing:** `cubic-bezier(0, 0, 1, 1)`, `cubic-bezier(0.22, 0, 0.12, 1)`, `ease`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/monzo.com/), the free DESIGN.md generator.
+Generated by [Sitepeel](https://sitepeel.dev/design-md/monzo.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).

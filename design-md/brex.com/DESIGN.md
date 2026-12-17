@@ -20,31 +20,31 @@ typography:
   headline-display:
     fontFamily: inter
     fontSize: 72px
-    fontWeight: 500
+    fontWeight: 600
     lineHeight: 1
     letterSpacing: -0.02em
   headline-lg:
     fontFamily: inter
     fontSize: 48px
-    fontWeight: 500
+    fontWeight: 600
     lineHeight: 1
     letterSpacing: -0.02em
   headline-md:
     fontFamily: inter
     fontSize: 36px
-    fontWeight: 500
+    fontWeight: 600
     lineHeight: 1
     letterSpacing: -0.02em
   headline-sm:
     fontFamily: inter
     fontSize: 24px
-    fontWeight: 500
+    fontWeight: 600
     lineHeight: 1.21
     letterSpacing: -0.02em
   title-lg:
     fontFamily: inter
     fontSize: 20px
-    fontWeight: 500
+    fontWeight: 400
     lineHeight: 1.2
     letterSpacing: -0.02em
   body-md:
@@ -57,22 +57,28 @@ typography:
     fontFamily: inter
     fontSize: 12px
     fontWeight: 400
-    lineHeight: 1.33
+    lineHeight: 1.5
     letterSpacing: -0.02em
-  label-md:
+  label-lg:
     fontFamily: inter
     fontSize: 16px
     fontWeight: 400
-  label-sm:
+  label-md:
     fontFamily: inter
     fontSize: 14px
+    fontWeight: 600
+    lineHeight: 1.43
+    letterSpacing: -0.01em
+  label-sm:
+    fontFamily: inter
+    fontSize: 12px
     fontWeight: 500
-    lineHeight: 1.5
+    lineHeight: 1.33
     letterSpacing: -0.02em
   headline-lg-mobile:
     fontFamily: inter
     fontSize: 30px
-    fontWeight: 500
+    fontWeight: 600
     lineHeight: 1.2
     letterSpacing: -0.02em
 rounded:
@@ -98,7 +104,7 @@ components:
     padding: 0px 12px
     height: 36px
   button-primary-hover:
-    backgroundColor: "#FF6B18"
+    backgroundColor: "#FF6A18"
   button-secondary:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.background}"
@@ -110,7 +116,7 @@ components:
     backgroundColor: "#FF6B18"
   button-ghost:
     textColor: "#000000"
-    typography: "{typography.label-md}"
+    typography: "{typography.label-lg}"
     rounded: "{rounded.sm}"
     padding: 4px 8px
   input-field:
@@ -130,7 +136,7 @@ Brex describes itself as: “Simplify expense management with Brex's finance pla
 
 Type is set in **inter**. Headlines run large with tight negative tracking; body text is 14px. The surface language is flat. Corners are mostly 10px.
 
-Measured from [brex.com](https://www.brex.com/) on October 21, 2026 at 1440×900 and 390×844 from 369 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [brex.com](https://www.brex.com/) on December 17, 2026 at 1440×900 and 390×844 from 374 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
@@ -150,17 +156,18 @@ The palette has 11 roles.
 
 ## Typography
 
-**inter** carries the whole interface. Fallback stack: `inter, inter Fallback, sans-serif`. Other loaded fonts: inter Fallback, flecha, flecha Fallback.
+**inter** carries the whole interface. Fallback stack: `inter, Inter Display Fallback, inter, inter Fallback`. Other loaded fonts: flecha.
 
-- **headline-display:** inter 72px at weight 500, line height 1, tracking -0.02em. Page title (h1).
-- **headline-lg:** inter 48px at weight 500, line height 1, tracking -0.02em (30px on mobile). Section headings (h2).
-- **headline-md:** inter 36px at weight 500, line height 1, tracking -0.02em. Sub-section headings.
-- **headline-sm:** inter 24px at weight 500, line height 1.21, tracking -0.02em. Card and feature titles.
-- **title-lg:** inter 20px at weight 500, line height 1.2, tracking -0.02em. Small titles.
+- **headline-display:** inter 72px at weight 600, line height 1, tracking -0.02em. Page title (h1).
+- **headline-lg:** inter 48px at weight 600, line height 1, tracking -0.02em (30px on mobile). Section headings (h2).
+- **headline-md:** inter 36px at weight 600, line height 1, tracking -0.02em. Sub-section headings.
+- **headline-sm:** inter 24px at weight 600, line height 1.21, tracking -0.02em. Card and feature titles.
+- **title-lg:** inter 20px at weight 400, line height 1.2, tracking -0.02em. Small titles.
 - **body-md:** inter 14px at weight 400, line height 1.5, tracking -0.02em. Body text.
-- **body-sm:** inter 12px at weight 400, line height 1.33, tracking -0.02em. Secondary and small text.
-- **label-md:** inter 16px at weight 400. Buttons, navigation and labels.
-- **label-sm:** inter 14px at weight 500, line height 1.5, tracking -0.02em. Small labels and badges.
+- **body-sm:** inter 12px at weight 400, line height 1.5, tracking -0.02em. Secondary and small text.
+- **label-lg:** inter 16px at weight 400. Large buttons and tabs.
+- **label-md:** inter 14px at weight 600, line height 1.43, tracking -0.01em. Buttons, navigation and labels.
+- **label-sm:** inter 12px at weight 500, line height 1.33, tracking -0.02em. Small labels and badges.
 
 ## Layout
 
@@ -189,7 +196,7 @@ Most elements use 10px corners. Measured radii, most used first:
 Measured from the rendered page. Token values reference the tokens above.
 
 - **button-primary (“Get started”):** #FF3D00 fill, #FCFCFD text, 14px/400, 10px radius, padding 0px 12px, border 1px solid #FF3D00.
-- **button-primary-hover:** background #FF6B18, text #FCFCFD on hover.
+- **button-primary-hover:** background #FF6A18, text #FCFCFD on hover.
 - **button-secondary (“Get started”):** #FF3D00 fill, #FFFFFF text, 14px/400, 8px radius, padding 0px 16px, border 1px solid #42578A26.
 - **button-secondary-hover:** background #FF6B18, text #FFFFFF on hover.
 - **button-ghost (“Products”):** transparent fill, #000000 text, 16px/400, 6px radius, padding 4px 8px.
@@ -204,8 +211,8 @@ Measured from the rendered page. Token values reference the tokens above.
 - Do set headlines in inter with tight tracking (-0.02em).
 - Do keep spacing on the 4px grid.
 - Do use 10px corners on most elements; larger surfaces also use 6px and 8px.
-- Don't use #8B8D98 for body text; it reaches 3.3:1 on #FFFFFF. Keep it for large text or metadata.
-- Don't use #B9BBC6 for body text; it reaches 1.9:1 on #FFFFFF. Keep it for large text or metadata.
+- Don't use #8B8D98 for body text; it reaches 3.30:1 on #FFFFFF. Keep it for large text or metadata.
+- Don't use #B9BBC6 for body text; it reaches 1.91:1 on #FFFFFF. Keep it for large text or metadata.
 - Don't add drop shadows for depth; use tonal surfaces.
 - Don't introduce new font families beyond inter.
 - Don't use #FF3D00 for large backgrounds or body text.
@@ -217,4 +224,4 @@ Interface transitions are quick: 0.125s, 0.5s.
 
 - **Easing:** `linear`, `ease`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/brex.com/), the free DESIGN.md generator.
+Generated by [Sitepeel](https://sitepeel.dev/design-md/brex.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).
