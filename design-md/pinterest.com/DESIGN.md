@@ -11,7 +11,7 @@ colors:
   surface-container-low: "#E5E5E0"
   primary: "#E60023"
   on-primary: "#FFFFFF"
-  secondary: "#4285F4"
+  secondary: "#0000EE"
 typography:
   headline-display:
     fontFamily: Pin Sans
@@ -52,6 +52,15 @@ components:
     rounded: "{rounded.md}"
     padding: 8px 16px
     height: 48px
+  button-outline:
+    backgroundColor: "#F0F0EB"
+    textColor: "{colors.on-surface}"
+    typography: "{typography.label-md}"
+    rounded: "{rounded.md}"
+    padding: 0px
+    height: 80px
+  button-outline-hover:
+    backgroundColor: "#DEDED3"
   button-secondary:
     backgroundColor: "{colors.surface-container-low}"
     textColor: "{colors.on-surface}"
@@ -79,7 +88,7 @@ Pinterest describes itself as: “Discover recipes, home ideas, style inspiratio
 
 Type is set in **Pin Sans**. Headlines run large; body text is 16px. The surface language is flat. Corners are mostly 16px.
 
-Measured from [pinterest.com](https://www.pinterest.com/) on December 17, 2026 at 1440×900 and 390×844 from 112 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [pinterest.com](https://www.pinterest.com/) on December 19, 2026 at 1440×900 and 390×844 from 137 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
@@ -88,10 +97,10 @@ The palette has 7 roles.
 - **White (#FFFFFF):** Page background, seen 3 times. Token `background`, CSS `--comp-iconbutton-color-icon-gray-enabled-selected`.
 - **Near Black (#000000):** Primary text and headings, seen 7 times. Token `on-surface`, CSS `--comp-bannerslim-color-text-body-warning-expanded`.
 - **Warm Slate (#62625B):** Secondary text, seen 4 times. Token `on-surface-variant`, CSS `--sema-color-icon-subtle`.
-- **Mist (#E5E5E0):** Raised areas one step from the page, seen 2 times. Token `surface-container-low`.
+- **Mist (#E5E5E0):** Raised areas one step from the page, seen 3 times. Token `surface-container-low`.
 - **Vivid Red (#E60023):** Primary buttons and calls to action, seen 18 times. Token `primary`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
-- **Vivid Blue (#4285F4):** Accent, seen 1 time. Token `secondary`.
+- **Vivid Indigo (#0000EE):** Accent, seen 1 time. Token `secondary`.
 
 ## Typography
 
@@ -118,7 +127,7 @@ The design is flat: no shadows were measured. Hierarchy comes from tonal surface
 
 Most elements use 16px corners. Measured radii, most used first:
 
-- **md (16px):** 60 elements.
+- **md (16px):** 92 elements.
 - **sm (12px):** 12 elements.
 - **full (9999px):** 12 elements.
 
@@ -127,6 +136,8 @@ Most elements use 16px corners. Measured radii, most used first:
 Measured from the rendered page. Token values reference the tokens above.
 
 - **button-primary (“Log in”):** #E60023 fill, #FFFFFF text, 12px/400, 16px radius, padding 8px 16px.
+- **button-outline (“Cybersigilism nails”):** #F0F0EB fill, #000000 text, 12px/400, 16px radius, padding 0px.
+- **button-outline-hover:** background #DEDED3, text #000000 on hover.
 - **button-secondary (“Sign up”):** #E5E5E0 fill, #000000 text, 12px/400, 16px radius, padding 8px 16px.
 - **button-ghost (“Explore”):** transparent fill, #211922 text, 12px/400, 16px radius, padding 8px 16px.
 - **input-field (“Search for easy dinners, fashion”):** transparent fill, #000000 text, 16px/400, padding 0px.

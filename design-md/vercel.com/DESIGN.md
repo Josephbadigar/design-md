@@ -107,7 +107,7 @@ Vercel describes itself as: “The autonomous stack for every app and agent.” 
 
 Type is set in **GeistSans**, with **Geist Mono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from soft drop shadows. Corners are mostly 6px.
 
-Measured from [vercel.com](https://vercel.com/) on December 17, 2026 at 1440×900 and 390×844 from 364 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [vercel.com](https://vercel.com/) on December 19, 2026 at 1440×900 and 390×844 from 365 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
@@ -115,7 +115,7 @@ The palette has 10 roles.
 
 - **Snow (#FAFAFA):** Page background, seen 5 times. Token `background`, CSS `--ds-background-200`.
 - **Charcoal (#171717):** Primary text and headings, seen 52 times. Token `on-surface`.
-- **Slate (#4D4D4D):** Secondary text, seen 93 times. Token `on-surface-variant`.
+- **Slate (#4D4D4D):** Secondary text, seen 94 times. Token `on-surface-variant`.
 - **Gray (#8F8F8F):** Muted text and metadata, seen 3 times. Token `on-surface-muted`.
 - **White (#FFFFFF):** Raised areas one step from the page, seen 12 times. Token `surface-container-low`, CSS `--dropdown-triangle-stroke`.
 - **Mist (#EBEBEB):** Cards and panels, seen 3 times. Token `surface-container`.
