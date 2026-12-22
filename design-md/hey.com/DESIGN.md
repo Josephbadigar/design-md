@@ -1,17 +1,16 @@
 ---
 version: alpha
 name: HEY
-description: "Dark interface measured from hey.com: Really Sans Large type with Moniker, light indigo accents, tonal surfaces and 43.68px corners."
+description: "Light interface measured from hey.com: Really Sans Large type with Moniker, vivid violet accents, tonal surfaces and 43.68px corners."
 colors:
-  background: "#202C38"
-  surface: "#202C38"
-  on-surface: "#ECE9E6"
-  on-background: "#ECE9E6"
-  on-surface-strong: "#FFFFFF"
-  surface-container-low: "#17212B"
-  surface-container: "#333C47"
-  primary: "#8C85FF"
-  on-primary: "#000000"
+  background: "#FFFFFF"
+  surface: "#FFFFFF"
+  on-surface: "#231C33"
+  on-background: "#231C33"
+  surface-container-low: "#EDEAE6"
+  primary: "#5522FA"
+  on-primary: "#FFFFFF"
+  success: "#B3F4E0"
 typography:
   headline-display:
     fontFamily: Really Sans Large
@@ -86,7 +85,6 @@ rounded:
   lg: 57.2px
   xl: 74.8px
 spacing:
-  xs: 3.2px
   md: 10.4px
   lg: 18.72px
   xl: 33.6px
@@ -102,18 +100,18 @@ components:
     padding: 4.32px 15.84px 4.32px 4.32px
     height: 42px
   button-secondary:
-    textColor: "{colors.on-surface-strong}"
+    textColor: "{colors.on-primary}"
     rounded: "{rounded.xl}"
     padding: 23.8px 29.92px
     height: 62px
   button-tertiary:
-    textColor: "{colors.on-surface-strong}"
+    textColor: "{colors.on-primary}"
     typography: "{typography.label-md}"
     rounded: "{rounded.lg}"
     padding: 16.64px 21.32px
     height: 46px
   button-ghost:
-    textColor: "{colors.on-surface-strong}"
+    textColor: "{colors.on-primary}"
     typography: "{typography.label-md}"
     rounded: "{rounded.lg}"
     padding: 16.64px 21.32px
@@ -129,30 +127,29 @@ components:
     rounded: "{rounded.sm}"
     padding: 0px
   link:
-    textColor: "{colors.on-surface}"
+    textColor: "{colors.primary}"
 ---
 
 # HEY Design System
 
 ## Overview
 
-HEY describes itself as: “Gmail, Outlook, and Apple got complacent and took their eye off the ball. Then along came HEY.” The interface is dark, built on **Deep Blue (#202C38)** with **Warm Mist (#ECE9E6)** text, and **Light Indigo (#8C85FF)** as the main accent.
+HEY describes itself as: “Gmail, Outlook, and Apple got complacent and took their eye off the ball. Then along came HEY.” The interface is light, built on **White (#FFFFFF)** with **Deep Violet (#231C33)** text, and **Vivid Violet (#5522FA)** as the main accent.
 
 Type is set in **Really Sans Large** and **Moniker**. Headlines run large; body text is 21px. Depth comes from soft drop shadows. Corners are mostly 43.68px.
 
-Measured from [hey.com](https://www.hey.com/) on October 21, 2026 at 1440×900 and 390×844 from 195 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [hey.com](https://www.hey.com/) on December 22, 2026 at 1440×900 and 390×844 from 198 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 7 roles, plus gradient stops #867EFF, #DE8983, #5522FA, #EC8580.
+The palette has 6 roles, plus gradient stops #5522FA, #EC8580, #5FDDC5, #B6DBFF.
 
-- **Deep Blue (#202C38):** Page background, seen 12 times. Token `background`, CSS `--color-surface`.
-- **Warm Mist (#ECE9E6):** Primary text and headings, seen 88 times. Token `on-surface`, CSS `--color-ink`.
-- **White (#FFFFFF):** Headings and emphasis, seen 7 times. Token `on-surface-strong`, CSS `--color-white`.
-- **Deep Blue (#17212B):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`.
-- **Dark Blue (#333C47):** Cards and panels, seen 1 time. Token `surface-container`, CSS `--color-stone`.
-- **Light Indigo (#8C85FF):** Most used accent color, seen 10 times. Token `primary`.
-- **Near Black (#000000):** Text and icons on primary. Token `on-primary`.
+- **White (#FFFFFF):** Page background, seen 13 times. Token `background`, CSS `--color-white`.
+- **Deep Violet (#231C33):** Primary text and headings, seen 57 times. Token `on-surface`, CSS `--color-ink`.
+- **Warm Mist (#EDEAE6):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`, CSS `--color-stone`.
+- **Vivid Violet (#5522FA):** Links and interactive text, seen 52 times. Token `primary`, CSS `--color-blurple`.
+- **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
+- **Light Teal (#B3F4E0):** Success and positive states, seen 32 times. Token `success`.
 
 ## Typography
 
@@ -172,7 +169,7 @@ The palette has 7 roles, plus gradient stops #867EFF, #DE8983, #5522FA, #EC8580.
 
 Spacing does not follow a strict grid: 4% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
 
-- **Scale:** xs 3.2px, md 10.4px, lg 18.72px, xl 33.6px.
+- **Scale:** md 10.4px, lg 18.72px, xl 33.6px.
 - **Sections:** 90px vertical padding between major sections.
 - **Gaps:** 19.2px is the most common gap in flex and grid layouts.
 - **Page margin:** 32px on each side of full-width sections.
@@ -181,15 +178,15 @@ Spacing does not follow a strict grid: 4% of measured values are multiples of 4p
 
 Raised elements use soft drop shadows. The most used recipes:
 
-- `rgba(0, 0, 0, 0.1) 0px 11.52px 11.52px -11.52px, rgba(0, 0, 0, 0.2) 0px 17.28px 17.28px -17.28px, rgba(0, 0, 0, 0.3) 0px 23.04px 23.04px -23.04px`
-- `rgba(0, 0, 0, 0.02) 0px 0px 0px 1px, rgba(0, 0, 0, 0.2) 0px 6.4px 51.2px -25.6px, rgba(0, 0, 0, 0.3) 0px 12.8px 76.8px -32px, rgba(0, 0, 0, 0.4) 0px 12.8px 25.6px -38.4px, rgba(0, 0, 0, 0.5) 0px 25.6px 38.4px -51.2px, rgba(0, 0, 0, 0.6) 0px 38.4px 51.2px -64px`
-- `rgba(23, 33, 43, 0.1) 0px 2.72px 32.64px 0px, rgba(23, 33, 43, 0.1) 0px 5.44px 43.52px 0px, rgba(23, 33, 43, 0.1) 0px 8.16px 54.4px 0px`
+- `rgba(35, 28, 51, 0.1) 0px 11.52px 11.52px -11.52px, rgba(35, 28, 51, 0.2) 0px 17.28px 17.28px -17.28px, rgba(35, 28, 51, 0.3) 0px 23.04px 23.04px -23.04px`
+- `rgba(35, 28, 51, 0.02) 0px 0px 0px 1px, rgba(35, 28, 51, 0.2) 0px 6.4px 51.2px -25.6px, rgba(35, 28, 51, 0.3) 0px 12.8px 76.8px -32px, rgba(35, 28, 51, 0.4) 0px 12.8px 25.6px -38.4px, rgba(35, 28, 51, 0.5) 0px 25.6px 38.4px -51.2px, rgba(35, 28, 51, 0.6) 0px 38.4px 51.2px -64px`
+- `rgba(255, 255, 255, 0.1) 0px 2.72px 32.64px 0px, rgba(255, 255, 255, 0.1) 0px 5.44px 43.52px 0px, rgba(255, 255, 255, 0.1) 0px 8.16px 54.4px 0px`
 
 ## Shapes
 
 Most elements use 43.68px corners. Measured radii, most used first:
 
-- **md (43.68px):** 124 elements.
+- **md (43.68px):** 128 elements.
 - **xs (20.88px):** 36 elements.
 - **lg (57.2px):** 12 elements.
 - **xl (74.8px):** 12 elements.
@@ -199,23 +196,22 @@ Most elements use 43.68px corners. Measured radii, most used first:
 
 Measured from the rendered page. Token values reference the tokens above.
 
-- **button-outline (“Ryan Hoover”):** #202C38 fill, #ECE9E6 text, 14.4px/500, 20.88px radius, padding 4.32px 15.84px 4.32px 4.32px, shadow `rgba(0, 0, 0, 0.1) 0px 11.52px 11.52px -11.52px, rgba(0, 0, 0, 0.2) 0px 17.28px 17.28px -17.28px, rgba(0, 0, 0, 0.3) 0px 23.04px 23.04px -23.04px`.
+- **button-outline (“Ryan Hoover”):** #FFFFFF fill, #231C33 text, 14.4px/500, 20.88px radius, padding 4.32px 15.84px 4.32px 4.32px, shadow `rgba(35, 28, 51, 0.1) 0px 11.52px 11.52px -11.52px, rgba(35, 28, 51, 0.2) 0px 17.28px 17.28px -17.28px, rgba(35, 28, 51, 0.3) 0px 23.04px 23.04px -23.04px`.
 - **button-secondary (“Try HEY free for 30-days”):** transparent fill, #FFFFFF text, 27.2px/500, 74.8px radius, padding 23.8px 29.92px.
 - **button-tertiary (“Try HEY free”):** transparent fill, #FFFFFF text, 20.8px/500, 57.2px radius, padding 16.64px 21.32px.
 - **button-ghost (“Try HEY free”):** transparent fill, #FFFFFF text, 20.8px/500, 57.2px radius, padding 16.64px 21.32px.
-- **input-field (“julie.young@hey.com”):** transparent fill, #ECE9E6 text, 24px/400, padding 0px 0px 0px 21.6px.
-- **card:** #202C38 fill, #ECE9E6 text, 32px/400, 25.6px radius, padding 0px, shadow `rgba(0, 0, 0, 0.02) 0px 0px 0px 1px, rgba(0, 0, 0, 0.2) 0px 6.4px 51.2px -25.6px, rgba(0, 0, 0, 0.3) 0px 12.8px 76.8px -32px, rgba(0, 0, 0, 0.4) 0px 12.8px 25.6px -38.4px, rgba(0, 0, 0, 0.5) 0px 25.6px 38.4px -51.2px, rgba(0, 0, 0, 0.6) 0px 38.4px 51.2px -64px`.
-- **link:** transparent fill, #ECE9E6 text, padding 0px.
+- **input-field (“julie.young@hey.com”):** transparent fill, #231C33 text, 24px/400, padding 0px 0px 0px 21.6px.
+- **card:** #FFFFFF fill, #231C33 text, 32px/400, 25.6px radius, padding 0px, shadow `rgba(35, 28, 51, 0.02) 0px 0px 0px 1px, rgba(35, 28, 51, 0.2) 0px 6.4px 51.2px -25.6px, rgba(35, 28, 51, 0.3) 0px 12.8px 76.8px -32px, rgba(35, 28, 51, 0.4) 0px 12.8px 25.6px -38.4px, rgba(35, 28, 51, 0.5) 0px 25.6px 38.4px -51.2px, rgba(35, 28, 51, 0.6) 0px 38.4px 51.2px -64px`.
+- **link:** transparent fill, #5522FA text, padding 0px.
 
 ## Do's and Don'ts
 
-- Do use #202C38 for the page and lift surfaces in small steps: #17212B, #333C47.
-- Do keep text in 2 levels: #ECE9E6, #FFFFFF.
-- Do reserve #8C85FF for primary actions and key highlights.
+- Do use #FFFFFF for the page and lift surfaces in small steps: #EDEAE6.
+- Do use #5522FA for links and interactive text.
 - Do reuse the measured spacing steps (10.4px, 18.72px).
 - Do use 43.68px corners on most elements; larger surfaces also use 20.88px, 57.2px and 74.8px.
 - Don't introduce new font families beyond Really Sans Large and Moniker.
-- Don't use #8C85FF for large backgrounds or body text.
+- Don't use #5522FA for large backgrounds or body text.
 - Don't make interface transitions slower than 0.15s.
 
 ## Motion
@@ -223,5 +219,6 @@ Measured from the rendered page. Token values reference the tokens above.
 Interface transitions are quick: 0.15s.
 
 - **Easing:** `ease`.
+- **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/hey.com/), the free DESIGN.md generator.
+Generated by [Sitepeel](https://sitepeel.dev/design-md/hey.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).

@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: Mintlify
-description: "Light interface measured from mintlify.com: arizonaFlare type with inter, dark teal accents, tonal surfaces and 6px corners."
+description: "Light interface measured from mintlify.com: arizonaFlare type with inter, dark teal accents, tonal surfaces and 2px corners."
 colors:
   background: "#FFFFFF"
   surface: "#FFFFFF"
@@ -29,7 +29,7 @@ typography:
   headline-lg:
     fontFamily: inter
     fontSize: 44px
-    fontWeight: 400
+    fontWeight: 500
     lineHeight: 1.09
     letterSpacing: -0.02em
   headline-md:
@@ -38,12 +38,6 @@ typography:
     fontWeight: 500
     lineHeight: 1.11
     letterSpacing: -0.02em
-  headline-sm:
-    fontFamily: inter
-    fontSize: 35px
-    fontWeight: 500
-    lineHeight: 1.14
-    letterSpacing: -0.01em
   body-md:
     fontFamily: inter
     fontSize: 14px
@@ -78,7 +72,7 @@ rounded:
   xl: 12px
 spacing:
   xs: 4px
-  sm: 6px
+  sm: 8px
   md: 12px
   lg: 32px
   xl: 40px
@@ -111,16 +105,16 @@ components:
 
 Mintlify describes itself as: “Self-updating documentation for startups, enterprises, and agents.” The interface is light, built on **White (#FFFFFF)** with **Near Black (#08090A)** text, and **Dark Teal (#0C8C5E)** as the main accent.
 
-Type is set in **arizonaFlare** and **inter**. Headlines run large with tight negative tracking; body text is 14px. The surface language is flat. Corners are mostly 6px.
+Type is set in **arizonaFlare** and **inter**. Headlines run large with tight negative tracking; body text is 14px. The surface language is flat. Corners are mostly 2px.
 
-Measured from [mintlify.com](https://www.mintlify.com/) on November 4, 2026 at 1440×900 and 390×844 from 406 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [mintlify.com](https://www.mintlify.com/) on December 22, 2026 at 1440×900 and 390×844 from 410 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 14 roles.
 
 - **White (#FFFFFF):** Page background, seen 7 times. Token `background`, CSS `--color-white`.
-- **Near Black (#08090A):** Primary text and headings, seen 44 times. Token `on-surface`.
+- **Near Black (#08090A):** Primary text and headings, seen 46 times. Token `on-surface`.
 - **Near Black (#000000):** Headings and emphasis, seen 4 times. Token `on-surface-strong`, CSS `--tw-mask-bottom-from-color`.
 - **Charcoal (#121715):** Secondary text, seen 8 times. Token `on-surface-variant`, CSS `--consent-widget-link-text-color`.
 - **Gray (#969E9B):** Muted text and metadata, seen 5 times. Token `on-surface-muted`.
@@ -130,7 +124,7 @@ The palette has 14 roles.
 - **Teal 8% (#1FA77A14):** Translucent fill for cards and controls, seen 1 time. Token `overlay`.
 - **Mist (#F1F0EE):** Borders and dividers, seen 23 times. Token `outline`.
 - **Near Black 7% (#08090A12):** Secondary dividers, seen 9 times. Token `outline-variant`.
-- **Dark Teal (#0C8C5E):** Brand color in the logo, seen 66 times. Token `primary`, CSS `--consent-widget-branding-link-color`.
+- **Dark Teal (#0C8C5E):** Brand color in the logo, seen 70 times. Token `primary`, CSS `--consent-widget-branding-link-color`.
 - **Near Black (#000000):** Text and icons on primary. Token `on-primary`.
 - **Vivid Teal (#18E299):** Accent in the logo, seen 1 time. Token `secondary`, CSS `--color-speedy-mint`.
 
@@ -139,20 +133,19 @@ The palette has 14 roles.
 **arizonaFlare** and **inter** share the interface. Fallback stack: `arizonaFlare, arizonaFlare Fallback, serif`. Other loaded fonts: paperMono.
 
 - **headline-display:** arizonaFlare 50px at weight 400, line height 1.04, tracking -0.04em (40px on mobile). Page title (h1).
-- **headline-lg:** inter 44px at weight 400, line height 1.09, tracking -0.02em. Section headings (h2).
+- **headline-lg:** inter 44px at weight 500, line height 1.09, tracking -0.02em. Section headings (h2).
 - **headline-md:** inter 36px at weight 500, line height 1.11, tracking -0.02em (28px on mobile). Sub-section headings.
-- **headline-sm:** inter 35px at weight 500, line height 1.14, tracking -0.01em. Card and feature titles.
 - **body-md:** inter 14px at weight 400, line height 1.43. Body text.
 - **label-md:** inter 16px at weight 400, line height 1.5. Buttons, navigation and labels.
 - **label-sm:** inter 14px at weight 500, line height 1.14. Small labels and badges.
 
 ## Layout
 
-Spacing is mostly on a 4px grid (77% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
+Spacing is mostly on a 4px grid (80% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
 
-- **Scale:** xs 4px, sm 6px, md 12px, lg 32px, xl 40px.
+- **Scale:** xs 4px, sm 8px, md 12px, lg 32px, xl 40px.
 - **Gaps:** 16px is the most common gap in flex and grid layouts.
-- **Breakpoints:** 480px, 640px, 899px, 935px, 950px, 965px.
+- **Breakpoints:** 480px, 640px, 800px, 899px, 935px, 965px.
 
 ## Elevation & Depth
 
@@ -160,12 +153,12 @@ The design is flat: no shadows were measured. Hierarchy comes from tonal surface
 
 ## Shapes
 
-Most elements use 6px corners. Measured radii, most used first:
+Most elements use 2px corners. Measured radii, most used first:
 
+- **sm (2px):** 140 elements.
+- **md (4px):** 100 elements.
 - **lg (6px):** 96 elements.
-- **md (4px):** 92 elements.
 - **xl (12px):** 36 elements.
-- **sm (2px):** 8 elements.
 
 ## Components
 
@@ -182,8 +175,8 @@ Measured from the rendered page. Token values reference the tokens above.
 - Do keep text in 4 levels: #08090A, #000000, #121715, #969E9B.
 - Do use #0C8C5E as the brand accent: header, logo and key highlights.
 - Do set headlines in arizonaFlare with tight tracking (-0.04em).
-- Do reuse the measured spacing steps (6px, 12px, 32px).
-- Do use 6px corners on most elements; larger surfaces also use 4px, 12px and 2px.
+- Do reuse the measured spacing steps (8px, 12px, 32px).
+- Do use 2px corners on most elements; larger surfaces also use 4px, 6px and 12px.
 - Don't use #969E9B for body text; it reaches 2.74:1 on #FFFFFF. Keep it for large text or metadata.
 - Don't add drop shadows for depth; use tonal surfaces.
 - Don't introduce new font families beyond arizonaFlare and inter.
@@ -197,4 +190,4 @@ Interface transitions are quick: 0.2s, 0.1s, 0.15s, 0.3s. Longer ambient animati
 - **Easing:** `cubic-bezier(0.4, 0, 0.2, 1)`, `ease`, `cubic-bezier(0, 0, 0.2, 1)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/mintlify.com/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/mintlify.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).

@@ -10,9 +10,9 @@ colors:
   on-surface-variant: "#525252"
   surface-container-low: "#F4F4F4"
   outline: "#C6C6C6"
-  outline-variant: "#E0E0E0"
   primary: "#0F62FE"
   on-primary: "#FFFFFF"
+  secondary: "#1D4ED8"
 typography:
   headline-display:
     fontFamily: IBM Plex Sans
@@ -60,7 +60,6 @@ rounded:
   sm: 4px
   md: 16px
 spacing:
-  base: 4px
   xs: 4px
   sm: 8px
   md: 16px
@@ -75,6 +74,12 @@ components:
     typography: "{typography.label-md}"
     rounded: 0px
     padding: 1px 4px
+  card:
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.on-surface}"
+    typography: "{typography.body-md}"
+    rounded: 0px
+    padding: 0px
 ---
 
 # IBM Design System
@@ -85,24 +90,24 @@ IBM describes itself as: “For more than a century, IBM has been a global techn
 
 Type is set in **IBM Plex Sans**. Headlines run large; body text is 16px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 4px.
 
-Measured from [ibm.com/us-en](https://www.ibm.com/us-en) (the site sent our reader to its /us-en version; ibm.com was asked for) on November 4, 2026 at 1440×900 and 390×844 from 201 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [ibm.com/us-en](https://www.ibm.com/us-en) (the site sent our reader to its /us-en version; ibm.com was asked for) on December 22, 2026 at 1440×900 and 390×844 from 208 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 8 roles, plus gradient stops #0F62FE, #8A3FFC.
 
 - **White (#FFFFFF):** Page background, seen 9 times. Token `background`, CSS `--tc-bg-color`.
-- **Charcoal (#161616):** Primary text and headings, seen 33 times. Token `on-surface`, CSS `--tc-text-color`.
-- **Slate (#525252):** Secondary text, seen 10 times. Token `on-surface-variant`.
-- **Snow (#F4F4F4):** Raised areas one step from the page, seen 9 times. Token `surface-container-low`, CSS `--cds-field`.
+- **Charcoal (#161616):** Primary text and headings, seen 39 times. Token `on-surface`, CSS `--tc-text-color`.
+- **Slate (#525252):** Secondary text, seen 12 times. Token `on-surface-variant`.
+- **Snow (#F4F4F4):** Raised areas one step from the page, seen 4 times. Token `surface-container-low`, CSS `--cds-field`.
 - **Silver (#C6C6C6):** Borders and dividers, seen 7 times. Token `outline`, CSS `--cds-border-subtle-selected`.
-- **Silver (#E0E0E0):** Secondary dividers, seen 6 times. Token `outline-variant`, CSS `--cds-border-subtle`.
-- **Vivid Blue (#0F62FE):** Most used accent color, seen 17 times. Token `primary`, CSS `--tc-gradient-hover-color`.
+- **Vivid Blue (#0F62FE):** Most used accent color, seen 24 times. Token `primary`, CSS `--tc-gradient-hover-color`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
+- **Blue (#1D4ED8):** Accent, seen 1 time. Token `secondary`, CSS `--tc-link-color`.
 
 ## Typography
 
-**IBM Plex Sans** carries the whole interface. Fallback stack: `IBM Plex Sans, Helvetica Neue, Arial, sans-serif`. Other loaded fonts: ibm_icons, Lato.
+**IBM Plex Sans** carries the whole interface. Fallback stack: `IBM Plex Sans, Helvetica Neue, Arial, sans-serif`. Other loaded fonts: ibm_icons.
 
 - **headline-display:** IBM Plex Sans 53.5px at weight 300, line height 1.17 (33px on mobile). Page title (h1).
 - **headline-lg:** IBM Plex Sans 32px at weight 400, line height 1.25. Section headings (h2).
@@ -114,7 +119,7 @@ The palette has 8 roles, plus gradient stops #0F62FE, #8A3FFC.
 
 ## Layout
 
-Spacing follows a 4px grid: 93% of measured gaps and paddings are multiples of 4px.
+Spacing is mostly on a 4px grid (86% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
 
 - **Scale:** xs 4px, sm 8px, md 16px, lg 24px, xl 64px.
 - **Gaps:** 8px is the most common gap in flex and grid layouts.
@@ -140,13 +145,14 @@ Most elements use 4px corners. Measured radii, most used first:
 Measured from the rendered page. Token values reference the tokens above.
 
 - **button-ghost (“1”):** transparent fill, #161616 text, 14px/600, padding 1px 4px.
+- **card:** #FFFFFF fill, #161616 text, 16px/400, padding 0px, shadow `rgb(255, 255, 255) 0px 0px 0px 1440px`.
 
 ## Do's and Don'ts
 
 - Do use #FFFFFF for the page and lift surfaces in small steps: #F4F4F4.
 - Do keep text in 2 levels: #161616, #525252.
 - Do reserve #0F62FE for primary actions and key highlights.
-- Do keep spacing on the 4px grid.
+- Do reuse the measured spacing steps (8px, 16px, 24px).
 - Do use 4px corners on most elements; larger surfaces also use 16px.
 - Don't add drop shadows for depth; use hairline rings and tonal surfaces.
 - Don't introduce new font families beyond IBM Plex Sans.
@@ -160,4 +166,4 @@ Interface transitions are quick: 0.15s, 0.24s, 0.07s.
 - **Easing:** `cubic-bezier(0.2, 0, 0.38, 0.9)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/ibm.com/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/ibm.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).

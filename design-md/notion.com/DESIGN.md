@@ -12,7 +12,6 @@ colors:
   on-surface-subtle: "#6F6E69"
   surface-container-low: "#F9F8F7"
   surface-container: "#F6F5F4"
-  surface-container-high: "#E6E5E3"
   overlay: "#5C00A324"
   overlay-strong: "#006DD531"
   outline: "#0000001A"
@@ -92,6 +91,15 @@ spacing:
   gutter: 8px
   section: 80px
 components:
+  button-primary:
+    backgroundColor: "{colors.on-primary}"
+    textColor: "{colors.background}"
+    typography: "{typography.body-md}"
+    rounded: "{rounded.full}"
+    padding: 6px 23px
+    height: 44px
+  button-primary-hover:
+    backgroundColor: "#000000BF"
   button-outline:
     backgroundColor: "{colors.surface-container}"
     textColor: "{colors.on-primary}"
@@ -101,15 +109,6 @@ components:
     height: 44px
   button-outline-hover:
     backgroundColor: "#DFDCD9"
-  button-secondary:
-    backgroundColor: "{colors.on-primary}"
-    textColor: "{colors.background}"
-    typography: "{typography.body-md}"
-    rounded: "{rounded.full}"
-    padding: 6px 23px
-    height: 44px
-  button-secondary-hover:
-    backgroundColor: "#000000BF"
   button-ghost:
     textColor: "{colors.on-surface}"
     typography: "{typography.body-sm}"
@@ -132,20 +131,19 @@ Notion describes itself as: “Notion is where your company’s knowledge and co
 
 Type is set in **Die Grotesk** and **NotionInter**, with **iA Writer Mono** for code. Headlines run large; body text is 16px. Depth comes from soft drop shadows. Corners are mostly 8px.
 
-Measured from [notion.com](https://www.notion.com/) on December 15, 2026 at 1440×900 and 390×844 from 443 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [notion.com](https://www.notion.com/) on December 22, 2026 at 1440×900 and 390×844 from 443 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 15 roles.
+The palette has 14 roles.
 
 - **White (#FFFFFF):** Page background, seen 36 times. Token `background`.
 - **Charcoal (#0D0D0D):** Primary text and headings. Token `on-surface`.
-- **Charcoal (#1A1A1A):** Secondary text, seen 8 times. Token `on-surface-variant`.
+- **Charcoal (#1A1A1A):** Secondary text, seen 7 times. Token `on-surface-variant`.
 - **Graphite (#2C2C2B):** Muted text and metadata, seen 21 times. Token `on-surface-muted`.
 - **Warm Slate (#6F6E69):** Subtle text and placeholders, seen 5 times. Token `on-surface-subtle`.
 - **Snow (#F9F8F7):** Raised areas one step from the page, seen 10 times. Token `surface-container-low`.
-- **Snow (#F6F5F4):** Cards and panels, seen 10 times. Token `surface-container`, CSS `--tatami-color-button-tertiary-background-hover`.
-- **Mist (#E6E5E3):** Hover and pressed fills, seen 3 times. Token `surface-container-high`.
+- **Snow (#F6F5F4):** Cards and panels, seen 12 times. Token `surface-container`, CSS `--tatami-color-button-tertiary-background-hover`.
 - **Dark Violet 14% (#5C00A324):** Translucent fill for cards and controls, seen 3 times. Token `overlay`.
 - **Blue 19% (#006DD531):** Stronger translucent fill, seen 3 times. Token `overlay-strong`.
 - **Near Black 10% (#0000001A):** Borders and dividers, seen 25 times. Token `outline`, CSS `--tatami-color-background-base-active`.
@@ -170,12 +168,12 @@ The palette has 15 roles.
 
 ## Layout
 
-Spacing does not follow a strict grid: 56% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
+Spacing does not follow a strict grid: 55% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
 
 - **Scale:** xs 4px, sm 8px, md 12px, lg 19px, xl 40px.
 - **Sections:** 80px vertical padding between major sections.
 - **Gaps:** 8px is the most common gap in flex and grid layouts.
-- **Breakpoints:** 374px, 600px, 768px, 839px, 840px, 1079px, 1080px, 1280px, 1440px.
+- **Breakpoints:** 599px, 600px, 839px, 840px, 1079px, 1080px, 1280px, 1440px.
 
 ## Elevation & Depth
 
@@ -187,40 +185,40 @@ Raised elements use soft drop shadows. The most used recipes:
 
 Most elements use 8px corners. Measured radii, most used first:
 
-- **lg (8px):** 304 elements.
-- **md (6px):** 140 elements.
-- **full (9999px):** 132 elements.
+- **lg (8px):** 312 elements.
+- **md (6px):** 152 elements.
+- **full (9999px):** 128 elements.
 - **xl (12px):** 68 elements.
-- **sm (4px):** 32 elements.
+- **sm (4px):** 28 elements.
 
 ## Components
 
 Measured from the rendered page. Token values reference the tokens above.
 
+- **button-primary (“Get Notion free”):** #000000 fill, #FFFFFF text, 16px/500, 9999.01px radius, padding 6px 23px.
+- **button-primary-hover:** background #000000BF, text #FFFFFF on hover.
 - **button-outline (“Request a demo”):** #F6F5F4 fill, #000000 text, 16px/500, 9999.01px radius, padding 6px 23px.
 - **button-outline-hover:** background #DFDCD9, text #000000 on hover.
-- **button-secondary (“Get Notion free”):** #000000 fill, #FFFFFF text, 16px/500, 9999.01px radius, padding 6px 23px.
-- **button-secondary-hover:** background #000000BF, text #FFFFFF on hover.
 - **button-ghost (“Resources”):** transparent fill, #000000F2 text, 14px/420, 9999.01px radius, padding 2px 12px.
 - **card:** #FFFFFF fill, #000000 text, 22px/400, 12px radius, padding 10px, border 1.65px solid #0000001A.
 - **link:** transparent fill, #000000E5 text, padding 0px.
 
 ## Do's and Don'ts
 
-- Do use #FFFFFF for the page and lift surfaces in small steps: #F9F8F7, #F6F5F4, #E6E5E3.
+- Do use #FFFFFF for the page and lift surfaces in small steps: #F9F8F7, #F6F5F4.
 - Do keep text in 4 levels: #0D0D0D, #1A1A1A, #2C2C2B, #6F6E69.
 - Do use #097FE8 as the brand accent: header, logo and key highlights.
 - Do reuse the measured spacing steps (8px, 12px, 19px).
 - Do use 8px corners on most elements; larger surfaces also use 6px, 12px and 4px.
 - Don't introduce new font families beyond Die Grotesk, NotionInter, system-ui and iA Writer Mono.
 - Don't use #097FE8 for large backgrounds or body text.
-- Don't make interface transitions slower than 0.2s.
+- Don't make interface transitions slower than 0.24s.
 
 ## Motion
 
 Interface transitions are quick: 0.2s, 0.15s, 0.18s, 0.02s. Longer ambient animations run 0.7s, 2.2s.
 
-- **Easing:** `cubic-bezier(0.42, 0, 1, 1)`, `cubic-bezier(0, 0, 0.58, 1)`, `cubic-bezier(0.45, 0, 0.55, 1)`.
+- **Easing:** `cubic-bezier(0, 0, 0.58, 1)`, `cubic-bezier(0.42, 0, 1, 1)`, `cubic-bezier(0.2, 0.8, 0.2, 1)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/notion.com/), the free DESIGN.md generator (engine 2026.10.29+f0c146f7cdfd).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/notion.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).

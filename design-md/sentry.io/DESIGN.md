@@ -1,199 +1,209 @@
 ---
 version: alpha
 name: Sentry
-description: "Dark interface measured from sentry.io: Dammit Sans type with Rubik, indigo accents, flat surfaces and 8px corners."
+description: "Light monochrome interface measured from sentry.io: WonkyChonk type with Rubik, tonal surfaces and pill-shaped controls."
 colors:
-  background: "#1F1633"
-  surface: "#1F1633"
-  on-surface: "#FFFFFF"
-  on-background: "#FFFFFF"
-  overlay: "#FFFFFF2E"
-  outline: "#584674"
-  primary: "#6A5FC1"
-  on-primary: "#FFFFFF"
-  secondary: "#FD44B0"
-  tertiary: "#C2EF4E"
+  background: "#EFEFEF"
+  surface: "#EFEFEF"
+  on-surface: "#191919"
+  on-background: "#191919"
+  on-surface-strong: "#000000"
+  surface-container-low: "#FFFFFF"
+  overlay: "#19191973"
+  primary: "#191919"
+  on-primary: "#191919"
+  secondary: "#FF9838"
+  tertiary: "#FF4BC1"
 typography:
   headline-display:
-    fontFamily: Dammit Sans
-    fontSize: 88px
-    fontWeight: 700
-    lineHeight: 1.2
+    fontFamily: WonkyChonk
+    fontSize: 187px
+    fontWeight: 400
+    lineHeight: 0.8
   headline-lg:
-    fontFamily: Dammit Sans
-    fontSize: 60px
-    fontWeight: 500
-    lineHeight: 1.1
+    fontFamily: WonkyChonk
+    fontSize: 32px
+    fontWeight: 400
+    lineHeight: 1
+    letterSpacing: 0.01em
   headline-md:
     fontFamily: Rubik
-    fontSize: 27px
-    fontWeight: 500
-    lineHeight: 1.25
-  headline-sm:
-    fontFamily: Rubik
-    fontSize: 24px
-    fontWeight: 500
-    lineHeight: 1.25
+    fontSize: 30px
+    fontWeight: 700
+    lineHeight: 1.2
   body-md:
     fontFamily: Rubik
     fontSize: 14px
     fontWeight: 400
-    lineHeight: 1.71
+    lineHeight: 1.3
+  body-lg:
+    fontFamily: Rubik
+    fontSize: 18px
+    fontWeight: 400
+    lineHeight: 1.63
+  body-sm:
+    fontFamily: Rubik
+    fontSize: 12px
+    fontWeight: 400
+    lineHeight: 1.4
   label-lg:
     fontFamily: Rubik
     fontSize: 16px
     fontWeight: 400
-    lineHeight: 2
+    lineHeight: 1.5
   label-md:
-    fontFamily: Rubik
-    fontSize: 15px
-    fontWeight: 500
-    lineHeight: 1.25
-  label-sm:
     fontFamily: Rubik
     fontSize: 14px
     fontWeight: 500
-    lineHeight: 1.29
-  headline-display-mobile:
-    fontFamily: Dammit Sans
-    fontSize: 50px
-    fontWeight: 500
-    lineHeight: 1.2
-  headline-lg-mobile:
-    fontFamily: Dammit Sans
-    fontSize: 45px
+    lineHeight: 1.43
+  label-sm:
+    fontFamily: Rubik
+    fontSize: 12px
     fontWeight: 700
-    lineHeight: 1.15
+    lineHeight: 1.5
+    letterSpacing: 0.06em
+  headline-display-mobile:
+    fontFamily: WonkyChonk
+    fontSize: 48px
+    fontWeight: 400
+    lineHeight: 0.85
+  headline-md-mobile:
+    fontFamily: Rubik
+    fontSize: 24px
+    fontWeight: 700
+    lineHeight: 1.2
 rounded:
   sm: 6px
   md: 8px
-  lg: 12px
-  xl: 13px
+  lg: 18px
+  full: 9999px
 spacing:
   xs: 4px
-  sm: 8px
-  md: 16px
-  lg: 32px
-  xl: 34.85px
-  gutter: 20px
-  section: 128px
+  sm: 6px
+  md: 14px
+  lg: 20px
+  xl: 64px
+  gutter: 8px
+  section: 64px
+  container: 1024px
 components:
   button-primary:
-    textColor: "{colors.background}"
-    typography: "{typography.body-md}"
-    rounded: "{rounded.md}"
-    padding: 12px 16px
-    height: 40px
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.label-lg}"
+    rounded: 0px
+    padding: 0px
+    height: 80px
   button-secondary:
-    textColor: "{colors.on-surface}"
+    backgroundColor: "{colors.on-surface-strong}"
+    textColor: "{colors.on-surface-strong}"
     typography: "{typography.body-md}"
-    rounded: "{rounded.md}"
-    padding: 12px 16px
+    rounded: "{rounded.full}"
+    padding: 0px
+    height: 40px
+  button-tertiary:
+    backgroundColor: "{colors.on-surface-strong}"
+    textColor: "{colors.surface-container-low}"
+    typography: "{typography.label-md}"
+    rounded: "{rounded.full}"
+    padding: 7px 14px
     height: 40px
   button-ghost:
     textColor: "{colors.on-surface}"
-    typography: "{typography.label-sm}"
-    rounded: "{rounded.md}"
-    padding: 12px 16px
-  input-field:
-    backgroundColor: "#422082"
-    textColor: "{colors.on-surface}"
-    typography: "{typography.label-lg}"
-    rounded: "{rounded.md}"
-    padding: 8px 16px
+    typography: "{typography.label-md}"
+    rounded: 0px
+    padding: 10px 6px
   link:
-    textColor: "{colors.on-surface}"
+    textColor: "#C9C9C9"
 ---
 
 # Sentry Design System
 
 ## Overview
 
-Sentry describes itself as: “Application performance monitoring for developers & software teams to see errors clearer, solve issues faster & continue learning continuously. Get started at sentry.io.” The interface is dark, built on **Deep Violet (#1F1633)** with **White (#FFFFFF)** text, and **Indigo (#6A5FC1)** as the main accent.
+Sentry describes itself as: “Sentry is application monitoring for developers and their agents. Errors, traces, logs, session replays, profiles, and metrics share one trace ID, and Seer, Sentry's AI debugger, uses that context to find root causes and” The interface is light, built on **Mist (#EFEFEF)** with **Charcoal (#191919)** text and almost no color: actions are carried by contrast, not hue.
 
-Type is set in **Dammit Sans** and **Rubik**. Headlines run large; body text is 14px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 8px.
+Type is set in **WonkyChonk** and **Rubik**. Headlines run large; body text is 14px. The surface language is flat. Controls are pill-shaped.
 
-Measured from [sentry.io](https://sentry.io/welcome/) on October 29, 2026 at 1440×900 and 390×844 from 417 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [sentry.io](https://sentry.io/welcome/) on December 22, 2026 at 1440×900 and 390×844 from 402 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 8 roles, plus gradient stops #FA7FAA, #FF9691, #FFB287, #C83852.
+The palette has 9 roles.
 
-- **Deep Violet (#1F1633):** Page background, seen 4 times. Token `background`, CSS `--bg-primary`.
-- **White (#FFFFFF):** Primary text and headings, seen 74 times. Token `on-surface`, CSS `--tw-ring-offset-color`.
-- **White 18% (#FFFFFF2E):** Translucent fill for cards and controls, seen 1 time. Token `overlay`.
-- **Dark Violet (#584674):** Borders and dividers, seen 1 time. Token `outline`, CSS `--color-md-violet`.
-- **Indigo (#6A5FC1):** Most used accent color, seen 12 times. Token `primary`, CSS `--color-blurple`.
-- **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
-- **Pink (#FD44B0):** Accent in text, fills and borders, seen 5 times. Token `secondary`, CSS `--color-hot-pink`.
-- **Lime (#C2EF4E):** Accent in text, fills and borders, seen 3 times. Token `tertiary`.
+- **Mist (#EFEFEF):** Page background, seen 6 times. Token `background`, CSS `--c-paper`.
+- **Charcoal (#191919):** Primary text and headings, seen 111 times. Token `on-surface`, CSS `--card-foreground`.
+- **Near Black (#000000):** Headings and emphasis, seen 8 times. Token `on-surface-strong`, CSS `--tw-mask-radial-from-color`.
+- **White (#FFFFFF):** Raised areas one step from the page, seen 2 times. Token `surface-container-low`, CSS `--card`.
+- **Charcoal 45% (#19191973):** Translucent fill for cards and controls, seen 2 times. Token `overlay`.
+- **Charcoal (#191919):** Primary buttons and calls to action, seen 129 times. Token `primary`, CSS `--card-foreground`.
+- **Charcoal (#191919):** Text and icons on primary. Token `on-primary`.
+- **Vivid Orange (#FF9838):** Accent on large areas. Token `secondary`.
+- **Pink (#FF4BC1):** Accent in the header, seen 1 time. Token `tertiary`, CSS `--c-error`.
 
 ## Typography
 
-**Dammit Sans** and **Rubik** share the interface. Fallback stack: `Dammit Sans, sans-serif`.
+**WonkyChonk** and **Rubik** share the interface. Fallback stack: `WonkyChonk-2b72b8f316f47852, Impact, Haettenschweiler, Arial Narrow Bold`. Other loaded fonts: WonkyChonk-2b72b8f316f47852, Rubik-09e0e609eb252f60.
 
-- **headline-display:** Dammit Sans 88px at weight 700, line height 1.2 (50px on mobile). Page title (h1).
-- **headline-lg:** Dammit Sans 60px at weight 500, line height 1.1 (45px on mobile). Section headings (h2).
-- **headline-md:** Rubik 27px at weight 500, line height 1.25. Sub-section headings.
-- **headline-sm:** Rubik 24px at weight 500, line height 1.25. Card and feature titles.
-- **body-md:** Rubik 14px at weight 400, line height 1.71. Body text.
-- **label-lg:** Rubik 16px at weight 400, line height 2. Large buttons and tabs.
-- **label-md:** Rubik 15px at weight 500, line height 1.25. Buttons, navigation and labels.
-- **label-sm:** Rubik 14px at weight 500, line height 1.29. Small labels and badges.
+- **headline-display:** WonkyChonk 187px at weight 400, line height 0.8 (48px on mobile). Page title (h1).
+- **headline-lg:** WonkyChonk 32px at weight 400, line height 1, tracking 0.01em. Section headings (h2).
+- **headline-md:** Rubik 30px at weight 700, line height 1.2 (24px on mobile). Sub-section headings.
+- **body-md:** Rubik 14px at weight 400, line height 1.3. Body text.
+- **body-lg:** Rubik 18px at weight 400, line height 1.63. Lead paragraphs.
+- **body-sm:** Rubik 12px at weight 400, line height 1.4. Secondary and small text.
+- **label-lg:** Rubik 16px at weight 400, line height 1.5. Large buttons and tabs.
+- **label-md:** Rubik 14px at weight 500, line height 1.43. Buttons, navigation and labels.
+- **label-sm:** Rubik 12px at weight 700, line height 1.5, tracking 0.06em. Small labels and badges.
 
 ## Layout
 
-Spacing is mostly on a 4px grid (85% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
+Spacing does not follow a strict grid: 46% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
 
-- **Scale:** xs 4px, sm 8px, md 16px, lg 32px, xl 34.85px.
-- **Sections:** 128px vertical padding between major sections.
-- **Gaps:** 20px is the most common gap in flex and grid layouts.
-- **Breakpoints:** 576px, 640px, 767px, 768px, 991px, 992px, 1024px, 1151px, 1152px, 1440px.
+- **Scale:** xs 4px, sm 6px, md 14px, lg 20px, xl 64px.
+- **Sections:** 64px vertical padding between major sections.
+- **Gaps:** 8px is the most common gap in flex and grid layouts.
+- **Container:** content is capped at 1024px.
 
 ## Elevation & Depth
 
-Depth comes mostly from hairline rings and inset highlights:
-
-- `rgba(0, 0, 0, 0.15) 0px 2px 10px 0px inset`
-- `rgba(0, 0, 0, 0.1) 0px 1px 3px 0px inset`
-
-A few raised panels add a soft drop shadow: `rgba(0, 0, 0, 0.08) 0px 2px 8px 0px`.
+The design is flat: no shadows were measured. Hierarchy comes from tonal surface steps (#FFFFFF).
 
 ## Shapes
 
-Most elements use 8px corners. Measured radii, most used first:
+Interactive controls are pill-shaped. Measured radii, most used first:
 
-- **md (8px):** 68 elements.
+- **full (9999px):** 68 elements.
+- **md (8px):** 12 elements.
 - **sm (6px):** 4 elements.
-- **lg (12px):** 4 elements.
-- **xl (13px):** 4 elements.
+- **lg (18px):** 4 elements.
 
 ## Components
 
 Measured from the rendered page. Token values reference the tokens above.
 
-- **button-primary (“GET STARTED”):** transparent fill, #1F1633 text, 14px/700, 8px radius, padding 12px 16px.
-- **button-secondary (“GET DEMO”):** transparent fill, #FFFFFF text, 14px/700, 8px radius, padding 12px 16px.
-- **button-ghost (“PLATFORM”):** transparent fill, #FFFFFF text, 14px/500, 8px radius, padding 12px 16px.
-- **input-field (“Installation Dropdown 23”):** #422082 fill, #FFFFFF text, 16px/500, 8px radius, padding 8px 16px.
-- **link:** transparent fill, #FFFFFF text, padding 0px.
+- **button-primary (“MARKETING MODE OFF ON”):** #191919 fill, #191919 text, 16px/400, 0px 18px 18px 0px radius, padding 0px.
+- **button-secondary (“GET STARTED”):** #000000 fill, #000000 text, 14px/700, 999px radius, padding 0px.
+- **button-tertiary (“VIEW MORE”):** #000000 fill, #FFFFFF text, 14px/500, 999px radius, padding 7px 14px.
+- **button-ghost (“PLATFORM”):** transparent fill, #191919 text, 14px/500, padding 10px 6px.
+- **link:** transparent fill, #C9C9C9 text, padding 0px.
 
 ## Do's and Don'ts
 
-- Do use #1F1633 for the page.
-- Do reserve #6A5FC1 for primary actions and key highlights.
-- Do reuse the measured spacing steps (8px, 16px, 32px).
-- Do use 8px corners on most elements; larger surfaces also use 6px, 12px and 13px.
-- Don't use heavy drop shadows; keep depth to hairline rings.
-- Don't introduce new font families beyond Dammit Sans and Rubik.
-- Don't use #6A5FC1 for large backgrounds or body text.
+- Do use #EFEFEF for the page and lift surfaces in small steps: #FFFFFF.
+- Do keep text in 2 levels: #191919, #000000.
+- Do let contrast carry emphasis; primary actions use #191919 on #EFEFEF.
+- Do reuse the measured spacing steps (6px, 14px, 20px).
+- Do make buttons and chips fully rounded (9999px); most other elements use 8px corners.
+- Don't add drop shadows for depth; use tonal surfaces.
+- Don't introduce new font families beyond WonkyChonk and Rubik.
+- Don't add saturated accent colors; the measured palette is almost entirely neutral.
 - Don't make interface transitions slower than 0.3s.
 
 ## Motion
 
-Interface transitions are quick: 0.2s, 0.3s, 0.15s. Longer ambient animations run 0.8s, 0.75s.
+Interface transitions are quick: 0.15s, 0.3s, 0.2s. Longer ambient animations run 0.8s.
 
-- **Easing:** `ease-out`, `ease`, `cubic-bezier(0.4, 0, 0.2, 1)`.
+- **Easing:** `ease`, `cubic-bezier(0, 0, 0.2, 1)`, `cubic-bezier(0.34, 1.7, 0.5, 1)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/sentry.io/), the free DESIGN.md tool (engine 2026.10.29+bf9d681d83cf).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/sentry.io/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).
