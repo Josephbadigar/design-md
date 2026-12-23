@@ -88,7 +88,7 @@ Pinterest describes itself as: “Discover recipes, home ideas, style inspiratio
 
 Type is set in **Pin Sans**. Headlines run large; body text is 16px. The surface language is flat. Corners are mostly 16px.
 
-Measured from [pinterest.com](https://www.pinterest.com/) on December 19, 2026 at 1440×900 and 390×844 from 137 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [pinterest.com](https://www.pinterest.com/) on December 23, 2026 at 1440×900 and 390×844 from 138 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
@@ -127,7 +127,7 @@ The design is flat: no shadows were measured. Hierarchy comes from tonal surface
 
 Most elements use 16px corners. Measured radii, most used first:
 
-- **md (16px):** 92 elements.
+- **md (16px):** 96 elements.
 - **sm (12px):** 12 elements.
 - **full (9999px):** 12 elements.
 

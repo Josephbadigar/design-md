@@ -9,10 +9,8 @@ colors:
   on-background: "#1B1E20"
   on-surface-variant: "#5B646C"
   surface-container-low: "#FBF7EF"
-  surface-container: "#F4F5F5"
-  surface-container-high: "#E1EFFA"
-  overlay: "#FFFFFF80"
-  overlay-strong: "#F2F7FB1A"
+  surface-container: "#E1EFFA"
+  overlay: "#F2F7FB1A"
   outline: "#D6D8DA"
   outline-variant: "#FFFFFF1A"
   primary: "#253859"
@@ -45,7 +43,7 @@ typography:
     fontFamily: Proxima Nova
     fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.4
+    lineHeight: 1.5
   body-sm:
     fontFamily: Proxima Nova
     fontSize: 12.5px
@@ -83,8 +81,8 @@ spacing:
   sm: 8px
   md: 16px
   lg: 22.41px
-  xl: 35.86px
-  gutter: 16px
+  xl: 44.83px
+  gutter: 35.45px
   section: 125.52px
   margin: 35.45px
   container: 1332px
@@ -125,26 +123,24 @@ Fastmail describes itself as: “Fast, private email hosting for you or your bus
 
 Type is set in **roca** and **Proxima Nova**. Headlines run large; body text is 14px. Depth comes from soft drop shadows. Controls are pill-shaped.
 
-Measured from [fastmail.com](https://www.fastmail.com/) on October 29, 2026 at 1440×900 and 390×844 from 356 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [fastmail.com](https://www.fastmail.com/) on December 22, 2026 at 1440×900 and 390×844 from 329 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 15 roles, plus gradient stops #0067B9, #296B9F, #243959.
+The palette has 13 roles, plus gradient stops #0067B9, #296B9F, #243959.
 
 - **White (#FFFFFF):** Page background, seen 10 times. Token `background`, CSS `--brand-color-grey-0`.
-- **Charcoal (#1B1E20):** Primary text and headings, seen 71 times. Token `on-surface`.
+- **Charcoal (#1B1E20):** Primary text and headings, seen 54 times. Token `on-surface`, CSS `--theme-card-help-fg`.
 - **Cool Slate (#5B646C):** Secondary text, seen 5 times. Token `on-surface-variant`.
-- **Warm Snow (#FBF7EF):** Raised areas one step from the page, seen 2 times. Token `surface-container-low`.
-- **Snow (#F4F5F5):** Cards and panels, seen 1 time. Token `surface-container`, CSS `--theme-button-secondary-bg-hover`.
-- **Pale Blue (#E1EFFA):** Hover and pressed fills, seen 1 time. Token `surface-container-high`.
-- **White 50% (#FFFFFF80):** Translucent fill for cards and controls, seen 1 time. Token `overlay`.
-- **Cool Snow 10% (#F2F7FB1A):** Stronger translucent fill, seen 1 time. Token `overlay-strong`.
-- **Silver (#D6D8DA):** Borders and dividers, seen 4 times. Token `outline`, CSS `--brand-color-grey-20`.
+- **Warm Snow (#FBF7EF):** Raised areas one step from the page, seen 2 times. Token `surface-container-low`, CSS `--brand-color-mellow-yellow`.
+- **Pale Blue (#E1EFFA):** Cards and panels, seen 1 time. Token `surface-container`.
+- **Cool Snow 10% (#F2F7FB1A):** Translucent fill for cards and controls, seen 1 time. Token `overlay`.
+- **Silver (#D6D8DA):** Borders and dividers, seen 4 times. Token `outline`.
 - **White 10% (#FFFFFF1A):** Secondary dividers, seen 1 time. Token `outline-variant`.
 - **Dark Blue (#253859):** Brand color in logos and imagery, seen 4 times. Token `primary`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
 - **Dark Blue (#47515A):** High-contrast fills, seen 1 time. Token `inverse-surface`.
-- **Dark Blue (#0067B9):** Secondary buttons, seen 23 times. Token `secondary`, CSS `--theme-push-select-fg`.
+- **Dark Blue (#0067B9):** Secondary buttons, seen 25 times. Token `secondary`, CSS `--theme-button-subtle-border-focus`.
 - **Dark Blue (#244973):** Accent in logos and imagery. Token `tertiary`.
 
 ## Typography
@@ -155,17 +151,17 @@ The palette has 15 roles, plus gradient stops #0067B9, #296B9F, #243959.
 - **headline-lg:** roca 46px at weight 400, line height 1.1 (41.5px on mobile). Section headings (h2).
 - **headline-md:** Proxima Nova 25.5px at weight 600, line height 1.4 (23px on mobile). Sub-section headings.
 - **body-md:** Proxima Nova 14px at weight 400, line height 1.43. Body text.
-- **body-lg:** Proxima Nova 16px at weight 400, line height 1.4. Lead paragraphs.
+- **body-lg:** Proxima Nova 16px at weight 400, line height 1.5. Lead paragraphs.
 - **body-sm:** Proxima Nova 12.5px at weight 400, line height 1.5. Secondary and small text.
 - **label-md:** Proxima Nova 16px at weight 600, line height 1.4. Buttons, navigation and labels.
 
 ## Layout
 
-Spacing does not follow a strict grid: 44% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
+Spacing does not follow a strict grid: 36% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
 
-- **Scale:** xs 4px, sm 8px, md 16px, lg 22.41px, xl 35.86px.
+- **Scale:** xs 4px, sm 8px, md 16px, lg 22.41px, xl 44.83px.
 - **Sections:** 125.52px vertical padding between major sections.
-- **Gaps:** 16px is the most common gap in flex and grid layouts.
+- **Gaps:** 35.45px is the most common gap in flex and grid layouts.
 - **Container:** content is capped at 1332px.
 - **Page margin:** 35.45px on each side of full-width sections.
 
@@ -182,7 +178,7 @@ Raised elements use soft drop shadows. The most used recipes:
 Interactive controls are pill-shaped. Measured radii, most used first:
 
 - **full (9999px):** 24 elements.
-- **md (16px):** 20 elements.
+- **md (16px):** 16 elements.
 - **xs (8px):** 12 elements.
 - **sm (12px):** 12 elements.
 - **xl (40px):** 12 elements.
@@ -201,7 +197,7 @@ Measured from the rendered page. Token values reference the tokens above.
 
 ## Do's and Don'ts
 
-- Do use #FFFFFF for the page and lift surfaces in small steps: #FBF7EF, #F4F5F5, #E1EFFA.
+- Do use #FFFFFF for the page and lift surfaces in small steps: #FBF7EF, #E1EFFA.
 - Do keep text in 2 levels: #1B1E20, #5B646C.
 - Do use #253859 as the brand accent: header, logo and key highlights.
 - Do reuse the measured spacing steps (8px, 16px, 22.41px).
@@ -216,4 +212,4 @@ Interface transitions are quick: 0.3s, 0.5s.
 
 - **Easing:** `cubic-bezier(0.16, 1, 0.3, 1)`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/fastmail.com/), the free DESIGN.md tool (engine 2026.10.29+bf9d681d83cf).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/fastmail.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).

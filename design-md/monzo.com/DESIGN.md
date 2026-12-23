@@ -118,7 +118,7 @@ Monzo describes itself as: “Your salary sorted into Pots. Your spare change tu
 
 Type is set in **MonzoSansDisplay** and **MonzoSansText**. Headlines run large; body text is 13px. The surface language is flat. Corners are mostly 128px.
 
-Measured from [monzo.com](https://monzo.com/) on December 17, 2026 at 1440×900 and 390×844 from 481 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [monzo.com](https://monzo.com/) on December 22, 2026 at 1440×900 and 390×844 from 481 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
@@ -177,7 +177,7 @@ Most elements use 128px corners. Measured radii, most used first:
 
 Measured from the rendered page. Token values reference the tokens above.
 
-- **button-primary (“Sign up”):** #091723 fill, #FFFFFF text, 16px/600, 500px radius, padding 12px 24px, border 1px solid #091723.
+- **button-primary (“Join Monzo”):** #091723 fill, #FFFFFF text, 16px/600, 500px radius, padding 12px 24px, border 1px solid #091723.
 - **button-outline (“Switch to Belgium”):** #FFFFFF fill, #091723 text, 16px/400, 12px radius, padding 0px, border 2px solid #0917231A.
 - **button-ghost (“Personal”):** #FFFFFF fill, #09172399 text, 16px/400, 100px radius, padding 0px.
 - **link:** transparent fill, #FFFFFF text, padding 0px.
