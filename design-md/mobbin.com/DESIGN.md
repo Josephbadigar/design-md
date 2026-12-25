@@ -125,21 +125,21 @@ Mobbin describes itself as: “Save hours of UI & UX research with our library o
 
 Type is set in **saans**. Headlines run large with tight negative tracking; body text is 16px. Depth comes from hairline borders and inset highlights rather than drop shadows. Controls are pill-shaped.
 
-Measured from [mobbin.com](https://mobbin.com/) on December 17, 2026 at 1440×900 and 390×844 from 309 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [mobbin.com](https://mobbin.com/) on December 24, 2026 at 1440×900 and 390×844 from 310 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 10 roles.
 
 - **White (#FFFFFF):** Page background, seen 12 times. Token `background`, CSS `--color-overscroll-canvas`.
-- **Charcoal (#141414):** Primary text and headings, seen 39 times. Token `on-surface`.
+- **Charcoal (#141414):** Primary text and headings, seen 40 times. Token `on-surface`.
 - **Slate (#707070):** Secondary text, seen 10 times. Token `on-surface-variant`, CSS `--color-text-secondary`.
 - **Gray (#ADADAD):** Muted text and metadata, seen 10 times. Token `on-surface-muted`.
 - **White 96% (#FFFFFFF5):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`.
 - **White 90% (#FFFFFFE6):** Cards and panels, seen 1 time. Token `surface-container`.
 - **Graphite 6% (#4040400F):** Translucent fill for cards and controls, seen 9 times. Token `overlay`.
 - **White 8% (#FFFFFF14):** Stronger translucent fill, seen 3 times. Token `overlay-strong`.
-- **Charcoal (#141414):** Primary buttons and calls to action, seen 82 times. Token `primary`.
+- **Charcoal (#141414):** Primary buttons and calls to action, seen 83 times. Token `primary`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
 
 ## Typography

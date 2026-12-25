@@ -1,25 +1,21 @@
 ---
 version: alpha
 name: Python.org
-description: "Light interface measured from python.org: Flux-Regular type with SourceSansProBold, dark blue accents, tonal surfaces and 6px corners."
+description: "Dark interface measured from python.org: Flux-Regular type with SourceSansProBold, dark blue accents, flat surfaces and 6px corners."
 colors:
-  background: "#F9F9F9"
-  surface: "#F9F9F9"
-  on-surface: "#444444"
-  on-background: "#444444"
-  on-surface-variant: "#4D4D4D"
-  on-surface-muted: "#666666"
+  background: "#2B5B84"
+  surface: "#2B5B84"
+  on-surface: "#E6E8EA"
+  on-background: "#E6E8EA"
+  on-surface-variant: "#DDDDDD"
+  on-surface-muted: "#BBBBBB"
   on-surface-subtle: "#999999"
-  surface-container-low: "#FFFFFF"
-  surface-container: "#E6E8EA"
-  outline: "#CACCCE"
-  outline-variant: "#F2F4F6"
-  primary: "#2B5B84"
+  outline: "#3776AB"
+  outline-variant: "#00000033"
+  primary: "#1C3B56"
   on-primary: "#FFFFFF"
-  inverse-surface: "#1F2A32"
-  secondary: "#1C3B56"
-  tertiary: "#FFDF76"
-  success: "#0D870D"
+  secondary: "#275379"
+  tertiary: "#0D870D"
   warning: "#FFD343"
 typography:
   headline-display:
@@ -60,6 +56,7 @@ typography:
 rounded:
   sm: 6px
   md: 8px
+  lg: 99px
 spacing:
   xs: 2.63px
   sm: 5.25px
@@ -68,7 +65,7 @@ spacing:
 components:
   button-primary:
     backgroundColor: "{colors.warning}"
-    textColor: "{colors.on-surface-variant}"
+    textColor: "#4D4D4D"
     typography: "{typography.label-md}"
     rounded: "{rounded.sm}"
     padding: 6.4px 12px 5.6px 12px
@@ -76,63 +73,59 @@ components:
   button-primary-hover:
     textColor: "#1A1A1A"
   button-secondary:
-    backgroundColor: "{colors.inverse-surface}"
+    backgroundColor: "#1F2A32"
     textColor: "{colors.on-primary}"
     typography: "{typography.label-md}"
     rounded: 0px
     padding: 8px 12px 6.4px 12px
     height: 42px
   button-tertiary:
-    backgroundColor: "#006DAD"
-    textColor: "{colors.on-surface-variant}"
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.on-surface}"
     typography: "{typography.label-md}"
     rounded: "{rounded.sm}"
     padding: 6.4px 12px 5.6px 12px
     height: 40px
   input-field:
-    backgroundColor: "{colors.surface-container-low}"
-    textColor: "#BBBBBB"
+    backgroundColor: "{colors.on-primary}"
+    textColor: "{colors.on-surface-muted}"
     typography: "{typography.label-md}"
     rounded: 0px
     padding: 6.4px 8px 4.8px 8px
   link:
-    textColor: "{colors.on-surface-muted}"
+    textColor: "#666666"
 ---
 
 # Python.org Design System
 
 ## Overview
 
-Python.org describes itself as: “The official home of the Python Programming Language” The interface is light, built on **Snow (#F9F9F9)** with **Graphite (#444444)** text, and **Dark Blue (#2B5B84)** as the main accent.
+Python.org describes itself as: “The official home of the Python Programming Language” The interface is dark, built on **Dark Blue (#2B5B84)** with **Mist (#E6E8EA)** text, and **Dark Blue (#1C3B56)** as the main accent.
 
 Type is set in **Flux-Regular** and **SourceSansProBold**. Headlines run large; body text is 14px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 6px.
 
-Measured from [python.org](https://www.python.org/) on October 21, 2026 at 1440×900 and 390×844 from 318 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [python.org](https://www.python.org/) on December 24, 2026 at 1440×900 and 390×844 from 318 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 16 roles, plus gradient stops #3776AB, #2B5B84, #FFDF76, #FFD343.
+The palette has 12 roles, plus gradient stops #3776AB, #2B5B84, #FFDF76, #FFD343.
 
-- **Snow (#F9F9F9):** Page background. Token `background`.
-- **Graphite (#444444):** Primary text and headings, seen 35 times. Token `on-surface`, CSS `--color-default`.
-- **Slate (#4D4D4D):** Secondary text, seen 5 times. Token `on-surface-variant`.
-- **Slate (#666666):** Muted text and metadata, seen 47 times. Token `on-surface-muted`, CSS `--color-grey`.
+- **Dark Blue (#2B5B84):** Page background, seen 8 times. Token `background`, CSS `--color-blue-medium`.
+- **Mist (#E6E8EA):** Primary text and headings, seen 13 times. Token `on-surface`, CSS `--color-grey-lightest`.
+- **Silver (#DDDDDD):** Secondary text, seen 2 times. Token `on-surface-variant`.
+- **Silver (#BBBBBB):** Muted text and metadata, seen 3 times. Token `on-surface-muted`.
 - **Gray (#999999):** Subtle text and placeholders, seen 20 times. Token `on-surface-subtle`, CSS `--color-grey-light`.
-- **White (#FFFFFF):** Raised areas one step from the page, seen 2 times. Token `surface-container-low`, CSS `--color-white`.
-- **Mist (#E6E8EA):** Cards and panels, seen 31 times. Token `surface-container`, CSS `--color-grey-lightest`.
-- **Silver (#CACCCE):** Borders and dividers, seen 46 times. Token `outline`, CSS `--color-grey-lighter`.
-- **Snow (#F2F4F6):** Secondary dividers, seen 30 times. Token `outline-variant`.
-- **Dark Blue (#2B5B84):** Brand color in the header, seen 15 times. Token `primary`, CSS `--color-blue-medium`.
+- **Blue (#3776AB):** Borders and dividers, seen 8 times. Token `outline`, CSS `--color-blue`.
+- **Near Black 20% (#00000033):** Secondary dividers, seen 7 times. Token `outline-variant`.
+- **Dark Blue (#1C3B56):** Brand color on large areas. Token `primary`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
-- **Deep Blue (#1F2A32):** High-contrast fills, seen 1 time. Token `inverse-surface`.
-- **Dark Blue (#1C3B56):** Brand color on large areas, seen 62 times. Token `secondary`.
-- **Light Amber (#FFDF76):** Brand color on large areas, seen 26 times. Token `tertiary`.
-- **Dark Green (#0D870D):** Success and positive states, seen 26 times. Token `success`.
+- **Dark Blue (#275379):** Accent in logos and imagery. Token `secondary`.
+- **Dark Green (#0D870D):** Accent in text, fills and borders, seen 26 times. Token `tertiary`.
 - **Amber (#FFD343):** Warnings and highlights, seen 15 times. Token `warning`, CSS `--color-yellow`.
 
 ## Typography
 
-**Flux-Regular**, **SourceSansProBold** and **SourceSansProRegular** share the interface. Fallback stack: `Flux-Regular, SourceSansProRegular, Arial, sans-serif`. Other loaded fonts: Pythonicon, Flux-Bold, SourceSansProItalic.
+**Flux-Regular**, **SourceSansProBold** and **SourceSansProRegular** share the interface. Fallback stack: `Flux-Regular, SourceSansProRegular, Arial, sans-serif`. Other loaded fonts: Pythonicon, Flux-Bold, SourceSansProItalic, PSF Banner Open Sauce One.
 
 - **headline-display:** Flux-Regular 24px at weight 400, line height 1.25. Page title (h1).
 - **headline-lg:** SourceSansProBold 21px at weight 400, line height 1. Section headings (h2).
@@ -144,14 +137,14 @@ The palette has 16 roles, plus gradient stops #3776AB, #2B5B84, #FFDF76, #FFD343
 
 ## Layout
 
-Spacing does not follow a strict grid: 14% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
+Spacing does not follow a strict grid: 13% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
 
 - **Scale:** xs 2.63px, sm 5.25px, md 10.5px, lg 22.5px.
 - **Breakpoints:** 640px, 768px, 860px, 1200px, 1320px.
 
 ## Elevation & Depth
 
-Depth comes mostly from hairline rings and inset highlights on tonal surfaces (#FFFFFF → #E6E8EA):
+Depth comes mostly from hairline rings and inset highlights:
 
 - `rgba(55, 118, 171, 0.2) 0px 0px 5px 0px inset`
 - `rgba(0, 0, 0, 0.03) 0px 0px 50px 0px inset, rgba(0, 0, 0, 0.03) 0px 0px 20px 0px inset`
@@ -162,8 +155,9 @@ A few raised panels add a soft drop shadow: `rgba(0, 0, 0, 0.05) 1px 1px 1px 0px
 
 Most elements use 6px corners. Measured radii, most used first:
 
-- **sm (6px):** 44 elements.
+- **sm (6px):** 40 elements.
 - **md (8px):** 4 elements.
+- **lg (99px):** 4 elements.
 
 ## Components
 
@@ -172,21 +166,22 @@ Measured from the rendered page. Token values reference the tokens above.
 - **button-primary (“Donate”):** #FFD343 fill, #4D4D4D text, 16px/400, 6px radius, padding 6.4px 12px 5.6px 12px, border 1px solid #DCA900, shadow `rgba(0, 0, 0, 0.05) 1px 1px 1px 0px, rgba(255, 255, 255, 0.5) 0px 0px 5px 0px inset`.
 - **button-primary-hover:** background #FFD343, text #1A1A1A on hover.
 - **button-secondary (“Python”):** #1F2A32 fill, #FFFFFF text, 16px/400, padding 8px 12px 6.4px 12px.
-- **button-tertiary (“See more”):** #006DAD fill, #4D4D4D text, 16px/400, 6px radius, padding 6.4px 12px 5.6px 12px, border 1px solid #006DAD, shadow `rgba(0, 0, 0, 0.05) 1px 1px 1px 0px, rgba(255, 255, 255, 0.5) 0px 0px 5px 0px inset`.
+- **button-tertiary (“GO”):** #2B5B84 fill, #E6E8EA text, 16px/400, 6px radius, padding 6.4px 12px 5.6px 12px, border 1px solid #3D83BE, shadow `rgba(55, 118, 171, 0.2) 0px 0px 5px 0px inset`.
 - **input-field (“Search”):** #FFFFFF fill, #BBBBBB text, 16px/400, padding 6.4px 8px 4.8px 8px.
 - **link:** transparent fill, #666666 text, padding 0px.
 
 ## Do's and Don'ts
 
-- Do use #F9F9F9 for the page and lift surfaces in small steps: #FFFFFF, #E6E8EA.
-- Do keep text in 4 levels: #444444, #4D4D4D, #666666, #999999.
-- Do use #2B5B84 as the brand accent: header, logo and key highlights.
+- Do use #2B5B84 for the page.
+- Do keep text in 4 levels: #E6E8EA, #DDDDDD, #BBBBBB, #999999.
+- Do use #1C3B56 as the brand accent: header, logo and key highlights.
 - Do reuse the measured spacing steps (5.25px, 10.5px, 22.5px).
-- Do use 6px corners on most elements; larger surfaces also use 8px.
-- Don't use #999999 for body text; it reaches 2.7:1 on #F9F9F9. Keep it for large text or metadata.
-- Don't use heavy drop shadows; keep depth to hairline rings and tonal surfaces.
+- Do use 6px corners on most elements; larger surfaces also use 8px and 99px.
+- Don't use #BBBBBB for body text; it reaches 3.73:1 on #2B5B84. Keep it for large text or metadata.
+- Don't use #999999 for body text; it reaches 2.51:1 on #2B5B84. Keep it for large text or metadata.
+- Don't use heavy drop shadows; keep depth to hairline rings.
 - Don't introduce new font families beyond Flux-Regular, SourceSansProBold and SourceSansProRegular.
-- Don't use #2B5B84 for large backgrounds or body text.
+- Don't use #1C3B56 for large backgrounds or body text.
 - Don't make interface transitions slower than 0.3s.
 
 ## Motion
@@ -195,4 +190,4 @@ Interface transitions are quick: 0.3s.
 
 - **Easing:** `ease-in-out`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/python.org/), the free DESIGN.md generator.
+Generated by [Sitepeel](https://sitepeel.dev/design-md/python.org/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).
