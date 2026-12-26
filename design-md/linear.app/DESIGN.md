@@ -122,7 +122,7 @@ Linear describes itself as: “Linear is the product development system for team
 
 Type is set in **Inter Variable**, with **Berkeley Mono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from soft drop shadows. Controls are pill-shaped.
 
-Measured from [linear.app](https://linear.app/) on December 22, 2026 at 1440×900 and 390×844 from 392 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [linear.app](https://linear.app/) on December 26, 2026 at 1440×900 and 390×844 from 392 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
@@ -210,7 +210,7 @@ Measured from the rendered page. Token values reference the tokens above.
 
 ## Motion
 
-Interface transitions are quick: 0.15s, 0.1s, 0.16s, 0.2s. Longer ambient animations run 1s.
+Interface transitions are quick: 0.15s, 0.1s, 0.16s, 0.2s.
 
 - **Easing:** `ease`, `cubic-bezier(0.25, 0.46, 0.45, 0.94)`, `cubic-bezier(0.165, 0.84, 0.44, 1)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.

@@ -11,7 +11,7 @@ colors:
   on-surface-muted: "#2A5060"
   on-surface-subtle: "#215B4B"
   surface-container-low: "#FFFFFFE6"
-  surface-container: "#F8F7F5"
+  surface-container: "#F9F6F8"
   overlay: "#15151521"
   overlay-strong: "#29735C80"
   outline: "#15151533"
@@ -87,7 +87,7 @@ rounded:
 spacing:
   xs: 4px
   sm: 8px
-  md: 16px
+  md: 12px
   lg: 24px
   xl: 48px
   gutter: 16px
@@ -126,28 +126,28 @@ components:
 
 ## Overview
 
-Modern Treasury describes itself as: “A payment service provider (PSP) for fiat and stablecoin. Launch in days with one API, sub-accounts, and built-in compliance across ACH, RTP, FedNow, and wire.” The interface is light, built on **White (#FFFFFF)** with **Charcoal (#151515)** text, and **Dark Teal (#29735C)** as the main accent.
+Modern Treasury describes itself as: “Full-stack money movement platform. Accounts, payments, payouts, reconciliation, and a ledger in one API, across ACH, wire, RTP, FedNow, and stablecoin.” The interface is light, built on **White (#FFFFFF)** with **Charcoal (#151515)** text, and **Dark Teal (#29735C)** as the main accent.
 
 Type is set in **mt-neue-display** and **mt-neue-text**, with **mt-mono** for code. Headlines run large; body text is 14px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 2px.
 
-Measured from [moderntreasury.com](https://www.moderntreasury.com/) on November 4, 2026 at 1440×900 and 390×844 from 294 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [moderntreasury.com](https://www.moderntreasury.com/) on December 25, 2026 at 1440×900 and 390×844 from 307 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 13 roles.
 
-- **White (#FFFFFF):** Page background, seen 13 times. Token `background`, CSS `--tw-ring-offset-color`.
+- **White (#FFFFFF):** Page background, seen 15 times. Token `background`, CSS `--color-white`.
 - **Charcoal (#151515):** Primary text and headings, seen 36 times. Token `on-surface`, CSS `--color-button-secondary-text`.
-- **Graphite (#444444):** Secondary text, seen 16 times. Token `on-surface-variant`.
+- **Graphite (#444444):** Secondary text, seen 20 times. Token `on-surface-variant`, CSS `--color-text-default`.
 - **Dark Cyan (#2A5060):** Muted text and metadata, seen 15 times. Token `on-surface-muted`.
 - **Dark Teal (#215B4B):** Subtle text and placeholders, seen 14 times. Token `on-surface-subtle`.
 - **White 90% (#FFFFFFE6):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`.
-- **Snow (#F8F7F5):** Cards and panels, seen 4 times. Token `surface-container`.
+- **Snow (#F9F6F8):** Cards and panels, seen 4 times. Token `surface-container`.
 - **Charcoal 13% (#15151521):** Translucent fill for cards and controls, seen 1 time. Token `overlay`, CSS `--color-alpha-black-100`.
 - **Dark Teal 50% (#29735C80):** Stronger translucent fill, seen 1 time. Token `overlay-strong`.
-- **Charcoal 20% (#15151533):** Borders and dividers, seen 3 times. Token `outline`.
+- **Charcoal 20% (#15151533):** Borders and dividers, seen 4 times. Token `outline`.
 - **White 20% (#FFFFFF33):** Secondary dividers, seen 3 times. Token `outline-variant`.
-- **Dark Teal (#29735C):** Brand color in the logo, seen 23 times. Token `primary`, CSS `--color-mt-logo`.
+- **Dark Teal (#29735C):** Brand accent (CSS variable), seen 23 times. Token `primary`, CSS `--color-mt-logo`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
 
 ## Typography
@@ -168,7 +168,7 @@ The palette has 13 roles.
 
 Spacing is mostly on a 4px grid (85% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
 
-- **Scale:** xs 4px, sm 8px, md 16px, lg 24px, xl 48px.
+- **Scale:** xs 4px, sm 8px, md 12px, lg 24px, xl 48px.
 - **Sections:** 60px vertical padding between major sections.
 - **Gaps:** 16px is the most common gap in flex and grid layouts.
 - **Page margin:** 48px on each side of full-width sections.
@@ -176,7 +176,7 @@ Spacing is mostly on a 4px grid (85% of measured values), with some off-grid ste
 
 ## Elevation & Depth
 
-Depth comes mostly from hairline rings and inset highlights on tonal surfaces (#FFFFFFE6 → #F8F7F5):
+Depth comes mostly from hairline rings and inset highlights on tonal surfaces (#FFFFFFE6 → #F9F6F8):
 
 - `rgb(21, 21, 21) 0px 0px 0px 1px inset`
 
@@ -186,8 +186,8 @@ A few raised panels add a soft drop shadow: `rgba(0, 0, 0, 0) 0px 0px 0px 0px, r
 
 Most elements use 2px corners. Measured radii, most used first:
 
-- **sm (2px):** 68 elements.
-- **md (4px):** 24 elements.
+- **sm (2px):** 72 elements.
+- **md (4px):** 28 elements.
 - **lg (8px):** 12 elements.
 
 ## Components
@@ -202,10 +202,10 @@ Measured from the rendered page. Token values reference the tokens above.
 
 ## Do's and Don'ts
 
-- Do use #FFFFFF for the page and lift surfaces in small steps: #FFFFFFE6, #F8F7F5.
+- Do use #FFFFFF for the page and lift surfaces in small steps: #FFFFFFE6, #F9F6F8.
 - Do keep text in 4 levels: #151515, #444444, #2A5060, #215B4B.
 - Do use #29735C as the brand accent: header, logo and key highlights.
-- Do reuse the measured spacing steps (8px, 16px, 24px).
+- Do reuse the measured spacing steps (8px, 12px, 24px).
 - Do use 2px corners on most elements; larger surfaces also use 4px and 8px.
 - Don't use heavy drop shadows; keep depth to hairline rings and tonal surfaces.
 - Don't introduce new font families beyond mt-neue-display, mt-neue-text, mt-sans and mt-mono.
@@ -219,4 +219,4 @@ Interface transitions are quick: 0.15s, 0.2s, 0.3s. Longer ambient animations ru
 - **Easing:** `cubic-bezier(0.4, 0, 0.2, 1)`, `cubic-bezier(0, 0, 0.2, 1)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/moderntreasury.com/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/moderntreasury.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).
