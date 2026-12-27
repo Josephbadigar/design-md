@@ -7,7 +7,6 @@ colors:
   surface: "#F7F7F7"
   on-surface: "#191919"
   on-background: "#191919"
-  on-surface-strong: "#000000"
   surface-container-low: "#FCFCFC"
   surface-container: "#FFFFFF"
   overlay: "#0000001A"
@@ -22,25 +21,25 @@ typography:
     fontSize: 40px
     fontWeight: 600
     lineHeight: 1.2
-    letterSpacing: -0.015em
+    letterSpacing: -0.022em
   headline-lg:
     fontFamily: Inter
     fontSize: 24px
     fontWeight: 600
     lineHeight: 1.33
-    letterSpacing: -0.004em
+    letterSpacing: -0.012em
   body-md:
     fontFamily: Inter
     fontSize: 14px
     fontWeight: 400
     lineHeight: 1.5
-    letterSpacing: -0.021em
+    letterSpacing: -0.007em
   body-lg:
     fontFamily: Inter
     fontSize: 16px
     fontWeight: 400
     lineHeight: 1.5
-    letterSpacing: -0.019em
+    letterSpacing: -0.006em
   body-sm:
     fontFamily: Inter
     fontSize: 12px
@@ -63,13 +62,13 @@ typography:
     fontSize: 32px
     fontWeight: 600
     lineHeight: 1.25
-    letterSpacing: -0.019em
+    letterSpacing: -0.028em
   headline-lg-mobile:
     fontFamily: Inter
     fontSize: 20px
     fontWeight: 600
     lineHeight: 1.6
-    letterSpacing: -0.005em
+    letterSpacing: -0.015em
 rounded:
   xs: 4px
   sm: 8px
@@ -80,7 +79,7 @@ rounded:
 spacing:
   xs: 4px
   sm: 8px
-  md: 16px
+  md: 12px
   lg: 18px
   xl: 64px
   gutter: 8px
@@ -92,13 +91,6 @@ components:
     rounded: "{rounded.sm}"
     padding: 8px 20px 8px 16px
     height: 48px
-  button-secondary:
-    backgroundColor: "{colors.primary}"
-    textColor: "#FFFFFFE5"
-    typography: "{typography.label-sm}"
-    rounded: "{rounded.sm}"
-    padding: 6px 15px
-    height: 30px
   button-outline:
     backgroundColor: "{colors.surface-container}"
     textColor: "{colors.on-surface}"
@@ -106,6 +98,13 @@ components:
     rounded: "{rounded.full}"
     padding: 4px 8px
     height: 26px
+  button-secondary:
+    backgroundColor: "#272727"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.body-md}"
+    rounded: 24px
+    padding: 0px 20px 0px 16px
+    height: 48px
   button-ghost:
     textColor: "{colors.on-surface}"
     typography: "{typography.label-sm}"
@@ -133,21 +132,20 @@ Icons8 describes itself as: “Icons8: 1.5M+ free icons, illustrations and 3D fo
 
 Type is set in **Inter**. Headlines run large with tight negative tracking; body text is 14px. Depth comes from soft drop shadows. Corners are mostly 16px.
 
-Measured from [icons8.com](https://icons8.com/) on November 4, 2026 at 1440×900 and 390×844 from 348 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [icons8.com](https://icons8.com/) on December 26, 2026 at 1440×900 and 390×844 from 357 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 11 roles.
+The palette has 10 roles.
 
 - **Snow (#F7F7F7):** Page background. Token `background`.
 - **Charcoal (#191919):** Primary text and headings. Token `on-surface`, CSS `--c-text`.
-- **Near Black (#000000):** Headings and emphasis, seen 2 times. Token `on-surface-strong`.
 - **Snow (#FCFCFC):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`.
 - **White (#FFFFFF):** Cards and panels, seen 32 times. Token `surface-container`.
-- **Near Black 10% (#0000001A):** Translucent fill for cards and controls, seen 3 times. Token `overlay`, CSS `--i8-border-base-default`.
+- **Near Black 10% (#0000001A):** Translucent fill for cards and controls, seen 2 times. Token `overlay`, CSS `--i8-border-base-default`.
 - **Near Black 28% (#00000047):** Stronger translucent fill, seen 1 time. Token `overlay-strong`.
 - **Near Black 5% (#0000000D):** Borders and dividers, seen 12 times. Token `outline`, CSS `--i8-border-primary-tertiary-hover`.
-- **Charcoal (#1A1A1A):** Primary buttons and calls to action, seen 72 times. Token `primary`, CSS `--c-text`.
+- **Charcoal (#1A1A1A):** Primary buttons and calls to action, seen 68 times. Token `primary`, CSS `--c-text`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
 - **Vivid Indigo (#0000EE):** Accent in text, fills and borders, seen 51 times. Token `secondary`.
 
@@ -155,10 +153,10 @@ The palette has 11 roles.
 
 **Inter** carries the whole interface. Fallback stack: `Inter, -apple-system, BlinkMacSystemFont, Segoe UI`.
 
-- **headline-display:** Inter 40px at weight 600, line height 1.2, tracking -0.015em (32px on mobile). Page title (h1).
-- **headline-lg:** Inter 24px at weight 600, line height 1.33, tracking -0.004em (20px on mobile). Section headings (h2).
-- **body-md:** Inter 14px at weight 400, line height 1.5, tracking -0.021em. Body text.
-- **body-lg:** Inter 16px at weight 400, line height 1.5, tracking -0.019em. Lead paragraphs.
+- **headline-display:** Inter 40px at weight 600, line height 1.2, tracking -0.022em (32px on mobile). Page title (h1).
+- **headline-lg:** Inter 24px at weight 600, line height 1.33, tracking -0.012em (20px on mobile). Section headings (h2).
+- **body-md:** Inter 14px at weight 400, line height 1.5, tracking -0.007em. Body text.
+- **body-lg:** Inter 16px at weight 400, line height 1.5, tracking -0.006em. Lead paragraphs.
 - **body-sm:** Inter 12px at weight 400, line height 1.33. Secondary and small text.
 - **label-md:** Inter 16px at weight 500, line height 1.5, tracking -0.006em. Buttons, navigation and labels.
 - **label-sm:** Inter 14px at weight 600, line height 1.43, tracking -0.007em. Small labels and badges.
@@ -167,7 +165,7 @@ The palette has 11 roles.
 
 Spacing is mostly on a 4px grid (77% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
 
-- **Scale:** xs 4px, sm 8px, md 16px, lg 18px, xl 64px.
+- **Scale:** xs 4px, sm 8px, md 12px, lg 18px, xl 64px.
 - **Gaps:** 8px is the most common gap in flex and grid layouts.
 - **Breakpoints:** 380px, 480px, 500px, 639px, 768px, 800px, 1023px, 1024px, 1025px, 1200px.
 
@@ -185,17 +183,17 @@ Most elements use 16px corners. Measured radii, most used first:
 - **xl (16px):** 96 elements.
 - **sm (8px):** 88 elements.
 - **full (9999px):** 44 elements.
-- **xs (4px):** 12 elements.
 - **md (10px):** 12 elements.
 - **lg (12px):** 12 elements.
+- **xs (4px):** 8 elements.
 
 ## Components
 
 Measured from the rendered page. Token values reference the tokens above.
 
 - **button-primary (“Connect your AI agent”):** #1A1A1A fill, #FFFFFF text, 14px/500, 8px radius, padding 8px 20px 8px 16px.
-- **button-secondary (“Sign in”):** #1A1A1A fill, #FFFFFFE5 text, 14px/600, 8px radius, padding 6px 15px, border 1px solid #1A1A1A.
 - **button-outline (“Free”):** #FFFFFF fill, #000000E5 text, 12px/400, 9999px radius, padding 4px 8px.
+- **button-secondary (“Help”):** #272727 fill, #FFFFFF text, 14px/500, 24px radius, padding 0px 20px 0px 16px, shadow `rgba(0, 0, 0, 0.1) 0px 12px 24px -6px, rgba(0, 0, 0, 0.2) 0px 0px 1px 0px`.
 - **button-ghost (“Icons”):** transparent fill, #000000E5 text, 14px/600, 8px radius, padding 0px 12px.
 - **input-field (“Search icons...”):** transparent fill, #000000E5 text, 18px/700, padding 0px.
 - **card:** #FFFFFF fill, #000000E5 text, 14px/400, 16px radius, padding 18px, shadow `rgba(0, 0, 0, 0.1) 0px 1px 1px 0px, rgba(0, 0, 0, 0.2) 0px 0px 1px 0px`.
@@ -204,11 +202,10 @@ Measured from the rendered page. Token values reference the tokens above.
 ## Do's and Don'ts
 
 - Do use #F7F7F7 for the page and lift surfaces in small steps: #FCFCFC, #FFFFFF.
-- Do keep text in 2 levels: #191919, #000000.
 - Do let contrast carry emphasis; primary actions use #1A1A1A on #F7F7F7.
-- Do set headlines in Inter with tight tracking (-0.015em).
-- Do reuse the measured spacing steps (8px, 16px, 18px).
-- Do use 16px corners on most elements; larger surfaces also use 8px, 4px and 10px.
+- Do set headlines in Inter with tight tracking (-0.022em).
+- Do reuse the measured spacing steps (8px, 12px, 18px).
+- Do use 16px corners on most elements; larger surfaces also use 8px, 10px and 12px.
 - Don't introduce new font families beyond Inter.
 - Don't add saturated accent colors; the measured palette is almost entirely neutral.
 - Don't make interface transitions slower than 0.2s.
@@ -220,4 +217,4 @@ Interface transitions are quick: 0.2s, 0.1s, 0.15s, 0.16s.
 - **Easing:** `ease-out`, `ease`, `cubic-bezier(0.23, 1, 0.32, 1)`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/icons8.com/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/icons8.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).

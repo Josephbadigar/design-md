@@ -18,7 +18,7 @@ colors:
   primary: "#26065D"
   on-primary: "#FFFFFF"
   secondary: "#4C00FF"
-  tertiary: "#2C0578"
+  tertiary: "#FF5252"
 typography:
   headline-display:
     fontFamily: DSIndigo
@@ -101,7 +101,7 @@ rounded:
   full: 9999px
 spacing:
   xs: 4px
-  sm: 6px
+  sm: 8px
   md: 16px
   lg: 24px
   xl: 40px
@@ -110,23 +110,23 @@ spacing:
   container: 600px
 components:
   button-primary:
-    backgroundColor: "{colors.on-surface}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.label-lg}"
-    rounded: 0px
-    padding: 12px 16px
-    height: 61px
-  button-primary-hover:
-    backgroundColor: "#291B45"
-  button-secondary:
     backgroundColor: "{colors.secondary}"
     textColor: "{colors.on-primary}"
     typography: "{typography.body-sm}"
     rounded: "{rounded.md}"
     padding: 12px 16px
     height: 45px
-  button-secondary-hover:
+  button-primary-hover:
     backgroundColor: "#4000CC"
+  button-secondary:
+    backgroundColor: "{colors.on-surface}"
+    textColor: "{colors.on-primary}"
+    typography: "{typography.label-lg}"
+    rounded: 0px
+    padding: 12px 16px
+    height: 61px
+  button-secondary-hover:
+    backgroundColor: "#291B45"
   button-tertiary:
     backgroundColor: "{colors.outline}"
     textColor: "{colors.on-surface}"
@@ -157,26 +157,26 @@ Docusign describes itself as: “Create, commit to, and manage your agreements a
 
 Type is set in **DSIndigo**. Headlines run large with tight negative tracking; body text is 16px. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 4px.
 
-Measured from [docusign.com](https://www.docusign.com/) on November 4, 2026 at 1440×900 and 390×844 from 429 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [docusign.com](https://www.docusign.com/) on December 26, 2026 at 1440×900 and 390×844 from 432 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 14 roles, plus gradient stops #4C00FF, #26065D, #FF5252.
 
-- **White (#FFFFFF):** Page background, seen 16 times. Token `background`.
-- **Deep Violet (#130032):** Primary text and headings, seen 66 times. Token `on-surface`.
-- **Near Black (#000000):** Headings and emphasis, seen 2 times. Token `on-surface-strong`.
-- **Dark Violet (#4E4065):** Secondary text, seen 12 times. Token `on-surface-variant`.
+- **White (#FFFFFF):** Page background, seen 15 times. Token `background`.
+- **Deep Violet (#130032):** Primary text and headings, seen 58 times. Token `on-surface`.
+- **Near Black (#000000):** Headings and emphasis, seen 3 times. Token `on-surface-strong`.
+- **Dark Violet (#4E4065):** Secondary text, seen 13 times. Token `on-surface-variant`.
 - **Warm Snow (#F8F3F0):** Raised areas one step from the page, seen 5 times. Token `surface-container-low`.
 - **Warm Mist (#EDE9E4):** Cards and panels, seen 1 time. Token `surface-container`.
-- **Deep Violet 25% (#13003240):** Translucent fill for cards and controls, seen 1 time. Token `overlay`.
+- **Deep Violet 25% (#13003240):** Translucent fill for cards and controls, seen 2 times. Token `overlay`.
 - **Deep Violet 10% (#1300321A):** Stronger translucent fill, seen 1 time. Token `overlay-strong`.
 - **Pale Indigo (#CBC2FF):** Borders and dividers, seen 1 time. Token `outline`.
 - **Deep Violet 15% (#13003226):** Secondary dividers, seen 1 time. Token `outline-variant`.
-- **Deep Violet (#26065D):** Brand color in the header, seen 4 times. Token `primary`.
+- **Deep Violet (#26065D):** Brand color on large areas, seen 5 times. Token `primary`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
-- **Vivid Violet (#4C00FF):** Secondary buttons, seen 52 times. Token `secondary`.
-- **Dark Violet (#2C0578):** Accent in logos and imagery. Token `tertiary`.
+- **Vivid Violet (#4C00FF):** Secondary buttons, seen 54 times. Token `secondary`.
+- **Red (#FF5252):** Accent in the logo, seen 7 times. Token `tertiary`.
 
 ## Typography
 
@@ -197,7 +197,7 @@ The palette has 14 roles, plus gradient stops #4C00FF, #26065D, #FF5252.
 
 Spacing is mostly on a 4px grid (90% of measured values), with some off-grid steps. Match the measured scale rather than rounding everything.
 
-- **Scale:** xs 4px, sm 6px, md 16px, lg 24px, xl 40px.
+- **Scale:** xs 4px, sm 8px, md 16px, lg 24px, xl 40px.
 - **Sections:** 96px vertical padding between major sections.
 - **Container:** content is capped at 600px.
 - **Page margin:** 80px on each side of full-width sections.
@@ -214,19 +214,19 @@ The design avoids drop shadows. Layers are separated by tonal surface steps (#F8
 
 Most elements use 4px corners. Measured radii, most used first:
 
-- **sm (4px):** 288 elements.
-- **md (8px):** 88 elements.
+- **sm (4px):** 284 elements.
+- **md (8px):** 92 elements.
 - **lg (16px):** 16 elements.
-- **full (9999px):** 4 elements.
+- **full (9999px):** 8 elements.
 
 ## Components
 
 Measured from the rendered page. Token values reference the tokens above.
 
-- **button-primary (“Get Started”):** #130032 fill, #FFFFFF text, 16px/500, 0px 8px 8px 0px radius, padding 12px 16px.
-- **button-primary-hover:** background #291B45, text #FFFFFF on hover.
-- **button-secondary (“TRY FOR FREE”):** #4C00FF fill, #FFFFFF text, 14px/600, 8px radius, padding 12px 16px.
-- **button-secondary-hover:** background #4000CC, text #FFFFFF on hover.
+- **button-primary (“TRY FOR FREE”):** #4C00FF fill, #FFFFFF text, 14px/600, 8px radius, padding 12px 16px.
+- **button-primary-hover:** background #4000CC, text #FFFFFF on hover.
+- **button-secondary (“Get Started”):** #130032 fill, #FFFFFF text, 16px/500, 0px 8px 8px 0px radius, padding 12px 16px.
+- **button-secondary-hover:** background #291B45, text #FFFFFF on hover.
 - **button-tertiary (“Featured”):** #CBC2FF fill, #130032 text, 14px/500, 8px radius, padding 12px 16px, shadow `rgba(0, 0, 0, 0) 0px 0px 0px 1px inset`.
 - **button-ghost (“Search”):** transparent fill, #FFFFFF text, 12px/500, 4px radius, padding 0px.
 - **input-field:** #FFFFFF fill, #130032 text, 18px/400, 8px 0px 0px 8px radius, padding 24px 16px 8px 16px, border 1px solid #13003226.
@@ -238,7 +238,7 @@ Measured from the rendered page. Token values reference the tokens above.
 - Do keep text in 3 levels: #130032, #000000, #4E4065.
 - Do use #26065D as the brand accent: header, logo and key highlights.
 - Do set headlines in DSIndigo with tight tracking (-0.019em).
-- Do reuse the measured spacing steps (6px, 16px, 24px).
+- Do reuse the measured spacing steps (8px, 16px, 24px).
 - Do use 4px corners on most elements; larger surfaces also use 8px and 16px.
 - Don't add drop shadows for depth; use hairline rings and tonal surfaces.
 - Don't introduce new font families beyond DSIndigo.
@@ -252,4 +252,4 @@ Interface transitions are quick: 0.15s, 0.1s, 0.2s, 0.3s.
 - **Easing:** `ease-in-out`, `cubic-bezier(0.33, 0, 0.67, 1)`, `ease-out`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/docusign.com/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/docusign.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).

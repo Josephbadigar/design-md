@@ -41,6 +41,12 @@ typography:
     fontWeight: 400
     lineHeight: 1.14
     letterSpacing: 0.007em
+  title-lg:
+    fontFamily: SF Pro Text
+    fontSize: 25.5px
+    fontWeight: 600
+    lineHeight: 1.47
+    letterSpacing: -0.015em
   body-md:
     fontFamily: SF Pro Display
     fontSize: 21px
@@ -65,12 +71,6 @@ typography:
     fontWeight: 600
     lineHeight: 1.29
     letterSpacing: -0.016em
-  headline-display-mobile:
-    fontFamily: SF Pro Display
-    fontSize: 32px
-    fontWeight: 600
-    lineHeight: 1.13
-    letterSpacing: 0.002em
 rounded:
   full: 9999px
 spacing:
@@ -102,10 +102,11 @@ components:
     backgroundColor: "#0076DF"
     textColor: "{colors.on-primary}"
   button-ghost:
-    textColor: "{colors.on-surface-variant}"
-    typography: "{typography.body-sm}"
-    rounded: 0px
-    padding: 0px 8px
+    textColor: "#2997FF"
+    typography: "{typography.label-md}"
+    rounded: "{rounded.full}"
+    padding: 11px 21px
+    height: 44px
   link:
     textColor: "#000000B8"
 ---
@@ -118,16 +119,16 @@ The interface is light, built on **Snow (#F5F5F7)** with **Charcoal (#1D1D1F)** 
 
 Type is set in **SF Pro Display** and **SF Pro Text**. Headlines run large with tight negative tracking; body text is 21px. The surface language is flat. Controls are pill-shaped.
 
-Measured from [apple.com](https://www.apple.com/) on December 26, 2026 at 1440×900 and 390×844 from 381 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [apple.com](https://www.apple.com/) on December 26, 2026 at 1440×900 and 390×844 from 382 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 12 roles.
 
-- **Snow (#F5F5F7):** Page background, seen 1 time. Token `background`, CSS `--sk-fill-tertiary`.
-- **Charcoal (#1D1D1F):** Primary text and headings, seen 17 times. Token `on-surface`, CSS `--sk-body-text-color`.
+- **Snow (#F5F5F7):** Page background, seen 2 times. Token `background`, CSS `--sk-fill-tertiary`.
+- **Charcoal (#1D1D1F):** Primary text and headings, seen 19 times. Token `on-surface`, CSS `--sk-body-text-color`.
 - **Graphite (#313131):** Secondary text, seen 12 times. Token `on-surface-variant`.
-- **Graphite (#444445):** Muted text and metadata, seen 22 times. Token `on-surface-muted`, CSS `--sk-glyph-gray-secondary-alt-alpha`.
+- **Graphite (#444445):** Muted text and metadata, seen 20 times. Token `on-surface-muted`, CSS `--sk-glyph-gray-secondary-alt-alpha`.
 - **White (#FFFFFF):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`, CSS `--sk-fill`.
 - **Near Black 48% (#0000007A):** Translucent fill for cards and controls, seen 7 times. Token `overlay`.
 - **Silver 64% (#D2D2D7A3):** Stronger translucent fill, seen 1 time. Token `overlay-strong`.
@@ -135,16 +136,17 @@ The palette has 12 roles.
 - **Vivid Blue (#0071E3):** Primary buttons and calls to action, seen 9 times. Token `primary`, CSS `--sk-focus-color`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
 - **Near Black (#000000):** High-contrast fills, seen 19 times. Token `inverse-surface`, CSS `--sk-focus-color-alt`.
-- **Blue (#0066CC):** Accent in text, fills and borders, seen 21 times. Token `secondary`, CSS `--sk-body-link-color`.
+- **Blue (#0066CC):** Accent in text, fills and borders, seen 23 times. Token `secondary`, CSS `--sk-body-link-color`.
 
 ## Typography
 
-**SF Pro Display** and **SF Pro Text** share the interface. Fallback stack: `SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica`.
+**SF Pro Display** and **SF Pro Text** share the interface. Fallback stack: `SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica`. Other loaded fonts: SF Pro Icons.
 
-- **headline-display:** SF Pro Display 56px at weight 600, line height 1.07, tracking -0.005em (32px on mobile). Page title (h1).
+- **headline-display:** SF Pro Display 56px at weight 600, line height 1.07, tracking -0.005em. Page title (h1).
 - **headline-lg:** SF Pro Display 40px at weight 600, line height 1.1. Section headings (h2).
 - **headline-md:** SF Pro Text 34px at weight 600, line height 1.47, tracking -0.011em. Sub-section headings.
 - **headline-sm:** SF Pro Display 28px at weight 400, line height 1.14, tracking 0.007em. Card and feature titles.
+- **title-lg:** SF Pro Text 25.5px at weight 600, line height 1.47, tracking -0.015em. Small titles.
 - **body-md:** SF Pro Display 21px at weight 400, line height 1.19, tracking 0.011em. Body text.
 - **body-sm:** SF Pro Text 12px at weight 400, line height 1.33, tracking -0.01em. Secondary and small text.
 - **label-md:** SF Pro Text 17px at weight 400, line height 1.47, tracking -0.022em. Buttons, navigation and labels.
@@ -152,7 +154,7 @@ The palette has 12 roles.
 
 ## Layout
 
-Spacing does not follow a strict grid: 56% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
+Spacing does not follow a strict grid: 55% of measured values are multiples of 4px, so match the measured steps rather than rounding to a grid.
 
 - **Scale:** xs 4px, sm 8px, md 9.6px, lg 20px, xl 37px.
 - **Gaps:** 12px is the most common gap in flex and grid layouts.
@@ -174,11 +176,11 @@ Interactive controls are pill-shaped. Measured radii, most used first:
 
 Measured from the rendered page. Token values reference the tokens above.
 
-- **button-primary (“Shop gifts”):** #0071E3 fill, #FFFFFF text, 17px/400, 980px radius, padding 11px 21px.
+- **button-primary (“Learn more”):** #0071E3 fill, #FFFFFF text, 17px/400, 980px radius, padding 11px 21px.
 - **button-primary-hover:** background #0076DF, text #FFFFFF on hover.
-- **button-outline (“Buy”):** transparent fill, #0066CC text, 17px/400, 980px radius, padding 11px 21px, border 1px solid #0066CC.
+- **button-outline (“Shop iPhone”):** transparent fill, #0066CC text, 17px/400, 980px radius, padding 11px 21px, border 1px solid #0066CC.
 - **button-outline-hover:** background #0076DF, text #FFFFFF on hover.
-- **button-ghost (“0 +”):** transparent fill, #000000CC text, 12px/400, padding 0px 8px.
+- **button-ghost (“Buy”):** transparent fill, #2997FF text, 17px/400, 980px radius, padding 11px 21px, border 1px solid #2997FF.
 - **link:** transparent fill, #000000B8 text, padding 0px.
 
 ## Do's and Don'ts
@@ -196,7 +198,7 @@ Measured from the rendered page. Token values reference the tokens above.
 
 ## Motion
 
-Interface transitions are quick: 0.32s, 0.25s, 0.1s. Longer ambient animations run 1s.
+Interface transitions are quick: 0.32s, 0.25s, 0.1s. Longer ambient animations run 1s, 0.8s.
 
 - **Easing:** `cubic-bezier(0.4, 0, 0.6, 1)`, `ease-in-out`, `linear`.
 

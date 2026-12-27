@@ -147,7 +147,7 @@ Intercom describes itself as: “Intercom is the only helpdesk with a natively i
 
 Type is set in **Saans** and **Serrif**, with **SaansMono** for code. Headlines run large with tight negative tracking; body text is 14px. Depth comes from soft drop shadows. Corners are mostly 4px.
 
-Measured from [intercom.com](https://www.intercom.com/) on December 22, 2026 at 1440×900 and 390×844 from 420 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [intercom.com](https://www.intercom.com/) on December 26, 2026 at 1440×900 and 390×844 from 420 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
