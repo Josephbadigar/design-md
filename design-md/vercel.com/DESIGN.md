@@ -61,9 +61,8 @@ typography:
     lineHeight: 1.17
     letterSpacing: -0.06em
 rounded:
-  sm: 4px
-  md: 6px
-  lg: 20px
+  sm: 6px
+  md: 20px
 spacing:
   xs: 2px
   sm: 6px
@@ -76,7 +75,7 @@ components:
     backgroundColor: "{colors.primary}"
     textColor: "{colors.on-primary}"
     typography: "{typography.label-sm}"
-    rounded: "{rounded.md}"
+    rounded: "{rounded.sm}"
     padding: 0px 6px
     height: 32px
   button-primary-hover:
@@ -85,7 +84,7 @@ components:
     backgroundColor: "{colors.surface-container-low}"
     textColor: "{colors.on-surface}"
     typography: "{typography.label-sm}"
-    rounded: "{rounded.md}"
+    rounded: "{rounded.sm}"
     padding: 0px 6px
     height: 32px
   button-outline-hover:
@@ -107,7 +106,7 @@ Vercel describes itself as: “The autonomous stack for every app and agent.” 
 
 Type is set in **GeistSans**, with **Geist Mono** for code. Headlines run large with tight negative tracking; body text is 16px. Depth comes from soft drop shadows. Corners are mostly 6px.
 
-Measured from [vercel.com](https://vercel.com/) on December 22, 2026 at 1440×900 and 390×844 from 365 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [vercel.com](https://vercel.com/) on December 28, 2026 at 1440×900 and 390×844 from 365 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
@@ -115,7 +114,7 @@ The palette has 10 roles.
 
 - **Snow (#FAFAFA):** Page background, seen 5 times. Token `background`, CSS `--ds-background-200`.
 - **Charcoal (#171717):** Primary text and headings, seen 52 times. Token `on-surface`.
-- **Slate (#4D4D4D):** Secondary text, seen 94 times. Token `on-surface-variant`.
+- **Slate (#4D4D4D):** Secondary text, seen 95 times. Token `on-surface-variant`.
 - **Gray (#8F8F8F):** Muted text and metadata, seen 3 times. Token `on-surface-muted`.
 - **White (#FFFFFF):** Raised areas one step from the page, seen 12 times. Token `surface-container-low`, CSS `--dropdown-triangle-stroke`.
 - **Mist (#EBEBEB):** Cards and panels, seen 3 times. Token `surface-container`.
@@ -156,9 +155,8 @@ Hairline rings and inset highlights also appear: `rgba(0, 0, 0, 0) 0px 0px 0px 0
 
 Most elements use 6px corners. Measured radii, most used first:
 
-- **md (6px):** 24 elements.
-- **lg (20px):** 24 elements.
-- **sm (4px):** 4 elements.
+- **sm (6px):** 24 elements.
+- **md (20px):** 24 elements.
 
 ## Components
 
@@ -178,7 +176,7 @@ Measured from the rendered page. Token values reference the tokens above.
 - Do let contrast carry emphasis; primary actions use #171717 on #FAFAFA.
 - Do set headlines in GeistSans with tight tracking (-0.06em).
 - Do reuse the measured spacing steps (6px, 12px, 20px).
-- Do use 6px corners on most elements; larger surfaces also use 20px and 4px.
+- Do use 6px corners on most elements; larger surfaces also use 20px.
 - Don't use #8F8F8F for body text; it reaches 3.10:1 on #FAFAFA. Keep it for large text or metadata.
 - Don't introduce new font families beyond GeistSans and Geist Mono.
 - Don't add saturated accent colors; the measured palette is almost entirely neutral.
