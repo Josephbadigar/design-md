@@ -10,6 +10,7 @@ colors:
   on-surface-variant: "#13151B"
   surface-container-low: "#F7F8FB"
   surface-container: "#DDDFEA"
+  overlay: "#0C297E12"
   outline: "#EEF0F6"
   outline-variant: "#0111583D"
   primary: "#13151B"
@@ -82,21 +83,21 @@ components:
     rounded: "{rounded.sm}"
     padding: 0px
     height: 40px
-  button-secondary:
-    backgroundColor: "{colors.on-surface}"
-    textColor: "{colors.surface-container-low}"
-    typography: "{typography.label-lg}"
-    rounded: "{rounded.xs}"
-    padding: 0px
-    height: 48px
-  button-secondary-hover:
-    backgroundColor: "#2D313F"
+  button-primary-hover:
+    backgroundColor: "#525769"
   button-outline:
     textColor: "{colors.on-surface-variant}"
     typography: "{typography.label-lg}"
     rounded: "{rounded.sm}"
     padding: 0px 12px
     height: 42px
+  button-outline-hover:
+    backgroundColor: "{colors.surface-container-low}"
+  button-ghost:
+    textColor: "{colors.on-surface-variant}"
+    typography: "{typography.label-lg}"
+    rounded: 0px
+    padding: 0px
   input-field:
     textColor: "{colors.on-surface-variant}"
     typography: "{typography.label-lg}"
@@ -114,20 +115,21 @@ Refero describes itself as: “The largest collection of UI/UX references and de
 
 Type is set in **Title** and **Base-Variable**. Headlines run large with tight negative tracking; body text is compact. Depth comes from hairline borders and inset highlights rather than drop shadows. Corners are mostly 20px.
 
-Measured from [refero.design](https://refero.design/) on November 4, 2026 at 1440×900 and 390×844 from 307 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [refero.design](https://refero.design/) on December 28, 2026 at 1440×900 and 390×844 from 318 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 10 roles.
+The palette has 11 roles.
 
-- **White (#FFFFFF):** Page background, seen 4 times. Token `background`.
+- **White (#FFFFFF):** Page background, seen 5 times. Token `background`.
 - **Near Black (#000000):** Primary text and headings, seen 80 times. Token `on-surface`.
-- **Cool Charcoal (#13151B):** Secondary text, seen 13 times. Token `on-surface-variant`.
+- **Cool Charcoal (#13151B):** Secondary text, seen 14 times. Token `on-surface-variant`.
 - **Snow (#F7F8FB):** Raised areas one step from the page, seen 14 times. Token `surface-container-low`.
 - **Cool Mist (#DDDFEA):** Cards and panels, seen 1 time. Token `surface-container`.
+- **Dark Blue 7% (#0C297E12):** Translucent fill for cards and controls, seen 1 time. Token `overlay`.
 - **Cool Mist (#EEF0F6):** Borders and dividers, seen 74 times. Token `outline`.
 - **Deep Indigo 24% (#0111583D):** Secondary dividers, seen 4 times. Token `outline-variant`.
-- **Cool Charcoal (#13151B):** Primary buttons and calls to action, seen 27 times. Token `primary`.
+- **Cool Charcoal (#13151B):** Primary buttons and calls to action, seen 30 times. Token `primary`.
 - **White (#FFFFFF):** Text and icons on primary. Token `on-primary`.
 - **Vivid Red (#FA2413):** Accent, seen 6 times. Token `secondary`.
 
@@ -144,12 +146,12 @@ The palette has 10 roles.
 
 ## Layout
 
-Spacing follows a 4px grid: 90% of measured gaps and paddings are multiples of 4px.
+Spacing follows a 4px grid: 91% of measured gaps and paddings are multiples of 4px.
 
 - **Scale:** xs 4px, sm 8px, md 16px, lg 32px, xl 35px.
 - **Gaps:** 8px is the most common gap in flex and grid layouts.
 - **Container:** content is capped at 1600px.
-- **Breakpoints:** 768px, 980px, 1100px, 1293px, 1320px, 1500px, 1529px, 1600px, 1693px, 1747px, 1765px, 2048px.
+- **Breakpoints:** 768px, 980px, 1100px, 1293px, 1320px, 1500px, 1529px, 1600px, 1692px, 1693px, 1747px, 1748px, 1765px, 2048px.
 
 ## Elevation & Depth
 
@@ -157,7 +159,7 @@ Depth comes mostly from hairline rings and inset highlights on tonal surfaces (#
 
 - `rgba(12, 41, 126, 0.07) 0px 0px 0px 1px inset`
 - `rgba(55, 80, 155, 0.04) 0px 0px 1px 0px inset`
-- `rgba(1, 17, 88, 0.24) 0px 0px 0px 0.3px`
+- `rgba(12, 41, 126, 0.07) 0px 0px 0px 0.6px inset`
 
 A few raised panels add a soft drop shadow: `rgba(12, 41, 126, 0.09) 0px 1px 3px 0px, rgba(12, 41, 126, 0.03) 0px 0px 1px 0.4px`.
 
@@ -165,21 +167,22 @@ A few raised panels add a soft drop shadow: `rgba(12, 41, 126, 0.09) 0px 1px 3px
 
 Most elements use 20px corners. Measured radii, most used first:
 
-- **lg (20px):** 300 elements.
+- **lg (20px):** 304 elements.
 - **xs (8px):** 108 elements.
-- **sm (12px):** 60 elements.
+- **sm (12px):** 64 elements.
 - **xl (24px):** 36 elements.
 - **md (16px):** 24 elements.
-- **full (9999px):** 4 elements.
+- **full (9999px):** 8 elements.
 
 ## Components
 
 Measured from the rendered page. Token values reference the tokens above.
 
 - **button-primary (“New research”):** #13151B fill, #FFFFFF text, 16px/500, 12px radius, padding 0px.
-- **button-secondary (“Explore MCP”):** #000000 fill, #F7F8FB text, 16px/500, 8px radius, padding 0px.
-- **button-secondary-hover:** background #2D313F, text #F7F8FB on hover.
+- **button-primary-hover:** background #525769, text #FFFFFF on hover.
 - **button-outline (“Log In/Sign Up”):** transparent fill, #13151B text, 16px/500, 12px radius, padding 0px 12px, border 1px solid #0111583D, shadow `rgba(12, 41, 126, 0.09) 0px 1px 3px 0px, rgba(12, 41, 126, 0.03) 0px 0px 1px 0.4px`.
+- **button-outline-hover:** background #37509B0A, text #13151B on hover.
+- **button-ghost (“Christmas Toys 0/4”):** transparent fill, #13151B text, 16px/500, padding 0px.
 - **input-field (“Describe a task or ask a questio”):** transparent fill, #13151B text, 16px/500, padding 0px.
 - **link:** transparent fill, #13151B text, padding 0px.
 
@@ -203,4 +206,4 @@ Interface transitions are quick: 0.2s, 0.3s.
 - **Easing:** `ease`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/refero.design/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/refero.design/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).
