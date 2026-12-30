@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: Increase
-description: "Light interface measured from increase.com: TT Interphases Pro type, vivid teal accents, tonal surfaces and 8px corners."
+description: "Light interface measured from increase.com: TT Interphases Pro type, vivid teal accents, tonal surfaces and pill-shaped controls."
 colors:
   background: "#FFFFFF"
   surface: "#FFFFFF"
@@ -35,9 +35,8 @@ typography:
   headline-md:
     fontFamily: TT Interphases Pro
     fontSize: 20px
-    fontWeight: 400
-    lineHeight: 1.4
-    letterSpacing: -0.01em
+    fontWeight: 500
+    lineHeight: 1.5
   body-md:
     fontFamily: TT Interphases Pro
     fontSize: 14px
@@ -117,25 +116,25 @@ components:
 
 Increase describes itself as: “Banking for ambitious technology companies. Build great financial products with an API-first bank.” The interface is light, built on **White (#FFFFFF)** with **Deep Blue (#1D2A36)** text, and **Vivid Teal (#31F2BF)** as the main accent.
 
-Type is set in **TT Interphases Pro**, with **Input Mono** for code. Headlines run large with tight negative tracking; body text is 14px. Depth comes from soft drop shadows. Corners are mostly 8px.
+Type is set in **TT Interphases Pro**, with **Input Mono** for code. Headlines run large with tight negative tracking; body text is 14px. Depth comes from soft drop shadows. Controls are pill-shaped.
 
-Measured from [increase.com](https://increase.com/) on November 4, 2026 at 1440×900 and 390×844 from 355 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [increase.com](https://increase.com/) on December 30, 2026 at 1440×900 and 390×844 from 368 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
 The palette has 14 roles.
 
-- **White (#FFFFFF):** Page background, seen 10 times. Token `background`, CSS `--shiki-token-builtin`.
+- **White (#FFFFFF):** Page background, seen 10 times. Token `background`, CSS `--tw-ring-offset-color`.
 - **Deep Blue (#1D2A36):** Primary text and headings, seen 29 times. Token `on-surface`.
 - **Deep Blue (#132030):** Headings and emphasis, seen 14 times. Token `on-surface-strong`.
 - **Blue (#687887):** Secondary text, seen 9 times. Token `on-surface-variant`.
-- **Blue (#A6B0BA):** Muted text and metadata, seen 24 times. Token `on-surface-muted`.
+- **Blue (#A6B0BA):** Muted text and metadata, seen 29 times. Token `on-surface-muted`.
 - **White 95% (#FFFFFFF2):** Raised areas one step from the page, seen 1 time. Token `surface-container-low`.
 - **Snow (#FCFCFC):** Cards and panels, seen 2 times. Token `surface-container`.
 - **Cool Mist (#EDF1F5):** Hover and pressed fills, seen 7 times. Token `surface-container-high`.
 - **Cool Silver (#D5DEE5):** Borders and dividers, seen 10 times. Token `outline`.
 - **Snow (#F5F6F7):** Secondary dividers, seen 8 times. Token `outline-variant`.
-- **Vivid Teal (#31F2BF):** Primary buttons and calls to action, seen 26 times. Token `primary`, CSS `--shiki-token-string-expression`.
+- **Vivid Teal (#31F2BF):** Primary buttons and calls to action, seen 24 times. Token `primary`, CSS `--shiki-token-string-expression`.
 - **Deep Blue (#1D2A36):** Text and icons on primary. Token `on-primary`.
 - **Vivid Cyan (#34BCFF):** Accent in logos and imagery, seen 2 times. Token `secondary`.
 - **Vivid Yellow (#E4FF33):** Secondary buttons, seen 3 times. Token `tertiary`.
@@ -146,7 +145,7 @@ The palette has 14 roles.
 
 - **headline-display:** TT Interphases Pro 32px at weight 600, line height 1.2, tracking -0.01em (24px on mobile). Page title (h1).
 - **headline-lg:** TT Interphases Pro 24px at weight 500, line height 1.2, tracking -0.004em (20px on mobile). Section headings (h2).
-- **headline-md:** TT Interphases Pro 20px at weight 400, line height 1.4, tracking -0.01em. Sub-section headings.
+- **headline-md:** TT Interphases Pro 20px at weight 500, line height 1.5. Sub-section headings.
 - **body-md:** TT Interphases Pro 14px at weight 400, line height 1.43. Body text.
 - **label-md:** TT Interphases Pro 16px at weight 400, line height 1.5. Buttons, navigation and labels.
 - **label-sm:** TT Interphases Pro 14px at weight 500, line height 1.43. Small labels and badges.
@@ -167,10 +166,10 @@ Raised elements use soft drop shadows. The most used recipes:
 
 ## Shapes
 
-Most elements use 8px corners. Measured radii, most used first:
+Interactive controls are pill-shaped. Measured radii, most used first:
 
 - **md (8px):** 104 elements.
-- **full (9999px):** 28 elements.
+- **full (9999px):** 32 elements.
 
 ## Components
 
@@ -189,7 +188,7 @@ Measured from the rendered page. Token values reference the tokens above.
 - Do reserve #31F2BF for primary actions and key highlights.
 - Do set headlines in TT Interphases Pro with tight tracking (-0.01em).
 - Do reuse the measured spacing steps (8px, 16px, 24px).
-- Do use 8px corners on most elements.
+- Do make buttons and chips fully rounded (9999px); most other elements use 8px corners.
 - Don't use #A6B0BA for body text; it reaches 2.20:1 on #FFFFFF. Keep it for large text or metadata.
 - Don't introduce new font families beyond TT Interphases Pro and Input Mono.
 - Don't use #31F2BF for large backgrounds or body text.
@@ -202,4 +201,4 @@ Interface transitions are quick: 0.15s, 0.3s, 0.34s, 0.2s. Longer ambient animat
 - **Easing:** `cubic-bezier(0.4, 0, 0.2, 1)`, `cubic-bezier(0.23, 1, 0.32, 1)`, `ease-in-out`.
 - **Reduced motion:** the page responds to `prefers-reduced-motion`.
 
-Generated by [Sitepeel](https://sitepeel.dev/design-md/increase.com/), the free DESIGN.md generator (engine 2026.10.29+b828a475ee10).
+Generated by [Sitepeel](https://sitepeel.dev/design-md/increase.com/), the free DESIGN.md generator (engine 2026.10.29+9867fba6dd0c).
