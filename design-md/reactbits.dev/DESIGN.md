@@ -8,7 +8,8 @@ colors:
   on-surface: "#FAFAFA"
   on-background: "#FAFAFA"
   on-surface-variant: "#A4A4AB"
-  on-surface-muted: "#99999A"
+  on-surface-muted: "#A1A1AA"
+  on-surface-subtle: "#99999A"
   surface-container-low: "#101012"
   surface-container: "#151517"
   surface-container-high: "#1B1B1C"
@@ -17,7 +18,7 @@ colors:
   outline: "#FFFFFF26"
   primary: "#FAFAFA"
   on-primary: "#0B0B0C"
-  secondary: "#FF9FFC"
+  secondary: "#4ADE80"
 typography:
   headline-display:
     fontFamily: Geist
@@ -135,25 +136,26 @@ React Bits describes itself as: “Free, open source React components for animat
 
 Type is set in **Geist**, with **ui-monospace** for code. Headlines run large with tight negative tracking; body text is 17px. Depth comes from soft drop shadows. Corners are mostly 18.72px.
 
-Measured from [reactbits.dev](https://reactbits.dev/) on December 26, 2026 at 1440×900 and 390×844 from 350 rendered elements. Values are computed styles from the live page, not the original source files.
+Measured from [reactbits.dev](https://reactbits.dev/) on December 30, 2026 at 1440×900 and 390×844 from 350 rendered elements. Values are computed styles from the live page, not the original source files.
 
 ## Colors
 
-The palette has 13 roles.
+The palette has 14 roles.
 
 - **Charcoal (#0B0B0C):** Page background, seen 19 times. Token `background`, CSS `--field-bg`.
-- **Snow (#FAFAFA):** Primary text and headings, seen 52 times. Token `on-surface`, CSS `--color-accent`.
-- **Cool Gray (#A4A4AB):** Secondary text, seen 24 times. Token `on-surface-variant`.
-- **Gray (#99999A):** Muted text and metadata, seen 10 times. Token `on-surface-muted`.
+- **Snow (#FAFAFA):** Primary text and headings, seen 53 times. Token `on-surface`, CSS `--color-accent`.
+- **Cool Gray (#A4A4AB):** Secondary text, seen 23 times. Token `on-surface-variant`.
+- **Cool Gray (#A1A1AA):** Muted text and metadata, seen 2 times. Token `on-surface-muted`, CSS `--text-dimmed`.
+- **Gray (#99999A):** Subtle text and placeholders, seen 10 times. Token `on-surface-subtle`.
 - **Charcoal (#101012):** Raised areas one step from the page, seen 5 times. Token `surface-container-low`.
 - **Charcoal (#151517):** Cards and panels, seen 64 times. Token `surface-container`, CSS `--bg-card`.
 - **Charcoal (#1B1B1C):** Hover and pressed fills, seen 2 times. Token `surface-container-high`.
 - **Charcoal (#1E1E20):** Highest raised elements, seen 6 times. Token `surface-container-highest`.
 - **White 7% (#FFFFFF11):** Translucent fill for cards and controls, seen 5 times. Token `overlay`, CSS `--action-control-selected`.
 - **White 15% (#FFFFFF26):** Borders and dividers, seen 5 times. Token `outline`.
-- **Snow (#FAFAFA):** Primary buttons and calls to action, seen 89 times. Token `primary`, CSS `--color-accent`.
+- **Snow (#FAFAFA):** Primary buttons and calls to action, seen 90 times. Token `primary`, CSS `--color-accent`.
 - **Charcoal (#0B0B0C):** Text and icons on primary. Token `on-primary`.
-- **Light Purple (#FF9FFC):** Accent in text, fills and borders, seen 2 times. Token `secondary`.
+- **Green (#4ADE80):** Accent in text, fills and borders, seen 2 times. Token `secondary`.
 
 ## Typography
 
@@ -210,7 +212,7 @@ Measured from the rendered page. Token values reference the tokens above.
 ## Do's and Don'ts
 
 - Do use #0B0B0C for the page and lift surfaces in small steps: #101012, #151517, #1B1B1C, #1E1E20.
-- Do keep text in 3 levels: #FAFAFA, #A4A4AB, #99999A.
+- Do keep text in 4 levels: #FAFAFA, #A4A4AB, #A1A1AA, #99999A.
 - Do let contrast carry emphasis; primary actions use #FAFAFA on #0B0B0C.
 - Do set headlines in Geist with tight tracking (-0.042em).
 - Do reuse the measured spacing steps (8px, 12px, 24px).
